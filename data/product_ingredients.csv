@@ -9007,6 +9007,27 @@ open_beauty_facts:0022796910141,6,incluye champu y acondicionador thoud eco-trie
 open_beauty_facts:0022796910141,7,ppg-2 htydroxyethyl coco/isostearamide,ppg-2 htydroxyethyl coco isostearamide
 open_beauty_facts:0022796910141,8,melaleuca alternifolia (tea tree) leaf oil,melaleuca alternifolia leaf oil
 open_beauty_facts:0022796910141,9,tein,tein
+open_beauty_facts:0022796913067,1,Water (Aqua),water
+open_beauty_facts:0022796913067,2,Cetearyl Alcohol,cetearyl alcohol
+open_beauty_facts:0022796913067,3,Dimethicone,dimethicone
+open_beauty_facts:0022796913067,4,Glycerin,glycerin
+open_beauty_facts:0022796913067,5,Behentrimonium Chloride,behentrimonium chloride
+open_beauty_facts:0022796913067,6,Cyclopentasiloxane,cyclopentasiloxane
+open_beauty_facts:0022796913067,7,Parfum (Fragrance),fragrance
+open_beauty_facts:0022796913067,8,Cocos Nucifera (Coconut) Fruit Extract,cocos nucifera fruit extract
+open_beauty_facts:0022796913067,9,Glycine Soja (Soybean) Oil,glycine soja oil
+open_beauty_facts:0022796913067,10,Albumen,albumen
+open_beauty_facts:0022796913067,11,Amodimethicone,amodimethicone
+open_beauty_facts:0022796913067,12,Cetrimonium Chloride,cetrimonium chloride
+open_beauty_facts:0022796913067,13,Trideceth-12,trideceth-12
+open_beauty_facts:0022796913067,14,DMDM Hydantoin,dmdm hydantoin
+open_beauty_facts:0022796913067,15,Disodium EDTA,disodium edta
+open_beauty_facts:0022796913067,16,Citric Acid,citric acid
+open_beauty_facts:0022796913067,17,Coumarin,coumarin
+open_beauty_facts:0022796913067,18,Hexyl Cinnamal,hexyl cinnamal
+open_beauty_facts:0022796913067,19,Linalool,linalool
+open_beauty_facts:0022796913067,20,Sodium Benzoate,sodium benzoate
+open_beauty_facts:0022796913067,21,Fragrance (Parfum),fragrance
 open_beauty_facts:0022796913111,1,water (aqua),water
 open_beauty_facts:0022796913111,2,sodium c14-16 olefin sultonale cocamidopropyl betaine,sodium c14-16 olefin sultonale cocamidopropyl betaine
 open_beauty_facts:0022796913111,3,glycol distearate,glycol distearate
@@ -27091,21 +27112,23 @@ open_beauty_facts:0086800111573,18,chirphenesin,chirphenesin
 open_beauty_facts:0086800111573,19,phenethyl alcohol,phenethyl alcohol
 open_beauty_facts:0086800111573,20,capryly gyl,capryly gyl
 open_beauty_facts:0086800111573,21,caty dimethicone/bis-vinyldimethicone duspolymer,caty dimethicone bis-vinyldimethicone duspolymer
-open_beauty_facts:0086800124313,1,Cyclopentasiloxane,cyclopentasiloxane
-open_beauty_facts:0086800124313,2,Water,water
-open_beauty_facts:0086800124313,3,Cyclohexasiloxane,cyclohexasiloxane
-open_beauty_facts:0086800124313,4,Aloe Barbadensis Leaf Juice,aloe barbadensis leaf juice
-open_beauty_facts:0086800124313,5,Benzyl Alcohol,benzyl alcohol
-open_beauty_facts:0086800124313,6,Sodium Chloride,sodium chloride
-open_beauty_facts:0086800124313,7,Dipropylene Glycol,dipropylene glycol
-open_beauty_facts:0086800124313,8,Poloxamer 182,poloxamer 182
-open_beauty_facts:0086800124313,9,Allantoin,allantoin
-open_beauty_facts:0086800124313,10,Tripotassium EDTA,tripotassium edta
-open_beauty_facts:0086800124313,11,Benzalkonium Chloride,benzalkonium chloride
-open_beauty_facts:0086800124313,12,Glycerin,glycerin
-open_beauty_facts:0086800124313,13,Cucumber (Cucumis Sativus) Fruit Extract,cucumber fruit extract
-open_beauty_facts:0086800124313,14,Potassium Phosphate,potassium phosphate
-open_beauty_facts:0086800124313,15,Dipotassium Phosphate,dipotassium phosphate
+open_beauty_facts:0086800124313,1,water,water
+open_beauty_facts:0086800124313,2,cyclopentasiloxane,cyclopentasiloxane
+open_beauty_facts:0086800124313,3,cyclohexasiloxane,cyclohexasiloxane
+open_beauty_facts:0086800124313,4,isohexadecane,isohexadecane
+open_beauty_facts:0086800124313,5,aloe barbadensis leaf juice,aloe barbadensis leaf juice
+open_beauty_facts:0086800124313,6,cucumber (cucumis sativus) fruit extract,cucumber fruit extract
+open_beauty_facts:0086800124313,7,benzyl alcohol,benzyl alcohol
+open_beauty_facts:0086800124313,8,sodium chloride,sodium chloride
+open_beauty_facts:0086800124313,9,dipotassium phosphate,dipotassium phosphate
+open_beauty_facts:0086800124313,10,poloxamer 182,poloxamer 182
+open_beauty_facts:0086800124313,11,allantoin,allantoin
+open_beauty_facts:0086800124313,12,sodium chloride,sodium chloride
+open_beauty_facts:0086800124313,13,aloe barbadensis leaf juice,aloe barbadensis leaf juice
+open_beauty_facts:0086800124313,14,glycerin,glycerin
+open_beauty_facts:0086800124313,15,cucumis sativus (cucumber) fruit extract,cucumis sativus fruit extract
+open_beauty_facts:0086800124313,16,potassium phosphate,potassium phosphate
+open_beauty_facts:0086800124313,17,dipotassium phosphate,dipotassium phosphate
 open_beauty_facts:0086800687702,1,invisible linish. I burnspectrum protection against finish,invisible linish. i burnspectrum protection against finish
 open_beauty_facts:0086800687702,2,&quot,quot
 open_beauty_facts:0086800687702,3,Homosalate (15%),homosalate
@@ -29997,6 +30020,21 @@ open_beauty_facts:0198715773637,6,Rosmarinus Officinalis (Rosemary Oil),rosmarin
 open_beauty_facts:0198715773637,7,Liquid Germall Plus. Vitamin E,liquid germall plus. vitamin e
 open_beauty_facts:0199284368231,1,Water (Aqua),water
 open_beauty_facts:0199284368231,2,Hypochlorous Acid,hypochlorous acid
+open_beauty_facts:0199874402925,1,Cocos Nucifera (Coconut) Oil,cocos nucifera oil
+open_beauty_facts:0199874402925,2,Magnesium Hydroxide,magnesium hydroxide
+open_beauty_facts:0199874402925,3,Manihot Esculenta (Tapioca) Root Starch,manihot esculenta root starch
+open_beauty_facts:0199874402925,4,Cera Alba (Beeswax),cera alba
+open_beauty_facts:0199874402925,5,Butyrospermum Parkii (Shea) Butter,butyrospermum parkii butter
+open_beauty_facts:0199874402925,6,Caprylic/Capric Triglyceride,caprylic capric triglyceride
+open_beauty_facts:0199874402925,7,Maranta Arundinacea (Arrowroot) Root Powder,maranta arundinacea root powder
+open_beauty_facts:0199874402925,8,Candelilla Cera,candelilla cera
+open_beauty_facts:0199874402925,9,Helianthus Annuus (Sunflower) Seed Oil,helianthus annuus seed oil
+open_beauty_facts:0199874402925,10,Tocopherol,tocopherol
+open_beauty_facts:0199874402925,11,Vanilla Planifolia Fruit Extract,vanilla planifolia fruit extract
+open_beauty_facts:0199874402925,12,Bambusa (Bamboo) Stem Extract,bambusa stem extract
+open_beauty_facts:0199874402925,13,Eugenia Caryophyllus (Clove) Flower Oil,eugenia caryophyllus flower oil
+open_beauty_facts:0199874402925,14,Cinnamomum Zeylanicum (Cinnamon) Bark Oil,cinnamomum zeylanicum bark oil
+open_beauty_facts:0199874402925,15,Cinnamomum Zeylanicum (Cinnamon) Leaf Oil,cinnamomum zeylanicum leaf oil
 open_beauty_facts:0199874436944,1,Aloe Vera Juice,aloe vera juice
 open_beauty_facts:0199874436944,2,Cocamidopropyl Betaine,cocamidopropyl betaine
 open_beauty_facts:0199874436944,3,Decyl Glucoside,decyl glucoside
@@ -33044,6 +33082,18 @@ open_beauty_facts:0375115000055,12,Tocopherol,tocopherol
 open_beauty_facts:0375115000055,13,Ascorbyl Palmitate,ascorbyl palmitate
 open_beauty_facts:0375115000055,14,Retinyl Palmitate,retinyl palmitate
 open_beauty_facts:0375115000055,15,Helianthus Annuus (Sunflower) Seed Oil,helianthus annuus seed oil
+open_beauty_facts:0380610430603,1,Roflumilast,roflumilast
+open_beauty_facts:0380610430603,2,ceteareth-10 phosphate,ceteareth-10 phosphate
+open_beauty_facts:0380610430603,3,cetearyl phosphate,cetearyl phosphate
+open_beauty_facts:0380610430603,4,cetostearyl alcohol,cetostearyl alcohol
+open_beauty_facts:0380610430603,5,diethylene glycol monoethyl ether,diethylene glycol monoethyl ether
+open_beauty_facts:0380610430603,6,hexylene glycol,hexylene glycol
+open_beauty_facts:0380610430603,7,isopropyl palmitate,isopropyl palmitate
+open_beauty_facts:0380610430603,8,methylparaben,methylparaben
+open_beauty_facts:0380610430603,9,propylparaben,propylparaben
+open_beauty_facts:0380610430603,10,purified water,water
+open_beauty_facts:0380610430603,11,sodium hydroxide,sodium hydroxide
+open_beauty_facts:0380610430603,12,white petrolatum,white petrolatum
 open_beauty_facts:0381370012979,1,water,water
 open_beauty_facts:0381370012979,2,glycerin,glycerin
 open_beauty_facts:0381370012979,3,cocamidopropyl betaine,cocamidopropyl betaine
@@ -46868,6 +46918,11 @@ open_beauty_facts:0722510926006,8,HYDROXYPROPYL METHYLCELLULOSE,hydroxypropyl me
 open_beauty_facts:0722510926006,9,PARAFFIN,paraffin
 open_beauty_facts:0722510926006,10,ACRYLATES/ACRYLAMIDE COPOLYMER,acrylates acrylamide copolymer
 open_beauty_facts:0722510926006,11,MINERAL OIL,mineral oil
+open_beauty_facts:0722510927584,1,WATER,water
+open_beauty_facts:0722510927584,2,GLYCERIN,glycerin
+open_beauty_facts:0722510927584,3,CETYL ALCOHOL DIMETHICONE,cetyl alcohol dimethicone
+open_beauty_facts:0722510927584,4,ISOPROPYL MYRISTATE,isopropyl myristate
+open_beauty_facts:0722510927584,5,ALUMINUM STARCH OCTENYLSUCCINATE,aluminum starch octenylsuccinate
 open_beauty_facts:0723030684148,1,Sorbitol,sorbitol
 open_beauty_facts:0723030684148,2,Aqua,water
 open_beauty_facts:0723030684148,3,Hydrated Silica,hydrated silica
@@ -55744,6 +55799,46 @@ open_beauty_facts:0810120260044,25,Steareth-21,steareth-21
 open_beauty_facts:0810120260044,26,Phenoxyethanol,phenoxyethanol
 open_beauty_facts:0810120260044,27,Ethylhexylglycerin,ethylhexylglycerin
 open_beauty_facts:0810120260044,28,Tetrasodium Glutamate Diacetate,tetrasodium glutamate diacetate
+open_beauty_facts:0810129110043,1,Caprylic/Capric Triglyceride,caprylic capric triglyceride
+open_beauty_facts:0810129110043,2,Diisooctyl Succinate,diisooctyl succinate
+open_beauty_facts:0810129110043,3,Butyloctyl Salicylate,butyloctyl salicylate
+open_beauty_facts:0810129110043,4,Propanediol,propanediol
+open_beauty_facts:0810129110043,5,Glycerin,glycerin
+open_beauty_facts:0810129110043,6,Cetearyl Olivate,cetearyl olivate
+open_beauty_facts:0810129110043,7,Polyhydroxystearic Acid,polyhydroxystearic acid
+open_beauty_facts:0810129110043,8,Sorbitan Olivate,sorbitan olivate
+open_beauty_facts:0810129110043,9,Bisabolol,bisabolol
+open_beauty_facts:0810129110043,10,Pongamia Pinnata Seed Extract,pongamia pinnata seed extract
+open_beauty_facts:0810129110043,11,Zingiber Officinale Root Extract,zingiber officinale root extract
+open_beauty_facts:0810129110043,12,Tetrahydrodiferuloylmethane,tetrahydrodiferuloylmethane
+open_beauty_facts:0810129110043,13,Tetrahydrodemethoxydiferuloylmethane,tetrahydrodemethoxydiferuloylmethane
+open_beauty_facts:0810129110043,14,Tetrahydrobisdemethoxydiferuloylmethane,tetrahydrobisdemethoxydiferuloylmethane
+open_beauty_facts:0810129110043,15,Calendula Officinalis Flower Extract,calendula officinalis flower extract
+open_beauty_facts:0810129110043,16,Camellia Sinensis Leaf Extract,camellia sinensis leaf extract
+open_beauty_facts:0810129110043,17,Chamomilla Recutita Flower Extract,chamomilla recutita flower extract
+open_beauty_facts:0810129110043,18,Centella Asiatica Extract,centella asiatica extract
+open_beauty_facts:0810129110043,19,Phenoxyethanol,phenoxyethanol
+open_beauty_facts:0810129110043,20,Polyglyceryl-4 Laurate/Succinate,polyglyceryl-4 laurate succinate
+open_beauty_facts:0810129110043,21,Lauroyl Lysine,lauroyl lysine
+open_beauty_facts:0810129110043,22,Triethoxycaprylylsilane,triethoxycaprylylsilane
+open_beauty_facts:0810129110043,23,Arachidyl Alcohol,arachidyl alcohol
+open_beauty_facts:0810129110043,24,Silica,silica
+open_beauty_facts:0810129110043,25,Xanthan Gum,xanthan gum
+open_beauty_facts:0810129110043,26,Potassium Cetyl Phosphate,potassium cetyl phosphate
+open_beauty_facts:0810129110043,27,Behenyl Alcohol,behenyl alcohol
+open_beauty_facts:0810129110043,28,Caprylyl Glycol,caprylyl glycol
+open_beauty_facts:0810129110043,29,VP/Eicosene Copolymer,vp eicosene copolymer
+open_beauty_facts:0810129110043,30,Arachidyl Glucoside,arachidyl glucoside
+open_beauty_facts:0810129110043,31,Octyldodecanol,octyldodecanol
+open_beauty_facts:0810129110043,32,Jojoba Esters,jojoba esters
+open_beauty_facts:0810129110043,33,Trihydroxystearin,trihydroxystearin
+open_beauty_facts:0810129110043,34,Tetrasodium Glutamate Diacetate,tetrasodium glutamate diacetate
+open_beauty_facts:0810129110043,35,Ethylhexylglycerin,ethylhexylglycerin
+open_beauty_facts:0810129110043,36,Tocopheryl Acetate,tocopheryl acetate
+open_beauty_facts:0810129110043,37,Cetyl Alcohol,cetyl alcohol
+open_beauty_facts:0810129110043,38,Tin Oxide,tin oxide
+open_beauty_facts:0810129110043,39,Titanium Dioxide (CI 77891),titanium dioxide
+open_beauty_facts:0810129110043,40,Mica,mica
 open_beauty_facts:0810129110067,1,Water (Aqua),water
 open_beauty_facts:0810129110067,2,Urea,urea
 open_beauty_facts:0810129110067,3,Ethylhexyl Stearate,ethylhexyl stearate
@@ -65589,6 +65684,21 @@ open_beauty_facts:0850062421103,11,Coumarin,coumarin
 open_beauty_facts:0850062421103,12,Eugenol,eugenol
 open_beauty_facts:0850062421103,13,Limonene,limonene
 open_beauty_facts:0850062421103,14,Linalool,linalool
+open_beauty_facts:0850062484504,1,Water,water
+open_beauty_facts:0850062484504,2,Glycerin,glycerin
+open_beauty_facts:0850062484504,3,Sodium Cocoamphoacetate,sodium cocoamphoacetate
+open_beauty_facts:0850062484504,4,Sodium Chloride,sodium chloride
+open_beauty_facts:0850062484504,5,Sodium Benzoate,sodium benzoate
+open_beauty_facts:0850062484504,6,Potassium Sorbate,potassium sorbate
+open_beauty_facts:0850062484504,7,Citric Acid,citric acid
+open_beauty_facts:0850062484504,8,Sodium Citrate,sodium citrate
+open_beauty_facts:0850062484504,9,Aloe Barbadensis Leaf Extract,aloe barbadensis leaf extract
+open_beauty_facts:0850062484504,10,Chamomilla Recutita (Matricaria) Flower Extract,chamomilla recutita flower extract
+open_beauty_facts:0850062484504,11,Camellia Sinensis Leaf Extract,camellia sinensis leaf extract
+open_beauty_facts:0850062484504,12,Sodium Hyaluronate,sodium hyaluronate
+open_beauty_facts:0850062484504,13,Sodium Phytate,sodium phytate
+open_beauty_facts:0850062484504,14,Citric Acid,citric acid
+open_beauty_facts:0850062484504,15,Sodium Hydroxide,sodium hydroxide
 open_beauty_facts:0850062527065,1,Water,water
 open_beauty_facts:0850062527065,2,Caprylic/Capric Triglyceride,caprylic capric triglyceride
 open_beauty_facts:0850062527065,3,VP/Eicosene Copolymer,vp eicosene copolymer
@@ -134775,6 +134885,30 @@ open_beauty_facts:3600523033942,32,SILICA,silica
 open_beauty_facts:3600523033942,33,TETRASODIUM EDTA,tetrasodium edta
 open_beauty_facts:3600523033942,34,PENTAERYTHRITYL TETRA-DI-T-BUTYL HYDROXYHYDROCINNAMATE,pentaerythrityl tetra-di-t-butyl hydroxyhydrocinnamate
 open_beauty_facts:3600523033942,35,NELUMBIUM SPECIOSUM EXTRACT / NELUMBIUM SPECIOSUM FLOWER EXTRACT. [+/-,nelumbium speciosum extract nelumbium speciosum flower extract
+open_beauty_facts:3600523036332,1,AQUA / WATER,water
+open_beauty_facts:3600523036332,2,CETEARYL ALCOHOL,cetearyl alcohol
+open_beauty_facts:3600523036332,3,DIMETHICONE,dimethicone
+open_beauty_facts:3600523036332,4,COCO-CAPRYLATE/CAPRATE,coco-caprylate caprate
+open_beauty_facts:3600523036332,5,CETYL ESTERS,cetyl esters
+open_beauty_facts:3600523036332,6,ISOPROPYL MYRISTATE,isopropyl myristate
+open_beauty_facts:3600523036332,7,AMODIMETHICONE,amodimethicone
+open_beauty_facts:3600523036332,8,PHENOXYETHANOL,phenoxyethanol
+open_beauty_facts:3600523036332,9,TRIDECETH-6,trideceth-6
+open_beauty_facts:3600523036332,10,ANISE ALCOHOL,anise alcohol
+open_beauty_facts:3600523036332,11,POLYQUATERNIUM-37,polyquaternium-37
+open_beauty_facts:3600523036332,12,TRIDECETH-10,trideceth-10
+open_beauty_facts:3600523036332,13,CHLORHEXIDINE DIGLUCONATE,chlorhexidine digluconate
+open_beauty_facts:3600523036332,14,LIMONENE,limonene
+open_beauty_facts:3600523036332,15,SIMMONDSIA CHINENSIS SEED OIL / JOJOBA SEED OIL,simmondsia chinensis seed oil jojoba seed oil
+open_beauty_facts:3600523036332,16,LINALOOL,linalool
+open_beauty_facts:3600523036332,17,CITRAL,citral
+open_beauty_facts:3600523036332,18,CITRONELLOL,citronellol
+open_beauty_facts:3600523036332,19,GERANIOL,geraniol
+open_beauty_facts:3600523036332,20,CITRUS AURANTIUM DULCIS PEEL OIL / ORANGE PEEL OIL,citrus aurantium dulcis peel oil orange peel oil
+open_beauty_facts:3600523036332,21,TETRAMETHYL ACETYLOCTAHYDRO NAPHTHALENES,tetramethyl acetyloctahydro naphthalenes
+open_beauty_facts:3600523036332,22,COUMARIN,coumarin
+open_beauty_facts:3600523036332,23,HEXYL CINNAMAL,hexyl cinnamal
+open_beauty_facts:3600523036332,24,PARFUM / FRAGRANCE,fragrance
 open_beauty_facts:3600523036349,1,Aqua / Water,water
 open_beauty_facts:3600523036349,2,Cetearyl Alcohol,cetearyl alcohol
 open_beauty_facts:3600523036349,3,Cocos Nucifera Oil / Coconut Oil,cocos nucifera oil coconut oil
@@ -139218,6 +139352,24 @@ open_beauty_facts:3600523997107,12,GERANIOL,geraniol
 open_beauty_facts:3600523997107,13,CITRONELLOL,citronellol
 open_beauty_facts:3600523997107,14,COUMARIN,coumarin
 open_beauty_facts:3600523997107,15,AMYL CINNAMAL,amyl cinnamal
+open_beauty_facts:3600524000028,1,ISODODECANE,isododecane
+open_beauty_facts:3600524000028,2,DIMETHICONE,dimethicone
+open_beauty_facts:3600524000028,3,DIMETHICONOL,dimethiconol
+open_beauty_facts:3600524000028,4,COCOS NUCIFERA / COCONUT OIL,cocos nucifera coconut oil
+open_beauty_facts:3600524000028,5,TOCOPHEROL,tocopherol
+open_beauty_facts:3600524000028,6,POGOSTEMON CABLIN OIL,pogostemon cablin oil
+open_beauty_facts:3600524000028,7,ANISE ALCOHOL,anise alcohol
+open_beauty_facts:3600524000028,8,SCLEROCHARYA BIRREA SEED OIL,sclerocharya birrea seed oil
+open_beauty_facts:3600524000028,9,CAMELLIA JAPONICA SEED OIL,camellia japonica seed oil
+open_beauty_facts:3600524000028,10,LIMONENE,limonene
+open_beauty_facts:3600524000028,11,LINALOOL,linalool
+open_beauty_facts:3600524000028,12,CAPRYLIC/CAPRIC TRIGLYCERIDE,caprylic capric triglyceride
+open_beauty_facts:3600524000028,13,LYRAL,lyral
+open_beauty_facts:3600524000028,14,GERANIOL,geraniol
+open_beauty_facts:3600524000028,15,TETRAMETHYL ACETYLOCTAHYDRO NAPHTHALENES,tetramethyl acetyloctahydro naphthalenes
+open_beauty_facts:3600524000028,16,COUMARIN,coumarin
+open_beauty_facts:3600524000028,17,HEXYL CINNAMAL,hexyl cinnamal
+open_beauty_facts:3600524000028,18,PARFUM / FRAGRANCE,fragrance
 open_beauty_facts:3600524017729,1,GLYCERIN,glycerin
 open_beauty_facts:3600524017729,2,DIMETHICONE,dimethicone
 open_beauty_facts:3600524017729,3,SACCHAROMYCES/ XYLINUM/BLACK TEA FERMENT,saccharomyces xylinum black tea ferment
@@ -140195,6 +140347,40 @@ open_beauty_facts:3600524229092,31,Potassium Sorbate,potassium sorbate
 open_beauty_facts:3600524229092,32,Tetrasodium EDTA,tetrasodium edta
 open_beauty_facts:3600524229092,33,Silica,silica
 open_beauty_facts:3600524229092,34,Bambusa Vulgaris Extract,bambusa vulgaris extract
+open_beauty_facts:3600524230449,1,Aqua / Water,water
+open_beauty_facts:3600524230449,2,Sodium Laureth Sulfate,sodium laureth sulfate
+open_beauty_facts:3600524230449,3,Glycol Distearate,glycol distearate
+open_beauty_facts:3600524230449,4,Sodium Chloride,sodium chloride
+open_beauty_facts:3600524230449,5,Cocamidopropyl Betaine,cocamidopropyl betaine
+open_beauty_facts:3600524230449,6,Dimethicone,dimethicone
+open_beauty_facts:3600524230449,7,Guar Hydroxypropyltrimonium Chloride,guar hydroxypropyltrimonium chloride
+open_beauty_facts:3600524230449,8,Cocamide MEA,cocamide mea
+open_beauty_facts:3600524230449,9,Coco-Betaine,coco-betaine
+open_beauty_facts:3600524230449,10,Sodium Benzoate,sodium benzoate
+open_beauty_facts:3600524230449,11,Sodium Hydroxide,sodium hydroxide
+open_beauty_facts:3600524230449,12,Hydroxycitronellal,hydroxycitronellal
+open_beauty_facts:3600524230449,13,Steareth-6,steareth-6
+open_beauty_facts:3600524230449,14,Phenoxyethanol,phenoxyethanol
+open_beauty_facts:3600524230449,15,Acetic Acid,acetic acid
+open_beauty_facts:3600524230449,16,PEG-100 Stearate,peg-100 stearate
+open_beauty_facts:3600524230449,17,Trideceth-10,trideceth-10
+open_beauty_facts:3600524230449,18,Trideceth-3,trideceth-3
+open_beauty_facts:3600524230449,19,Salicylic Acid,salicylic acid
+open_beauty_facts:3600524230449,20,Limonene,limonene
+open_beauty_facts:3600524230449,21,Fumaric Acid,fumaric acid
+open_beauty_facts:3600524230449,22,Linalool,linalool
+open_beauty_facts:3600524230449,23,Pinene,pinene
+open_beauty_facts:3600524230449,24,Amodimethicone,amodimethicone
+open_beauty_facts:3600524230449,25,Carbomer,carbomer
+open_beauty_facts:3600524230449,26,Carvone,carvone
+open_beauty_facts:3600524230449,27,Geranyl Acetate,geranyl acetate
+open_beauty_facts:3600524230449,28,Citric Acid,citric acid
+open_beauty_facts:3600524230449,29,Tetramethyl Acetyloctahydronaphthalenes,tetramethyl acetyloctahydronaphthalenes
+open_beauty_facts:3600524230449,30,Citrus Limon Peel Oil,citrus limon peel oil
+open_beauty_facts:3600524230449,31,Hexylene Glycol,hexylene glycol
+open_beauty_facts:3600524230449,32,Hexyl Cinnamal,hexyl cinnamal
+open_beauty_facts:3600524230449,33,Glycolic Acid,glycolic acid
+open_beauty_facts:3600524230449,34,Parfum / Fragrance,fragrance
 open_beauty_facts:3600524230548,1,Aqua / Water,water
 open_beauty_facts:3600524230548,2,Sodium Laureth Sulfate,sodium laureth sulfate
 open_beauty_facts:3600524230548,3,Cocamidopropyl Betaine,cocamidopropyl betaine
@@ -154166,6 +154352,30 @@ open_beauty_facts:3606000534797,21,phytosphingosine,phytosphingosine
 open_beauty_facts:3606000534797,22,xanthan gum,xanthan gum
 open_beauty_facts:3606000534797,23,polysorbate 20,polysorbate 20
 open_beauty_facts:3606000534797,24,polyglyceryl-3 diisostearate,polyglyceryl-3 diisostearate
+open_beauty_facts:3606000534872,1,AQUA/WATER/EAU,water
+open_beauty_facts:3606000534872,2,GLYCERIN,glycerin
+open_beauty_facts:3606000534872,3,CETEARYL ALCOHOL,cetearyl alcohol
+open_beauty_facts:3606000534872,4,PEG-40 STEARATE,peg-40 stearate
+open_beauty_facts:3606000534872,5,STEARYL ALCOHOL,stearyl alcohol
+open_beauty_facts:3606000534872,6,POTASSIUM PHOSPHATE,potassium phosphate
+open_beauty_facts:3606000534872,7,CERAMIDE NP,ceramide np
+open_beauty_facts:3606000534872,8,CERAMIDE AP,ceramide ap
+open_beauty_facts:3606000534872,9,CERAMIDE EOP,ceramide eop
+open_beauty_facts:3606000534872,10,CARBOMER,carbomer
+open_beauty_facts:3606000534872,11,GLYCERYL STEARATE,glyceryl stearate
+open_beauty_facts:3606000534872,12,BEHENTRIMONIUM METHOSULFATE,behentrimonium methosulfate
+open_beauty_facts:3606000534872,13,SODIUM LAUROYL LACTYLATE,sodium lauroyl lactylate
+open_beauty_facts:3606000534872,14,SODIUM HYALURONATE,sodium hyaluronate
+open_beauty_facts:3606000534872,15,CHOLESTEROL,cholesterol
+open_beauty_facts:3606000534872,16,PHENOXYETHANOL,phenoxyethanol
+open_beauty_facts:3606000534872,17,DISODIUM EDTA,disodium edta
+open_beauty_facts:3606000534872,18,DIPOTASSIUM PHOSPHATE,dipotassium phosphate
+open_beauty_facts:3606000534872,19,TOCOPHEROL,tocopherol
+open_beauty_facts:3606000534872,20,PHYTOSPHINGOSINE,phytosphingosine
+open_beauty_facts:3606000534872,21,XANTHAN GUM,xanthan gum
+open_beauty_facts:3606000534872,22,CETYL ALCOHOL,cetyl alcohol
+open_beauty_facts:3606000534872,23,POLYSORBATE 20,polysorbate 20
+open_beauty_facts:3606000534872,24,ETHYLHEXYLGLYCERIN (CODE F.I.L. D214633/3],ethylhexylglycerin code f.i.l. d214633 3
 open_beauty_facts:3606000535114,1,aqua,water
 open_beauty_facts:3606000535114,2,alcohol,alcohol
 open_beauty_facts:3606000535114,3,sorbitol,sorbitol
@@ -155137,50 +155347,36 @@ open_beauty_facts:3606000620841,41,POLYSORBATE 80,polysorbate 80
 open_beauty_facts:3606000620841,42,BENZOIC ACID,benzoic acid
 open_beauty_facts:3606000620841,43,PEG-100 STEARATE,peg-100 stearate
 open_beauty_facts:3606000620841,44,PEG-20 METHYL GLUCOSE SESQUISTEARATE,peg-20 methyl glucose sesquistearate
-open_beauty_facts:3606000620865,1,aqua/water/eau,water
-open_beauty_facts:3606000620865,2,glycerin,glycerin
-open_beauty_facts:3606000620865,3,butyrospermum parkii butter/shea butter,butyrospermum parkii butter shea butter
-open_beauty_facts:3606000620865,4,hydroxyethyl urea,hydroxyethyl urea
-open_beauty_facts:3606000620865,5,isopropyl palmitate,isopropyl palmitate
-open_beauty_facts:3606000620865,6,propanediol,propanediol
-open_beauty_facts:3606000620865,7,cetearyl alcohol,cetearyl alcohol
-open_beauty_facts:3606000620865,8,octyldodecanol,octyldodecanol
-open_beauty_facts:3606000620865,9,glycine,glycine
-open_beauty_facts:3606000620865,10,stearic acid,stearic acid
-open_beauty_facts:3606000620865,11,ceramide np,ceramide np
-open_beauty_facts:3606000620865,12,ceramide ap,ceramide ap
-open_beauty_facts:3606000620865,13,ceramide eop,ceramide eop
-open_beauty_facts:3606000620865,14,sorbitan tristearate,sorbitan tristearate
-open_beauty_facts:3606000620865,15,sorbitan oleate,sorbitan oleate
-open_beauty_facts:3606000620865,16,carbomer,carbomer
-open_beauty_facts:3606000620865,17,glyceryl stearate,glyceryl stearate
-open_beauty_facts:3606000620865,18,dimethicone,dimethicone
-open_beauty_facts:3606000620865,19,behentrimonium methosulfate,behentrimonium methosulfate
-open_beauty_facts:3606000620865,20,triethyl citrate,triethyl citrate
-open_beauty_facts:3606000620865,21,isohexadecane,isohexadecane
-open_beauty_facts:3606000620865,22,sodium pca,sodium pca
-open_beauty_facts:3606000620865,23,serine,serine
-open_beauty_facts:3606000620865,24,sodium lauroyl lactylate,sodium lauroyl lactylate
-open_beauty_facts:3606000620865,25,sodium hydroxide,sodium hydroxide
-open_beauty_facts:3606000620865,26,myristic acid,myristic acid
-open_beauty_facts:3606000620865,27,sodium hyaluronate,sodium hyaluronate
-open_beauty_facts:3606000620865,28,cholesterol,cholesterol
-open_beauty_facts:3606000620865,29,palmitic acid,palmitic acid
-open_beauty_facts:3606000620865,30,alanine,alanine
-open_beauty_facts:3606000620865,31,tocopherol,tocopherol
-open_beauty_facts:3606000620865,32,hydroxyacetophenone,hydroxyacetophenone
-open_beauty_facts:3606000620865,33,caprylyl glycol,caprylyl glycol
-open_beauty_facts:3606000620865,34,hydroxyethylpiperazine ethane sulfonic acid,hydroxyethylpiperazine ethane sulfonic acid
-open_beauty_facts:3606000620865,35,trisodium ethylenediamine disuccinate,trisodium ethylenediamine disuccinate
-open_beauty_facts:3606000620865,36,xanthan gum,xanthan gum
-open_beauty_facts:3606000620865,37,pentaerythrityl tetra-di-t-butyl hydroxyhydrocinnamate,pentaerythrityl tetra-di-t-butyl hydroxyhydrocinnamate
-open_beauty_facts:3606000620865,38,phytosphingosine,phytosphingosine
-open_beauty_facts:3606000620865,39,acrylamide/sodium acryloyldimethyltaurate copolymer,acrylamide sodium acryloyldimethyltaurate copolymer
-open_beauty_facts:3606000620865,40,acrylates/c10-30 alkyl acrylate crosspolymer,acrylates c10-30 alkyl acrylate crosspolymer
-open_beauty_facts:3606000620865,41,polysorbate 80,polysorbate 80
-open_beauty_facts:3606000620865,42,benzoic acid,benzoic acid
-open_beauty_facts:3606000620865,43,peg-100 stearate,peg-100 stearate
-open_beauty_facts:3606000620865,44,"peg-20 methyl glucose sesquistearate (code f,i,l, n70043466/1)",peg-20 methyl glucose sesquistearate
+open_beauty_facts:3606000620865,1,Aqua/Water/Eau,water
+open_beauty_facts:3606000620865,2,Glycerin,glycerin
+open_beauty_facts:3606000620865,3,Butyrospermum Parkii (Shea) Butter,butyrospermum parkii butter
+open_beauty_facts:3606000620865,4,Hydrogenated Polyisobutene,hydrogenated polyisobutene
+open_beauty_facts:3606000620865,5,Cetearyl Alcohol,cetearyl alcohol
+open_beauty_facts:3606000620865,6,Dimethicone,dimethicone
+open_beauty_facts:3606000620865,7,Glyceryl Stearate,glyceryl stearate
+open_beauty_facts:3606000620865,8,PEG-100 Stearate,peg-100 stearate
+open_beauty_facts:3606000620865,9,Cetyl Alcohol,cetyl alcohol
+open_beauty_facts:3606000620865,10,Hydroxyethylcellulose,hydroxyethylcellulose
+open_beauty_facts:3606000620865,11,Ceteareth-20,ceteareth-20
+open_beauty_facts:3606000620865,12,Ceteareth-12,ceteareth-12
+open_beauty_facts:3606000620865,13,Ceramide NP,ceramide np
+open_beauty_facts:3606000620865,14,Ceramide AP,ceramide ap
+open_beauty_facts:3606000620865,15,Ceramide EOP,ceramide eop
+open_beauty_facts:3606000620865,16,Carbomer,carbomer
+open_beauty_facts:3606000620865,17,Behentrimonium Methosulfate,behentrimonium methosulfate
+open_beauty_facts:3606000620865,18,Sodium Lauroyl Lactylate,sodium lauroyl lactylate
+open_beauty_facts:3606000620865,19,Sodium Hyaluronate,sodium hyaluronate
+open_beauty_facts:3606000620865,20,Cholesterol,cholesterol
+open_beauty_facts:3606000620865,21,Phenoxyethanol,phenoxyethanol
+open_beauty_facts:3606000620865,22,Caprylyl Glycol,caprylyl glycol
+open_beauty_facts:3606000620865,23,Disodium EDTA,disodium edta
+open_beauty_facts:3606000620865,24,Tocopherol,tocopherol
+open_beauty_facts:3606000620865,25,Phytosphingosine,phytosphingosine
+open_beauty_facts:3606000620865,26,Xanthan Gum,xanthan gum
+open_beauty_facts:3606000620865,27,Pentylene Glycol,pentylene glycol
+open_beauty_facts:3606000620865,28,Ethylhexylglycerin,ethylhexylglycerin
+open_beauty_facts:3606000620865,29,Sodium Hydroxide,sodium hydroxide
+open_beauty_facts:3606000620865,30,Citric Acid,citric acid
 open_beauty_facts:3606000620988,1,Aqua/Water/Eau,water
 open_beauty_facts:3606000620988,2,Glycerin,glycerin
 open_beauty_facts:3606000620988,3,Butyrospermum Parkii Butter/Shea Butter,butyrospermum parkii butter shea butter
@@ -203695,29 +203891,28 @@ open_beauty_facts:4064666589947,26,MAGNESIUM CHLORIDE,magnesium chloride
 open_beauty_facts:4064666589947,27,SODIUM CITRATE,sodium citrate
 open_beauty_facts:4064666589947,28,METHYLISOTHIAZOLINONE,methylisothiazolinone
 open_beauty_facts:4064666589947,29,SODIUM XYLENESULFONATE,sodium xylenesulfonate
-open_beauty_facts:4064666594040,1,WATER,water
-open_beauty_facts:4064666594040,2,STEARYL ALCOHOL,stearyl alcohol
-open_beauty_facts:4064666594040,3,BEHENTRIMONIUM CHLORIDE,behentrimonium chloride
-open_beauty_facts:4064666594040,4,CETYL ALCOHOL,cetyl alcohol
-open_beauty_facts:4064666594040,5,PROPYLENE GLYCOL,propylene glycol
-open_beauty_facts:4064666594040,6,QUATERNIUM-80,quaternium-80
-open_beauty_facts:4064666594040,7,PHENOXYETHANOL,phenoxyethanol
-open_beauty_facts:4064666594040,8,FRAGRANCE,fragrance
-open_beauty_facts:4064666594040,9,ISOPROPYL ALCOHOL,isopropyl alcohol
-open_beauty_facts:4064666594040,10,MALIC ACID,malic acid
-open_beauty_facts:4064666594040,11,AMINOMETHYL PROPANOL,aminomethyl propanol
-open_beauty_facts:4064666594040,12,GLYCERYL OLEATE,glyceryl oleate
-open_beauty_facts:4064666594040,13,TOCOPHERYL ACETATE,tocopheryl acetate
-open_beauty_facts:4064666594040,14,OLEIC ACID,oleic acid
-open_beauty_facts:4064666594040,15,SQUALANE,squalane
-open_beauty_facts:4064666594040,16,LINALOOL,linalool
-open_beauty_facts:4064666594040,17,CITRONELLOL,citronellol
-open_beauty_facts:4064666594040,18,CITRIC ACID,citric acid
-open_beauty_facts:4064666594040,19,HISTIDINE,histidine
-open_beauty_facts:4064666594040,20,LECITHIN,lecithin
-open_beauty_facts:4064666594040,21,ASCORBYL PALMITATE,ascorbyl palmitate
-open_beauty_facts:4064666594040,22,TOCOPHEROL,tocopherol
-open_beauty_facts:4064666594040,23,HYDROGENATED PALM GLYCERIDES CITRATE,hydrogenated palm glycerides citrate
+open_beauty_facts:4064666594040,1,Aqua/Water/Eau,water
+open_beauty_facts:4064666594040,2,Stearyl Alcohol,stearyl alcohol
+open_beauty_facts:4064666594040,3,Behentrimonium Chloride,behentrimonium chloride
+open_beauty_facts:4064666594040,4,Cetyl Alcohol,cetyl alcohol
+open_beauty_facts:4064666594040,5,Propylene Glycol,propylene glycol
+open_beauty_facts:4064666594040,6,Quaternium-80,quaternium-80
+open_beauty_facts:4064666594040,7,Phenoxyethanol,phenoxyethanol
+open_beauty_facts:4064666594040,8,Parfum/Fragrance,fragrance
+open_beauty_facts:4064666594040,9,Isopropyl Alcohol,isopropyl alcohol
+open_beauty_facts:4064666594040,10,Malic Acid,malic acid
+open_beauty_facts:4064666594040,11,Squalane,squalane
+open_beauty_facts:4064666594040,12,Tetramethyl Acetyloctahydronaphthalenes,tetramethyl acetyloctahydronaphthalenes
+open_beauty_facts:4064666594040,13,Linalool,linalool
+open_beauty_facts:4064666594040,14,Citronellol,citronellol
+open_beauty_facts:4064666594040,15,Citric Acid,citric acid
+open_beauty_facts:4064666594040,16,Dimethyl Phenethyl Acetate,dimethyl phenethyl acetate
+open_beauty_facts:4064666594040,17,Geranyl Acetate,geranyl acetate
+open_beauty_facts:4064666594040,18,Histidine,histidine
+open_beauty_facts:4064666594040,19,Lecithin,lecithin
+open_beauty_facts:4064666594040,20,Ascorbyl Palmitate,ascorbyl palmitate
+open_beauty_facts:4064666594040,21,Tocopherol,tocopherol
+open_beauty_facts:4064666594040,22,Hydrogenated Palm Glycerides Citrate,hydrogenated palm glycerides citrate
 open_beauty_facts:4064666847887,1,Aqua,water
 open_beauty_facts:4064666847887,2,Propane,propane
 open_beauty_facts:4064666847887,3,Butane,butane
@@ -225163,6 +225358,16 @@ open_beauty_facts:4070765001488,13,Potassium Sorbate,potassium sorbate
 open_beauty_facts:4070765001488,14,Tetramethyl Acetyloctahydronaphthalenes,tetramethyl acetyloctahydronaphthalenes
 open_beauty_facts:4070765001488,15,Citric Acid,citric acid
 open_beauty_facts:4070765001488,16,Sodium Hydroxide,sodium hydroxide
+open_beauty_facts:4070765001525,1,Aqua,water
+open_beauty_facts:4070765001525,2,Alcohol denat,alcohol denat
+open_beauty_facts:4070765001525,3,Glycerin,glycerin
+open_beauty_facts:4070765001525,4,Phenoxyethanol,phenoxyethanol
+open_beauty_facts:4070765001525,5,Sodium Benzoate,sodium benzoate
+open_beauty_facts:4070765001525,6,Parfum,fragrance
+open_beauty_facts:4070765001525,7,Allantoin,allantoin
+open_beauty_facts:4070765001525,8,Caprylyl/Capryl Glucoside,caprylyl capryl glucoside
+open_beauty_facts:4070765001525,9,Benzoic Acid,benzoic acid
+open_beauty_facts:4070765001525,10,Dehydroacetic Acid,dehydroacetic acid
 open_beauty_facts:4070765001624,1,Aqua,water
 open_beauty_facts:4070765001624,2,Glycerin,glycerin
 open_beauty_facts:4070765001624,3,Ricinus Communis Seed Oil,ricinus communis seed oil
@@ -278553,6 +278758,23 @@ open_beauty_facts:6223013530904,13,Cocamidopropyl Betaine,cocamidopropyl betaine
 open_beauty_facts:6223013530904,14,Sodium Fluoride,sodium fluoride
 open_beauty_facts:6223013530904,15,Sodium Saccharin,sodium saccharin
 open_beauty_facts:6223013530904,16,Sodium Methyl Cocoyt Taurate,sodium methyl cocoyt taurate
+open_beauty_facts:6224008073390,1,Hydroxyethyl cellulose,hydroxyethyl cellulose
+open_beauty_facts:6224008073390,2,Di sodium EDTA,di sodium edta
+open_beauty_facts:6224008073390,3,Triethanolamine,triethanolamine
+open_beauty_facts:6224008073390,4,Aloe vera extract,aloe vera extract
+open_beauty_facts:6224008073390,5,Chamomile extract,chamomile extract
+open_beauty_facts:6224008073390,6,Hydrogenated castor oil,hydrogenated castor oil
+open_beauty_facts:6224008073390,7,Polysorbate 80,polysorbate 80
+open_beauty_facts:6224008073390,8,Panthenol,panthenol
+open_beauty_facts:6224008073390,9,Ethyl alcohol,ethyl alcohol
+open_beauty_facts:6224008073390,10,Glycerin,glycerin
+open_beauty_facts:6224008073390,11,Almond oil,almond oil
+open_beauty_facts:6224008073390,12,Vitamin E,tocopherol
+open_beauty_facts:6224008073390,13,Rosemary extract,rosemary extract
+open_beauty_facts:6224008073390,14,Allantoin,allantoin
+open_beauty_facts:6224008073390,15,Phenoxyethanol,phenoxyethanol
+open_beauty_facts:6224008073390,16,DMDM hydantoin,dmdm hydantoin
+open_beauty_facts:6224008073390,17,Water,water
 open_beauty_facts:6224010520509,1,Serenoa Serrulata Fruit Extract Panax Ginseng Root Extract Caffeine,serenoa serrulata fruit extract panax ginseng root extract caffeine
 open_beauty_facts:6224010520509,2,Zingibe Officinale Oil,zingibe officinale oil
 open_beauty_facts:6224010520509,3,Biotin,biotin
@@ -311442,6 +311664,13 @@ open_beauty_facts:8006530040983,29,Cinnamal,cinnamal
 open_beauty_facts:8006530040983,30,Carvone,carvone
 open_beauty_facts:8006530040983,31,Benzyl Alcohol,benzyl alcohol
 open_beauty_facts:8006530040983,32,Anethole,anethole
+open_beauty_facts:8006530116558,1,AQUA,water
+open_beauty_facts:8006530116558,2,CITRIC ACID,citric acid
+open_beauty_facts:8006530116558,3,SODIUM CITRATE,sodium citrate
+open_beauty_facts:8006530116558,4,SODIUM BENZOATE,sodium benzoate
+open_beauty_facts:8006530116558,5,PEG-40 HYDROGENATED CASTOR OIL,peg-40 hydrogenated castor oil
+open_beauty_facts:8006530116558,6,SORBITAN CAPRYLATE,sorbitan caprylate
+open_beauty_facts:8006530116558,7,DISODIUM EDTA,disodium edta
 open_beauty_facts:8006530119900,1,Aqua,water
 open_beauty_facts:8006530119900,2,Sodium Laureth Sulfate,sodium laureth sulfate
 open_beauty_facts:8006530119900,3,Sodium Xylenesulfonate,sodium xylenesulfonate
@@ -339263,6 +339492,31 @@ open_beauty_facts:8683829431365,41,Citronellol,citronellol
 open_beauty_facts:8683829431365,42,Hydroxycitronellal,hydroxycitronellal
 open_beauty_facts:8683829431365,43,Alpha-Isomethyl Ionone,alpha-isomethyl ionone
 open_beauty_facts:8683829431365,44,Linalool,linalool
+open_beauty_facts:8683829431556,1,PEG-7 Glyceryl Cocoate,peg-7 glyceryl cocoate
+open_beauty_facts:8683829431556,2,Aqua,water
+open_beauty_facts:8683829431556,3,Niacinamide,niacinamide
+open_beauty_facts:8683829431556,4,Sodium Cocoamphoacetate,sodium cocoamphoacetate
+open_beauty_facts:8683829431556,5,Lauryl Glucoside,lauryl glucoside
+open_beauty_facts:8683829431556,6,Caprylyl Glycol,caprylyl glycol
+open_beauty_facts:8683829431556,7,Glycerin,glycerin
+open_beauty_facts:8683829431556,8,Sodium Cocoyl Glutamate,sodium cocoyl glutamate
+open_beauty_facts:8683829431556,9,Sodium Lauryl Glucose Carboxylate,sodium lauryl glucose carboxylate
+open_beauty_facts:8683829431556,10,PEG-40 Hydrogenated Castor Oil,peg-40 hydrogenated castor oil
+open_beauty_facts:8683829431556,11,Panthenol,panthenol
+open_beauty_facts:8683829431556,12,Phenoxyethanol,phenoxyethanol
+open_beauty_facts:8683829431556,13,Caprylhydroxamic Acid,caprylhydroxamic acid
+open_beauty_facts:8683829431556,14,Citric Acid,citric acid
+open_beauty_facts:8683829431556,15,Ethylhexylglycerin,ethylhexylglycerin
+open_beauty_facts:8683829431556,16,Sodium Benzoate,sodium benzoate
+open_beauty_facts:8683829431556,17,Potassium Sorbate,potassium sorbate
+open_beauty_facts:8683829431556,18,Centella Asiatica Leaf Extract,centella asiatica leaf extract
+open_beauty_facts:8683829431556,19,Chamomilla Recutita Flower Extract,chamomilla recutita flower extract
+open_beauty_facts:8683829431556,20,Cucumis Sativus Fruit Extract,cucumis sativus fruit extract
+open_beauty_facts:8683829431556,21,Camellia Sinensis Leaf Extract,camellia sinensis leaf extract
+open_beauty_facts:8683829431556,22,Aloe Barbadensis Leaf Juice,aloe barbadensis leaf juice
+open_beauty_facts:8683829431556,23,Calendula Officinalis Flower Extract,calendula officinalis flower extract
+open_beauty_facts:8683829431556,24,Panax Ginseng Root Extract,panax ginseng root extract
+open_beauty_facts:8683829431556,25,Panax Ginseng Seed Oil,panax ginseng seed oil
 open_beauty_facts:8683835110179,1,Aqua,water
 open_beauty_facts:8683835110179,2,Sodium C14-16 Olefin Sulfonate,sodium c14-16 olefin sulfonate
 open_beauty_facts:8683835110179,3,Cocamidopropyl Betaine,cocamidopropyl betaine
@@ -372057,6 +372311,27 @@ open_beauty_facts:8720181748523,13,citrus aurantium peel oil,citrus aurantium pe
 open_beauty_facts:8720181748523,14,hexyl cinnamal,hexyl cinnamal
 open_beauty_facts:8720181748523,15,limonene,limonene
 open_beauty_facts:8720181748523,16,linalool,linalool
+open_beauty_facts:8720181750403,1,Aqua,water
+open_beauty_facts:8720181750403,2,Sodium Laureth Sulfate,sodium laureth sulfate
+open_beauty_facts:8720181750403,3,Glycerin,glycerin
+open_beauty_facts:8720181750403,4,Cocamidopropyl Betaine,cocamidopropyl betaine
+open_beauty_facts:8720181750403,5,Sodium Chloride,sodium chloride
+open_beauty_facts:8720181750403,6,Parfum,fragrance
+open_beauty_facts:8720181750403,7,Sodium Benzoate,sodium benzoate
+open_beauty_facts:8720181750403,8,Citric Acid,citric acid
+open_beauty_facts:8720181750403,9,Lactic Acid,lactic acid
+open_beauty_facts:8720181750403,10,Disodium EDTA,disodium edta
+open_beauty_facts:8720181750403,11,PPG-6,ppg-6
+open_beauty_facts:8720181750403,12,Saccharide Isomerate,saccharide isomerate
+open_beauty_facts:8720181750403,13,Citrus Aurantium Peel Oil,citrus aurantium peel oil
+open_beauty_facts:8720181750403,14,Geraniol,geraniol
+open_beauty_facts:8720181750403,15,Limonene,limonene
+open_beauty_facts:8720181750403,16,Linalool,linalool
+open_beauty_facts:8720181750403,17,Tetramethyl Acetyloctahydronaphthalenes,tetramethyl acetyloctahydronaphthalenes
+open_beauty_facts:8720181750403,18,Vanillin,vanillin
+open_beauty_facts:8720181750403,19,CI 17200,ci 17200
+open_beauty_facts:8720181750403,20,CI 19140,ci 19140
+open_beauty_facts:8720181750403,21,CI 42090,ci 42090
 open_beauty_facts:8720181754647,1,Aqua,water
 open_beauty_facts:8720181754647,2,Sodium Laureth Sulfate,sodium laureth sulfate
 open_beauty_facts:8720181754647,3,Glycerin,glycerin
@@ -382109,6 +382384,21 @@ open_beauty_facts:8851932411400,9,ACRYLATES/BEHENETH-25 METHACRYLATE COPOLYMER,a
 open_beauty_facts:8851932411400,10,SODIUM HYDROXIDE,sodium hydroxide
 open_beauty_facts:8851932411400,11,CITRUS AURANTIUM BERGAMIA (BERGAMOT) FRUIT OIL,citrus aurantium bergamia fruit oil
 open_beauty_facts:8851932411400,12,SEA SALT,sea salt
+open_beauty_facts:8851932418140,1,Water,water
+open_beauty_facts:8851932418140,2,Sodium Laureth Sulfate,sodium laureth sulfate
+open_beauty_facts:8851932418140,3,Cocamidopropyl Betaine,cocamidopropyl betaine
+open_beauty_facts:8851932418140,4,Dimethiconol,dimethiconol
+open_beauty_facts:8851932418140,5,Sodium Chloride,sodium chloride
+open_beauty_facts:8851932418140,6,Perfume,fragrance
+open_beauty_facts:8851932418140,7,Menthol,menthol
+open_beauty_facts:8851932418140,8,Citric Acid,citric acid
+open_beauty_facts:8851932418140,9,Tea-Dodecylbenzenesulfonate,tea-dodecylbenzenesulfonate
+open_beauty_facts:8851932418140,10,Sodium Benzoate,sodium benzoate
+open_beauty_facts:8851932418140,11,Polyquaternium Crosspolymer-2,polyquaternium crosspolymer-2
+open_beauty_facts:8851932418140,12,Urea,urea
+open_beauty_facts:8851932418140,13,Helianthus Annuus (Sunflower) Seed Oil,helianthus annuus seed oil
+open_beauty_facts:8851932418140,14,Acrylamidopropyltrimonium Chloride/Acrylamide Copolymer,acrylamidopropyltrimonium chloride acrylamide copolymer
+open_beauty_facts:8851932418140,15,Citrus Aurantifolia (Lime) Juice,citrus aurantifolia juice
 open_beauty_facts:8851932426862,1,Myristic Acid,myristic acid
 open_beauty_facts:8851932426862,2,Glycerin,glycerin
 open_beauty_facts:8851932426862,3,Aqua,water
@@ -392795,6 +393085,26 @@ open_beauty_facts:8906090575942,34,Fragrance,fragrance
 open_beauty_facts:8906090575942,35,Disodium EDTA,disodium edta
 open_beauty_facts:8906090575942,36,CI 45100,ci 45100
 open_beauty_facts:8906090575942,37,CI 42090,ci 42090
+open_beauty_facts:8906090575959,1,Aqua,water
+open_beauty_facts:8906090575959,2,Sodium C14-16 Olefin Sulfonate,sodium c14-16 olefin sulfonate
+open_beauty_facts:8906090575959,3,Cocamidopropyl Betaine,cocamidopropyl betaine
+open_beauty_facts:8906090575959,4,Cocamide MEA,cocamide mea
+open_beauty_facts:8906090575959,5,Glycol Distearate,glycol distearate
+open_beauty_facts:8906090575959,6,Sodium Chloride,sodium chloride
+open_beauty_facts:8906090575959,7,Dimethicone,dimethicone
+open_beauty_facts:8906090575959,8,Acrylates Copolymer,acrylates copolymer
+open_beauty_facts:8906090575959,9,Disodium EDTA,disodium edta
+open_beauty_facts:8906090575959,10,DMDM Hydantoin,dmdm hydantoin
+open_beauty_facts:8906090575959,11,Citric Acid,citric acid
+open_beauty_facts:8906090575959,12,Polyquaternium-7,polyquaternium-7
+open_beauty_facts:8906090575959,13,Parfum,fragrance
+open_beauty_facts:8906090575959,14,Sodium Hydroxide,sodium hydroxide
+open_beauty_facts:8906090575959,15,Sodium Benzoate,sodium benzoate
+open_beauty_facts:8906090575959,16,Phenoxyethanol,phenoxyethanol
+open_beauty_facts:8906090575959,17,Benzophenone-4,benzophenone-4
+open_beauty_facts:8906090575959,18,Menthol,menthol
+open_beauty_facts:8906090575959,19,CI 42090,ci 42090
+open_beauty_facts:8906090575959,20,CI 19140,ci 19140
 open_beauty_facts:8906090575966,1,Demineralized Water,demineralized water
 open_beauty_facts:8906090575966,2,Sodium C14-C16 Olefin Sulfonate,sodium c14-c16 olefin sulfonate
 open_beauty_facts:8906090575966,3,Dimethiconol,dimethiconol
@@ -392833,6 +393143,46 @@ open_beauty_facts:8906090575966,35,Fragrance,fragrance
 open_beauty_facts:8906090575966,36,Disodium EDTA,disodium edta
 open_beauty_facts:8906090575966,37,CI 45100,ci 45100
 open_beauty_facts:8906090575966,38,CI 42090,ci 42090
+open_beauty_facts:8906090576659,1,Demineralized Water,demineralized water
+open_beauty_facts:8906090576659,2,Cetearyl Alcohol,cetearyl alcohol
+open_beauty_facts:8906090576659,3,Glyceryl Monostearate,glyceryl monostearate
+open_beauty_facts:8906090576659,4,Stearic Acid,stearic acid
+open_beauty_facts:8906090576659,5,Glyceryl Stearate,glyceryl stearate
+open_beauty_facts:8906090576659,6,Walnut Shell,walnut shell
+open_beauty_facts:8906090576659,7,Vegetable Glycerine,vegetable glycerine
+open_beauty_facts:8906090576659,8,Sunflower Oil,sunflower oil
+open_beauty_facts:8906090576659,9,Propylene Glycol,propylene glycol
+open_beauty_facts:8906090576659,10,Caprylic/Capric Triglyceride,caprylic capric triglyceride
+open_beauty_facts:8906090576659,11,C12-20 Alkyl Glucoside,c12-20 alkyl glucoside
+open_beauty_facts:8906090576659,12,Cocoa Butter,cocoa butter
+open_beauty_facts:8906090576659,13,Niacinamide,niacinamide
+open_beauty_facts:8906090576659,14,Shea Butter,shea butter
+open_beauty_facts:8906090576659,15,Titanium Dioxide,titanium dioxide
+open_beauty_facts:8906090576659,16,Cetearyl Glucoside,cetearyl glucoside
+open_beauty_facts:8906090576659,17,Fragrance,fragrance
+open_beauty_facts:8906090576659,18,Dunaliella Salina Extract,dunaliella salina extract
+open_beauty_facts:8906090576659,19,Hydrolysed Amorphous Silica,hydrolysed amorphous silica
+open_beauty_facts:8906090576659,20,Mallotus Japonicus Extract,mallotus japonicus extract
+open_beauty_facts:8906090576659,21,Potassium Cocoyl Glycinate,potassium cocoyl glycinate
+open_beauty_facts:8906090576659,22,Potassium Hydroxide,potassium hydroxide
+open_beauty_facts:8906090576659,23,Potassium Cocoyl Hydrolysed Collagen,potassium cocoyl hydrolysed collagen
+open_beauty_facts:8906090576659,24,Disodium EDTA,disodium edta
+open_beauty_facts:8906090576659,25,Phenoxyethanol,phenoxyethanol
+open_beauty_facts:8906090576659,26,Ethylhexylglycerin,ethylhexylglycerin
+open_beauty_facts:8906090576659,27,Phenethyl Alcohol,phenethyl alcohol
+open_beauty_facts:8906090576659,28,Potassium Sorbate,potassium sorbate
+open_beauty_facts:8906090576659,29,Sodium Benzoate,sodium benzoate
+open_beauty_facts:8906090576659,30,Tocopheryl Acetate,tocopheryl acetate
+open_beauty_facts:8906090576659,31,Potassium Hydroxide,potassium hydroxide
+open_beauty_facts:8906090576659,32,Tetrahydroxypropyl Ethylenediamine,tetrahydroxypropyl ethylenediamine
+open_beauty_facts:8906090576659,33,Tocopheryl Acetate,tocopheryl acetate
+open_beauty_facts:8906090576659,34,Potassium Hydroxide,potassium hydroxide
+open_beauty_facts:8906090576659,35,Tetrahydroxypropyl Ethylenediamine,tetrahydroxypropyl ethylenediamine
+open_beauty_facts:8906090576659,36,CI 14720,ci 14720
+open_beauty_facts:8906090576659,37,CI 15985,ci 15985
+open_beauty_facts:8906090576659,38,CI 19140,ci 19140
+open_beauty_facts:8906090576659,39,CI 42090,ci 42090
+open_beauty_facts:8906090576659,40,Hydroxyhydrocinnamate,hydroxyhydrocinnamate
 open_beauty_facts:8906090577380,1,Demineralized Water,demineralized water
 open_beauty_facts:8906090577380,2,Sodium C14-16 Olefin Sulfonate,sodium c14-16 olefin sulfonate
 open_beauty_facts:8906090577380,3,Propylene Glycol,propylene glycol
@@ -392862,6 +393212,27 @@ open_beauty_facts:8906090577380,26,Titanium Dioxide,titanium dioxide
 open_beauty_facts:8906090577380,27,TEA-Dodecylbenzenesulfonate,tea-dodecylbenzenesulfonate
 open_beauty_facts:8906090577380,28,Sodium Hydroxide,sodium hydroxide
 open_beauty_facts:8906090577380,29,Citric Acid,citric acid
+open_beauty_facts:8906090577939,1,Demineralized Water,demineralized water
+open_beauty_facts:8906090577939,2,Cocamidopropyl Betaine,cocamidopropyl betaine
+open_beauty_facts:8906090577939,3,Dimethicone,dimethicone
+open_beauty_facts:8906090577939,4,Amidoethicone,amidoethicone
+open_beauty_facts:8906090577939,5,Polyquaternium-7,polyquaternium-7
+open_beauty_facts:8906090577939,6,Phenoxyethanol,phenoxyethanol
+open_beauty_facts:8906090577939,7,Caprylic/Capric Triglyceride,caprylic capric triglyceride
+open_beauty_facts:8906090577939,8,Cetearyl Alcohol,cetearyl alcohol
+open_beauty_facts:8906090577939,9,Ceteareth-20,ceteareth-20
+open_beauty_facts:8906090577939,10,Ceteareth-30,ceteareth-30
+open_beauty_facts:8906090577939,11,Glyceryl Stearate,glyceryl stearate
+open_beauty_facts:8906090577939,12,Stearic Acid,stearic acid
+open_beauty_facts:8906090577939,13,Glycerin,glycerin
+open_beauty_facts:8906090577939,14,Polyquaternium-10,polyquaternium-10
+open_beauty_facts:8906090577939,15,Polyquaternium-47,polyquaternium-47
+open_beauty_facts:8906090577939,16,Fragrance,fragrance
+open_beauty_facts:8906090577939,17,Potassium Sorbate,potassium sorbate
+open_beauty_facts:8906090577939,18,Propylene Glycol,propylene glycol
+open_beauty_facts:8906090577939,19,Disodium EDTA,disodium edta
+open_beauty_facts:8906090577939,20,Sodium Benzoate,sodium benzoate
+open_beauty_facts:8906090577939,21,DMDM Hydantoin,dmdm hydantoin
 open_beauty_facts:8906101654116,1,Heavy Liquid Paraffin,heavy liquid paraffin
 open_beauty_facts:8906101654116,2,crocrystalline Wax,crocrystalline wax
 open_beauty_facts:8906101654116,3,Hard Paraffin Wax,hard paraffin wax
@@ -412600,387 +412971,800 @@ round_lab:vita-niacinamide-dark-spot-mask,21,Coptis Japonica Root Extract,coptis
 round_lab:vita-niacinamide-dark-spot-mask,22,Hydrogenated Lecithin,hydrogenated lecithin
 round_lab:vita-niacinamide-dark-spot-mask,23,Carbomer,carbomer
 round_lab:vita-niacinamide-dark-spot-mask,24,Disodium EDTA,disodium edta
-open_beauty_facts:0022796913067,1,Water (Aqua),water
-open_beauty_facts:0022796913067,2,Cetearyl Alcohol,cetearyl alcohol
-open_beauty_facts:0022796913067,3,Dimethicone,dimethicone
-open_beauty_facts:0022796913067,4,Glycerin,glycerin
-open_beauty_facts:0022796913067,5,Behentrimonium Chloride,behentrimonium chloride
-open_beauty_facts:0022796913067,6,Cyclopentasiloxane,cyclopentasiloxane
-open_beauty_facts:0022796913067,7,Parfum (Fragrance),fragrance
-open_beauty_facts:0022796913067,8,Cocos Nucifera (Coconut) Fruit Extract,cocos nucifera fruit extract
-open_beauty_facts:0022796913067,9,Glycine Soja (Soybean) Oil,glycine soja oil
-open_beauty_facts:0022796913067,10,Albumen,albumen
-open_beauty_facts:0022796913067,11,Amodimethicone,amodimethicone
-open_beauty_facts:0022796913067,12,Cetrimonium Chloride,cetrimonium chloride
-open_beauty_facts:0022796913067,13,Trideceth-12,trideceth-12
-open_beauty_facts:0022796913067,14,DMDM Hydantoin,dmdm hydantoin
-open_beauty_facts:0022796913067,15,Disodium EDTA,disodium edta
-open_beauty_facts:0022796913067,16,Citric Acid,citric acid
-open_beauty_facts:0022796913067,17,Coumarin,coumarin
-open_beauty_facts:0022796913067,18,Hexyl Cinnamal,hexyl cinnamal
-open_beauty_facts:0022796913067,19,Linalool,linalool
-open_beauty_facts:0022796913067,20,Sodium Benzoate,sodium benzoate
-open_beauty_facts:0022796913067,21,Fragrance (Parfum),fragrance
-open_beauty_facts:0199874402925,1,Cocos Nucifera (Coconut) Oil,cocos nucifera oil
-open_beauty_facts:0199874402925,2,Magnesium Hydroxide,magnesium hydroxide
-open_beauty_facts:0199874402925,3,Manihot Esculenta (Tapioca) Root Starch,manihot esculenta root starch
-open_beauty_facts:0199874402925,4,Cera Alba (Beeswax),cera alba
-open_beauty_facts:0199874402925,5,Butyrospermum Parkii (Shea) Butter,butyrospermum parkii butter
-open_beauty_facts:0199874402925,6,Caprylic/Capric Triglyceride,caprylic capric triglyceride
-open_beauty_facts:0199874402925,7,Maranta Arundinacea (Arrowroot) Root Powder,maranta arundinacea root powder
-open_beauty_facts:0199874402925,8,Candelilla Cera,candelilla cera
-open_beauty_facts:0199874402925,9,Helianthus Annuus (Sunflower) Seed Oil,helianthus annuus seed oil
-open_beauty_facts:0199874402925,10,Tocopherol,tocopherol
-open_beauty_facts:0199874402925,11,Vanilla Planifolia Fruit Extract,vanilla planifolia fruit extract
-open_beauty_facts:0199874402925,12,Bambusa (Bamboo) Stem Extract,bambusa stem extract
-open_beauty_facts:0199874402925,13,Eugenia Caryophyllus (Clove) Flower Oil,eugenia caryophyllus flower oil
-open_beauty_facts:0199874402925,14,Cinnamomum Zeylanicum (Cinnamon) Bark Oil,cinnamomum zeylanicum bark oil
-open_beauty_facts:0199874402925,15,Cinnamomum Zeylanicum (Cinnamon) Leaf Oil,cinnamomum zeylanicum leaf oil
-open_beauty_facts:0380610430603,1,Roflumilast,roflumilast
-open_beauty_facts:0380610430603,2,ceteareth-10 phosphate,ceteareth-10 phosphate
-open_beauty_facts:0380610430603,3,cetearyl phosphate,cetearyl phosphate
-open_beauty_facts:0380610430603,4,cetostearyl alcohol,cetostearyl alcohol
-open_beauty_facts:0380610430603,5,diethylene glycol monoethyl ether,diethylene glycol monoethyl ether
-open_beauty_facts:0380610430603,6,hexylene glycol,hexylene glycol
-open_beauty_facts:0380610430603,7,isopropyl palmitate,isopropyl palmitate
-open_beauty_facts:0380610430603,8,methylparaben,methylparaben
-open_beauty_facts:0380610430603,9,propylparaben,propylparaben
-open_beauty_facts:0380610430603,10,purified water,water
-open_beauty_facts:0380610430603,11,sodium hydroxide,sodium hydroxide
-open_beauty_facts:0380610430603,12,white petrolatum,white petrolatum
-open_beauty_facts:0722510927584,1,WATER,water
-open_beauty_facts:0722510927584,2,GLYCERIN,glycerin
-open_beauty_facts:0722510927584,3,CETYL ALCOHOL DIMETHICONE,cetyl alcohol dimethicone
-open_beauty_facts:0722510927584,4,ISOPROPYL MYRISTATE,isopropyl myristate
-open_beauty_facts:0722510927584,5,ALUMINUM STARCH OCTENYLSUCCINATE,aluminum starch octenylsuccinate
-open_beauty_facts:0810129110043,1,Caprylic/Capric Triglyceride,caprylic capric triglyceride
-open_beauty_facts:0810129110043,2,Diisooctyl Succinate,diisooctyl succinate
-open_beauty_facts:0810129110043,3,Butyloctyl Salicylate,butyloctyl salicylate
-open_beauty_facts:0810129110043,4,Propanediol,propanediol
-open_beauty_facts:0810129110043,5,Glycerin,glycerin
-open_beauty_facts:0810129110043,6,Cetearyl Olivate,cetearyl olivate
-open_beauty_facts:0810129110043,7,Polyhydroxystearic Acid,polyhydroxystearic acid
-open_beauty_facts:0810129110043,8,Sorbitan Olivate,sorbitan olivate
-open_beauty_facts:0810129110043,9,Bisabolol,bisabolol
-open_beauty_facts:0810129110043,10,Pongamia Pinnata Seed Extract,pongamia pinnata seed extract
-open_beauty_facts:0810129110043,11,Zingiber Officinale Root Extract,zingiber officinale root extract
-open_beauty_facts:0810129110043,12,Tetrahydrodiferuloylmethane,tetrahydrodiferuloylmethane
-open_beauty_facts:0810129110043,13,Tetrahydrodemethoxydiferuloylmethane,tetrahydrodemethoxydiferuloylmethane
-open_beauty_facts:0810129110043,14,Tetrahydrobisdemethoxydiferuloylmethane,tetrahydrobisdemethoxydiferuloylmethane
-open_beauty_facts:0810129110043,15,Calendula Officinalis Flower Extract,calendula officinalis flower extract
-open_beauty_facts:0810129110043,16,Camellia Sinensis Leaf Extract,camellia sinensis leaf extract
-open_beauty_facts:0810129110043,17,Chamomilla Recutita Flower Extract,chamomilla recutita flower extract
-open_beauty_facts:0810129110043,18,Centella Asiatica Extract,centella asiatica extract
-open_beauty_facts:0810129110043,19,Phenoxyethanol,phenoxyethanol
-open_beauty_facts:0810129110043,20,Polyglyceryl-4 Laurate/Succinate,polyglyceryl-4 laurate succinate
-open_beauty_facts:0810129110043,21,Lauroyl Lysine,lauroyl lysine
-open_beauty_facts:0810129110043,22,Triethoxycaprylylsilane,triethoxycaprylylsilane
-open_beauty_facts:0810129110043,23,Arachidyl Alcohol,arachidyl alcohol
-open_beauty_facts:0810129110043,24,Silica,silica
-open_beauty_facts:0810129110043,25,Xanthan Gum,xanthan gum
-open_beauty_facts:0810129110043,26,Potassium Cetyl Phosphate,potassium cetyl phosphate
-open_beauty_facts:0810129110043,27,Behenyl Alcohol,behenyl alcohol
-open_beauty_facts:0810129110043,28,Caprylyl Glycol,caprylyl glycol
-open_beauty_facts:0810129110043,29,VP/Eicosene Copolymer,vp eicosene copolymer
-open_beauty_facts:0810129110043,30,Arachidyl Glucoside,arachidyl glucoside
-open_beauty_facts:0810129110043,31,Octyldodecanol,octyldodecanol
-open_beauty_facts:0810129110043,32,Jojoba Esters,jojoba esters
-open_beauty_facts:0810129110043,33,Trihydroxystearin,trihydroxystearin
-open_beauty_facts:0810129110043,34,Tetrasodium Glutamate Diacetate,tetrasodium glutamate diacetate
-open_beauty_facts:0810129110043,35,Ethylhexylglycerin,ethylhexylglycerin
-open_beauty_facts:0810129110043,36,Tocopheryl Acetate,tocopheryl acetate
-open_beauty_facts:0810129110043,37,Cetyl Alcohol,cetyl alcohol
-open_beauty_facts:0810129110043,38,Tin Oxide,tin oxide
-open_beauty_facts:0810129110043,39,Titanium Dioxide (CI 77891),titanium dioxide
-open_beauty_facts:0810129110043,40,Mica,mica
-open_beauty_facts:0850062484504,1,Water,water
-open_beauty_facts:0850062484504,2,Glycerin,glycerin
-open_beauty_facts:0850062484504,3,Sodium Cocoamphoacetate,sodium cocoamphoacetate
-open_beauty_facts:0850062484504,4,Sodium Chloride,sodium chloride
-open_beauty_facts:0850062484504,5,Sodium Benzoate,sodium benzoate
-open_beauty_facts:0850062484504,6,Potassium Sorbate,potassium sorbate
-open_beauty_facts:0850062484504,7,Citric Acid,citric acid
-open_beauty_facts:0850062484504,8,Sodium Citrate,sodium citrate
-open_beauty_facts:0850062484504,9,Aloe Barbadensis Leaf Extract,aloe barbadensis leaf extract
-open_beauty_facts:0850062484504,10,Chamomilla Recutita (Matricaria) Flower Extract,chamomilla recutita flower extract
-open_beauty_facts:0850062484504,11,Camellia Sinensis Leaf Extract,camellia sinensis leaf extract
-open_beauty_facts:0850062484504,12,Sodium Hyaluronate,sodium hyaluronate
-open_beauty_facts:0850062484504,13,Sodium Phytate,sodium phytate
-open_beauty_facts:0850062484504,14,Citric Acid,citric acid
-open_beauty_facts:0850062484504,15,Sodium Hydroxide,sodium hydroxide
-open_beauty_facts:3600523036332,1,AQUA / WATER,water
-open_beauty_facts:3600523036332,2,CETEARYL ALCOHOL,cetearyl alcohol
-open_beauty_facts:3600523036332,3,DIMETHICONE,dimethicone
-open_beauty_facts:3600523036332,4,COCO-CAPRYLATE/CAPRATE,coco-caprylate caprate
-open_beauty_facts:3600523036332,5,CETYL ESTERS,cetyl esters
-open_beauty_facts:3600523036332,6,ISOPROPYL MYRISTATE,isopropyl myristate
-open_beauty_facts:3600523036332,7,AMODIMETHICONE,amodimethicone
-open_beauty_facts:3600523036332,8,PHENOXYETHANOL,phenoxyethanol
-open_beauty_facts:3600523036332,9,TRIDECETH-6,trideceth-6
-open_beauty_facts:3600523036332,10,ANISE ALCOHOL,anise alcohol
-open_beauty_facts:3600523036332,11,POLYQUATERNIUM-37,polyquaternium-37
-open_beauty_facts:3600523036332,12,TRIDECETH-10,trideceth-10
-open_beauty_facts:3600523036332,13,CHLORHEXIDINE DIGLUCONATE,chlorhexidine digluconate
-open_beauty_facts:3600523036332,14,LIMONENE,limonene
-open_beauty_facts:3600523036332,15,SIMMONDSIA CHINENSIS SEED OIL / JOJOBA SEED OIL,simmondsia chinensis seed oil jojoba seed oil
-open_beauty_facts:3600523036332,16,LINALOOL,linalool
-open_beauty_facts:3600523036332,17,CITRAL,citral
-open_beauty_facts:3600523036332,18,CITRONELLOL,citronellol
-open_beauty_facts:3600523036332,19,GERANIOL,geraniol
-open_beauty_facts:3600523036332,20,CITRUS AURANTIUM DULCIS PEEL OIL / ORANGE PEEL OIL,citrus aurantium dulcis peel oil orange peel oil
-open_beauty_facts:3600523036332,21,TETRAMETHYL ACETYLOCTAHYDRO NAPHTHALENES,tetramethyl acetyloctahydro naphthalenes
-open_beauty_facts:3600523036332,22,COUMARIN,coumarin
-open_beauty_facts:3600523036332,23,HEXYL CINNAMAL,hexyl cinnamal
-open_beauty_facts:3600523036332,24,PARFUM / FRAGRANCE,fragrance
-open_beauty_facts:3600524000028,1,ISODODECANE,isododecane
-open_beauty_facts:3600524000028,2,DIMETHICONE,dimethicone
-open_beauty_facts:3600524000028,3,DIMETHICONOL,dimethiconol
-open_beauty_facts:3600524000028,4,COCOS NUCIFERA / COCONUT OIL,cocos nucifera coconut oil
-open_beauty_facts:3600524000028,5,TOCOPHEROL,tocopherol
-open_beauty_facts:3600524000028,6,POGOSTEMON CABLIN OIL,pogostemon cablin oil
-open_beauty_facts:3600524000028,7,ANISE ALCOHOL,anise alcohol
-open_beauty_facts:3600524000028,8,SCLEROCHARYA BIRREA SEED OIL,sclerocharya birrea seed oil
-open_beauty_facts:3600524000028,9,CAMELLIA JAPONICA SEED OIL,camellia japonica seed oil
-open_beauty_facts:3600524000028,10,LIMONENE,limonene
-open_beauty_facts:3600524000028,11,LINALOOL,linalool
-open_beauty_facts:3600524000028,12,CAPRYLIC/CAPRIC TRIGLYCERIDE,caprylic capric triglyceride
-open_beauty_facts:3600524000028,13,LYRAL,lyral
-open_beauty_facts:3600524000028,14,GERANIOL,geraniol
-open_beauty_facts:3600524000028,15,TETRAMETHYL ACETYLOCTAHYDRO NAPHTHALENES,tetramethyl acetyloctahydro naphthalenes
-open_beauty_facts:3600524000028,16,COUMARIN,coumarin
-open_beauty_facts:3600524000028,17,HEXYL CINNAMAL,hexyl cinnamal
-open_beauty_facts:3600524000028,18,PARFUM / FRAGRANCE,fragrance
-open_beauty_facts:3600524230449,1,Aqua / Water,water
-open_beauty_facts:3600524230449,2,Sodium Laureth Sulfate,sodium laureth sulfate
-open_beauty_facts:3600524230449,3,Glycol Distearate,glycol distearate
-open_beauty_facts:3600524230449,4,Sodium Chloride,sodium chloride
-open_beauty_facts:3600524230449,5,Cocamidopropyl Betaine,cocamidopropyl betaine
-open_beauty_facts:3600524230449,6,Dimethicone,dimethicone
-open_beauty_facts:3600524230449,7,Guar Hydroxypropyltrimonium Chloride,guar hydroxypropyltrimonium chloride
-open_beauty_facts:3600524230449,8,Cocamide MEA,cocamide mea
-open_beauty_facts:3600524230449,9,Coco-Betaine,coco-betaine
-open_beauty_facts:3600524230449,10,Sodium Benzoate,sodium benzoate
-open_beauty_facts:3600524230449,11,Sodium Hydroxide,sodium hydroxide
-open_beauty_facts:3600524230449,12,Hydroxycitronellal,hydroxycitronellal
-open_beauty_facts:3600524230449,13,Steareth-6,steareth-6
-open_beauty_facts:3600524230449,14,Phenoxyethanol,phenoxyethanol
-open_beauty_facts:3600524230449,15,Acetic Acid,acetic acid
-open_beauty_facts:3600524230449,16,PEG-100 Stearate,peg-100 stearate
-open_beauty_facts:3600524230449,17,Trideceth-10,trideceth-10
-open_beauty_facts:3600524230449,18,Trideceth-3,trideceth-3
-open_beauty_facts:3600524230449,19,Salicylic Acid,salicylic acid
-open_beauty_facts:3600524230449,20,Limonene,limonene
-open_beauty_facts:3600524230449,21,Fumaric Acid,fumaric acid
-open_beauty_facts:3600524230449,22,Linalool,linalool
-open_beauty_facts:3600524230449,23,Pinene,pinene
-open_beauty_facts:3600524230449,24,Amodimethicone,amodimethicone
-open_beauty_facts:3600524230449,25,Carbomer,carbomer
-open_beauty_facts:3600524230449,26,Carvone,carvone
-open_beauty_facts:3600524230449,27,Geranyl Acetate,geranyl acetate
-open_beauty_facts:3600524230449,28,Citric Acid,citric acid
-open_beauty_facts:3600524230449,29,Tetramethyl Acetyloctahydronaphthalenes,tetramethyl acetyloctahydronaphthalenes
-open_beauty_facts:3600524230449,30,Citrus Limon Peel Oil,citrus limon peel oil
-open_beauty_facts:3600524230449,31,Hexylene Glycol,hexylene glycol
-open_beauty_facts:3600524230449,32,Hexyl Cinnamal,hexyl cinnamal
-open_beauty_facts:3600524230449,33,Glycolic Acid,glycolic acid
-open_beauty_facts:3600524230449,34,Parfum / Fragrance,fragrance
-open_beauty_facts:3606000534872,1,AQUA/WATER/EAU,water
-open_beauty_facts:3606000534872,2,GLYCERIN,glycerin
-open_beauty_facts:3606000534872,3,CETEARYL ALCOHOL,cetearyl alcohol
-open_beauty_facts:3606000534872,4,PEG-40 STEARATE,peg-40 stearate
-open_beauty_facts:3606000534872,5,STEARYL ALCOHOL,stearyl alcohol
-open_beauty_facts:3606000534872,6,POTASSIUM PHOSPHATE,potassium phosphate
-open_beauty_facts:3606000534872,7,CERAMIDE NP,ceramide np
-open_beauty_facts:3606000534872,8,CERAMIDE AP,ceramide ap
-open_beauty_facts:3606000534872,9,CERAMIDE EOP,ceramide eop
-open_beauty_facts:3606000534872,10,CARBOMER,carbomer
-open_beauty_facts:3606000534872,11,GLYCERYL STEARATE,glyceryl stearate
-open_beauty_facts:3606000534872,12,BEHENTRIMONIUM METHOSULFATE,behentrimonium methosulfate
-open_beauty_facts:3606000534872,13,SODIUM LAUROYL LACTYLATE,sodium lauroyl lactylate
-open_beauty_facts:3606000534872,14,SODIUM HYALURONATE,sodium hyaluronate
-open_beauty_facts:3606000534872,15,CHOLESTEROL,cholesterol
-open_beauty_facts:3606000534872,16,PHENOXYETHANOL,phenoxyethanol
-open_beauty_facts:3606000534872,17,DISODIUM EDTA,disodium edta
-open_beauty_facts:3606000534872,18,DIPOTASSIUM PHOSPHATE,dipotassium phosphate
-open_beauty_facts:3606000534872,19,TOCOPHEROL,tocopherol
-open_beauty_facts:3606000534872,20,PHYTOSPHINGOSINE,phytosphingosine
-open_beauty_facts:3606000534872,21,XANTHAN GUM,xanthan gum
-open_beauty_facts:3606000534872,22,CETYL ALCOHOL,cetyl alcohol
-open_beauty_facts:3606000534872,23,POLYSORBATE 20,polysorbate 20
-open_beauty_facts:3606000534872,24,ETHYLHEXYLGLYCERIN (CODE F.I.L. D214633/3],ethylhexylglycerin code f.i.l. d214633 3
-open_beauty_facts:4070765001525,1,Aqua,water
-open_beauty_facts:4070765001525,2,Alcohol denat,alcohol denat
-open_beauty_facts:4070765001525,3,Glycerin,glycerin
-open_beauty_facts:4070765001525,4,Phenoxyethanol,phenoxyethanol
-open_beauty_facts:4070765001525,5,Sodium Benzoate,sodium benzoate
-open_beauty_facts:4070765001525,6,Parfum,fragrance
-open_beauty_facts:4070765001525,7,Allantoin,allantoin
-open_beauty_facts:4070765001525,8,Caprylyl/Capryl Glucoside,caprylyl capryl glucoside
-open_beauty_facts:4070765001525,9,Benzoic Acid,benzoic acid
-open_beauty_facts:4070765001525,10,Dehydroacetic Acid,dehydroacetic acid
-open_beauty_facts:6224008073390,1,Hydroxyethyl cellulose,hydroxyethyl cellulose
-open_beauty_facts:6224008073390,2,Di sodium EDTA,di sodium edta
-open_beauty_facts:6224008073390,3,Triethanolamine,triethanolamine
-open_beauty_facts:6224008073390,4,Aloe vera extract,aloe vera extract
-open_beauty_facts:6224008073390,5,Chamomile extract,chamomile extract
-open_beauty_facts:6224008073390,6,Hydrogenated castor oil,hydrogenated castor oil
-open_beauty_facts:6224008073390,7,Polysorbate 80,polysorbate 80
-open_beauty_facts:6224008073390,8,Panthenol,panthenol
-open_beauty_facts:6224008073390,9,Ethyl alcohol,ethyl alcohol
-open_beauty_facts:6224008073390,10,Glycerin,glycerin
-open_beauty_facts:6224008073390,11,Almond oil,almond oil
-open_beauty_facts:6224008073390,12,Vitamin E,tocopherol
-open_beauty_facts:6224008073390,13,Rosemary extract,rosemary extract
-open_beauty_facts:6224008073390,14,Allantoin,allantoin
-open_beauty_facts:6224008073390,15,Phenoxyethanol,phenoxyethanol
-open_beauty_facts:6224008073390,16,DMDM hydantoin,dmdm hydantoin
-open_beauty_facts:6224008073390,17,Water,water
-open_beauty_facts:8006530116558,1,AQUA,water
-open_beauty_facts:8006530116558,2,CITRIC ACID,citric acid
-open_beauty_facts:8006530116558,3,SODIUM CITRATE,sodium citrate
-open_beauty_facts:8006530116558,4,SODIUM BENZOATE,sodium benzoate
-open_beauty_facts:8006530116558,5,PEG-40 HYDROGENATED CASTOR OIL,peg-40 hydrogenated castor oil
-open_beauty_facts:8006530116558,6,SORBITAN CAPRYLATE,sorbitan caprylate
-open_beauty_facts:8006530116558,7,DISODIUM EDTA,disodium edta
-open_beauty_facts:8683829431556,1,PEG-7 Glyceryl Cocoate,peg-7 glyceryl cocoate
-open_beauty_facts:8683829431556,2,Aqua,water
-open_beauty_facts:8683829431556,3,Niacinamide,niacinamide
-open_beauty_facts:8683829431556,4,Sodium Cocoamphoacetate,sodium cocoamphoacetate
-open_beauty_facts:8683829431556,5,Lauryl Glucoside,lauryl glucoside
-open_beauty_facts:8683829431556,6,Caprylyl Glycol,caprylyl glycol
-open_beauty_facts:8683829431556,7,Glycerin,glycerin
-open_beauty_facts:8683829431556,8,Sodium Cocoyl Glutamate,sodium cocoyl glutamate
-open_beauty_facts:8683829431556,9,Sodium Lauryl Glucose Carboxylate,sodium lauryl glucose carboxylate
-open_beauty_facts:8683829431556,10,PEG-40 Hydrogenated Castor Oil,peg-40 hydrogenated castor oil
-open_beauty_facts:8683829431556,11,Panthenol,panthenol
-open_beauty_facts:8683829431556,12,Phenoxyethanol,phenoxyethanol
-open_beauty_facts:8683829431556,13,Caprylhydroxamic Acid,caprylhydroxamic acid
-open_beauty_facts:8683829431556,14,Citric Acid,citric acid
-open_beauty_facts:8683829431556,15,Ethylhexylglycerin,ethylhexylglycerin
-open_beauty_facts:8683829431556,16,Sodium Benzoate,sodium benzoate
-open_beauty_facts:8683829431556,17,Potassium Sorbate,potassium sorbate
-open_beauty_facts:8683829431556,18,Centella Asiatica Leaf Extract,centella asiatica leaf extract
-open_beauty_facts:8683829431556,19,Chamomilla Recutita Flower Extract,chamomilla recutita flower extract
-open_beauty_facts:8683829431556,20,Cucumis Sativus Fruit Extract,cucumis sativus fruit extract
-open_beauty_facts:8683829431556,21,Camellia Sinensis Leaf Extract,camellia sinensis leaf extract
-open_beauty_facts:8683829431556,22,Aloe Barbadensis Leaf Juice,aloe barbadensis leaf juice
-open_beauty_facts:8683829431556,23,Calendula Officinalis Flower Extract,calendula officinalis flower extract
-open_beauty_facts:8683829431556,24,Panax Ginseng Root Extract,panax ginseng root extract
-open_beauty_facts:8683829431556,25,Panax Ginseng Seed Oil,panax ginseng seed oil
-open_beauty_facts:8720181750403,1,Aqua,water
-open_beauty_facts:8720181750403,2,Sodium Laureth Sulfate,sodium laureth sulfate
-open_beauty_facts:8720181750403,3,Glycerin,glycerin
-open_beauty_facts:8720181750403,4,Cocamidopropyl Betaine,cocamidopropyl betaine
-open_beauty_facts:8720181750403,5,Sodium Chloride,sodium chloride
-open_beauty_facts:8720181750403,6,Parfum,fragrance
-open_beauty_facts:8720181750403,7,Sodium Benzoate,sodium benzoate
-open_beauty_facts:8720181750403,8,Citric Acid,citric acid
-open_beauty_facts:8720181750403,9,Lactic Acid,lactic acid
-open_beauty_facts:8720181750403,10,Disodium EDTA,disodium edta
-open_beauty_facts:8720181750403,11,PPG-6,ppg-6
-open_beauty_facts:8720181750403,12,Saccharide Isomerate,saccharide isomerate
-open_beauty_facts:8720181750403,13,Citrus Aurantium Peel Oil,citrus aurantium peel oil
-open_beauty_facts:8720181750403,14,Geraniol,geraniol
-open_beauty_facts:8720181750403,15,Limonene,limonene
-open_beauty_facts:8720181750403,16,Linalool,linalool
-open_beauty_facts:8720181750403,17,Tetramethyl Acetyloctahydronaphthalenes,tetramethyl acetyloctahydronaphthalenes
-open_beauty_facts:8720181750403,18,Vanillin,vanillin
-open_beauty_facts:8720181750403,19,CI 17200,ci 17200
-open_beauty_facts:8720181750403,20,CI 19140,ci 19140
-open_beauty_facts:8720181750403,21,CI 42090,ci 42090
-open_beauty_facts:8851932418140,1,Water,water
-open_beauty_facts:8851932418140,2,Sodium Laureth Sulfate,sodium laureth sulfate
-open_beauty_facts:8851932418140,3,Cocamidopropyl Betaine,cocamidopropyl betaine
-open_beauty_facts:8851932418140,4,Dimethiconol,dimethiconol
-open_beauty_facts:8851932418140,5,Sodium Chloride,sodium chloride
-open_beauty_facts:8851932418140,6,Perfume,fragrance
-open_beauty_facts:8851932418140,7,Menthol,menthol
-open_beauty_facts:8851932418140,8,Citric Acid,citric acid
-open_beauty_facts:8851932418140,9,Tea-Dodecylbenzenesulfonate,tea-dodecylbenzenesulfonate
-open_beauty_facts:8851932418140,10,Sodium Benzoate,sodium benzoate
-open_beauty_facts:8851932418140,11,Polyquaternium Crosspolymer-2,polyquaternium crosspolymer-2
-open_beauty_facts:8851932418140,12,Urea,urea
-open_beauty_facts:8851932418140,13,Helianthus Annuus (Sunflower) Seed Oil,helianthus annuus seed oil
-open_beauty_facts:8851932418140,14,Acrylamidopropyltrimonium Chloride/Acrylamide Copolymer,acrylamidopropyltrimonium chloride acrylamide copolymer
-open_beauty_facts:8851932418140,15,Citrus Aurantifolia (Lime) Juice,citrus aurantifolia juice
-open_beauty_facts:8906090575959,1,Aqua,water
-open_beauty_facts:8906090575959,2,Sodium C14-16 Olefin Sulfonate,sodium c14-16 olefin sulfonate
-open_beauty_facts:8906090575959,3,Cocamidopropyl Betaine,cocamidopropyl betaine
-open_beauty_facts:8906090575959,4,Cocamide MEA,cocamide mea
-open_beauty_facts:8906090575959,5,Glycol Distearate,glycol distearate
-open_beauty_facts:8906090575959,6,Sodium Chloride,sodium chloride
-open_beauty_facts:8906090575959,7,Dimethicone,dimethicone
-open_beauty_facts:8906090575959,8,Acrylates Copolymer,acrylates copolymer
-open_beauty_facts:8906090575959,9,Disodium EDTA,disodium edta
-open_beauty_facts:8906090575959,10,DMDM Hydantoin,dmdm hydantoin
-open_beauty_facts:8906090575959,11,Citric Acid,citric acid
-open_beauty_facts:8906090575959,12,Polyquaternium-7,polyquaternium-7
-open_beauty_facts:8906090575959,13,Parfum,fragrance
-open_beauty_facts:8906090575959,14,Sodium Hydroxide,sodium hydroxide
-open_beauty_facts:8906090575959,15,Sodium Benzoate,sodium benzoate
-open_beauty_facts:8906090575959,16,Phenoxyethanol,phenoxyethanol
-open_beauty_facts:8906090575959,17,Benzophenone-4,benzophenone-4
-open_beauty_facts:8906090575959,18,Menthol,menthol
-open_beauty_facts:8906090575959,19,CI 42090,ci 42090
-open_beauty_facts:8906090575959,20,CI 19140,ci 19140
-open_beauty_facts:8906090576659,1,Demineralized Water,demineralized water
-open_beauty_facts:8906090576659,2,Cetearyl Alcohol,cetearyl alcohol
-open_beauty_facts:8906090576659,3,Glyceryl Monostearate,glyceryl monostearate
-open_beauty_facts:8906090576659,4,Stearic Acid,stearic acid
-open_beauty_facts:8906090576659,5,Glyceryl Stearate,glyceryl stearate
-open_beauty_facts:8906090576659,6,Walnut Shell,walnut shell
-open_beauty_facts:8906090576659,7,Vegetable Glycerine,vegetable glycerine
-open_beauty_facts:8906090576659,8,Sunflower Oil,sunflower oil
-open_beauty_facts:8906090576659,9,Propylene Glycol,propylene glycol
-open_beauty_facts:8906090576659,10,Caprylic/Capric Triglyceride,caprylic capric triglyceride
-open_beauty_facts:8906090576659,11,C12-20 Alkyl Glucoside,c12-20 alkyl glucoside
-open_beauty_facts:8906090576659,12,Cocoa Butter,cocoa butter
-open_beauty_facts:8906090576659,13,Niacinamide,niacinamide
-open_beauty_facts:8906090576659,14,Shea Butter,shea butter
-open_beauty_facts:8906090576659,15,Titanium Dioxide,titanium dioxide
-open_beauty_facts:8906090576659,16,Cetearyl Glucoside,cetearyl glucoside
-open_beauty_facts:8906090576659,17,Fragrance,fragrance
-open_beauty_facts:8906090576659,18,Dunaliella Salina Extract,dunaliella salina extract
-open_beauty_facts:8906090576659,19,Hydrolysed Amorphous Silica,hydrolysed amorphous silica
-open_beauty_facts:8906090576659,20,Mallotus Japonicus Extract,mallotus japonicus extract
-open_beauty_facts:8906090576659,21,Potassium Cocoyl Glycinate,potassium cocoyl glycinate
-open_beauty_facts:8906090576659,22,Potassium Hydroxide,potassium hydroxide
-open_beauty_facts:8906090576659,23,Potassium Cocoyl Hydrolysed Collagen,potassium cocoyl hydrolysed collagen
-open_beauty_facts:8906090576659,24,Disodium EDTA,disodium edta
-open_beauty_facts:8906090576659,25,Phenoxyethanol,phenoxyethanol
-open_beauty_facts:8906090576659,26,Ethylhexylglycerin,ethylhexylglycerin
-open_beauty_facts:8906090576659,27,Phenethyl Alcohol,phenethyl alcohol
-open_beauty_facts:8906090576659,28,Potassium Sorbate,potassium sorbate
-open_beauty_facts:8906090576659,29,Sodium Benzoate,sodium benzoate
-open_beauty_facts:8906090576659,30,Tocopheryl Acetate,tocopheryl acetate
-open_beauty_facts:8906090576659,31,Potassium Hydroxide,potassium hydroxide
-open_beauty_facts:8906090576659,32,Tetrahydroxypropyl Ethylenediamine,tetrahydroxypropyl ethylenediamine
-open_beauty_facts:8906090576659,33,Tocopheryl Acetate,tocopheryl acetate
-open_beauty_facts:8906090576659,34,Potassium Hydroxide,potassium hydroxide
-open_beauty_facts:8906090576659,35,Tetrahydroxypropyl Ethylenediamine,tetrahydroxypropyl ethylenediamine
-open_beauty_facts:8906090576659,36,CI 14720,ci 14720
-open_beauty_facts:8906090576659,37,CI 15985,ci 15985
-open_beauty_facts:8906090576659,38,CI 19140,ci 19140
-open_beauty_facts:8906090576659,39,CI 42090,ci 42090
-open_beauty_facts:8906090576659,40,Hydroxyhydrocinnamate,hydroxyhydrocinnamate
-open_beauty_facts:8906090577939,1,Demineralized Water,demineralized water
-open_beauty_facts:8906090577939,2,Cocamidopropyl Betaine,cocamidopropyl betaine
-open_beauty_facts:8906090577939,3,Dimethicone,dimethicone
-open_beauty_facts:8906090577939,4,Amidoethicone,amidoethicone
-open_beauty_facts:8906090577939,5,Polyquaternium-7,polyquaternium-7
-open_beauty_facts:8906090577939,6,Phenoxyethanol,phenoxyethanol
-open_beauty_facts:8906090577939,7,Caprylic/Capric Triglyceride,caprylic capric triglyceride
-open_beauty_facts:8906090577939,8,Cetearyl Alcohol,cetearyl alcohol
-open_beauty_facts:8906090577939,9,Ceteareth-20,ceteareth-20
-open_beauty_facts:8906090577939,10,Ceteareth-30,ceteareth-30
-open_beauty_facts:8906090577939,11,Glyceryl Stearate,glyceryl stearate
-open_beauty_facts:8906090577939,12,Stearic Acid,stearic acid
-open_beauty_facts:8906090577939,13,Glycerin,glycerin
-open_beauty_facts:8906090577939,14,Polyquaternium-10,polyquaternium-10
-open_beauty_facts:8906090577939,15,Polyquaternium-47,polyquaternium-47
-open_beauty_facts:8906090577939,16,Fragrance,fragrance
-open_beauty_facts:8906090577939,17,Potassium Sorbate,potassium sorbate
-open_beauty_facts:8906090577939,18,Propylene Glycol,propylene glycol
-open_beauty_facts:8906090577939,19,Disodium EDTA,disodium edta
-open_beauty_facts:8906090577939,20,Sodium Benzoate,sodium benzoate
-open_beauty_facts:8906090577939,21,DMDM Hydantoin,dmdm hydantoin
+open_beauty_facts:0007550000085,1,COCOS NUCIFERA (COCONUT) OIL,cocos nucifera oil
+open_beauty_facts:0007550000085,2,CAPRYLIC/CAPRIC TRIGLYCERIDE,caprylic capric triglyceride
+open_beauty_facts:0007550000085,3,MARANTA ARUNDINACEA (ARROWROOT) POWDER,maranta arundinacea powder
+open_beauty_facts:0007550000085,4,OZOKERITE WAX,ozokerite wax
+open_beauty_facts:0007550000085,5,MAGNESIUM HYDROXIDE,magnesium hydroxide
+open_beauty_facts:0007550000085,6,ZINC RICINOLEATE,zinc ricinoleate
+open_beauty_facts:0007550000085,7,TRIETHYL CITRATE,triethyl citrate
+open_beauty_facts:0007550000085,8,SIMMONOSIA CHINENSIS (JOJOBA) ESTERS,simmonosia chinensis esters
+open_beauty_facts:0010181048821,1,Water (Aqua),water
+open_beauty_facts:0010181048821,2,Butyrospermum Parkii (Shea) Butter,butyrospermum parkii butter
+open_beauty_facts:0010181048821,3,Cetyl Alcohol,cetyl alcohol
+open_beauty_facts:0010181048821,4,Palmitic Acid,palmitic acid
+open_beauty_facts:0010181048821,5,Isopropyl Myristate,isopropyl myristate
+open_beauty_facts:0010181048821,6,Propylene Glycol,propylene glycol
+open_beauty_facts:0010181048821,7,Stearic Acid,stearic acid
+open_beauty_facts:0010181048821,8,Fragrance (Parfum),fragrance
+open_beauty_facts:0010181048821,9,Cocos Nucifera (Coconut) Oil,cocos nucifera oil
+open_beauty_facts:0010181048821,10,Vanilla Tahitensis Fruit Extract,vanilla tahitensis fruit extract
+open_beauty_facts:0010181048821,11,Vanilla Planifolia Fruit Extract,vanilla planifolia fruit extract
+open_beauty_facts:0010181048821,12,Tocopherol,tocopherol
+open_beauty_facts:0010181048821,13,Tocopheryl Acetate,tocopheryl acetate
+open_beauty_facts:0010181048821,14,Theobroma Cacao (Cocoa) Seed Butter,theobroma cacao seed butter
+open_beauty_facts:0010181048821,15,Prunus Amygdalus Dulcis (Sweet Almond) Oil,prunus amygdalus dulcis oil
+open_beauty_facts:0010181048821,16,Macadamia Ternifolia Seed Oil,macadamia ternifolia seed oil
+open_beauty_facts:0010181048821,17,Calendula Officinalis Flower Extract,calendula officinalis flower extract
+open_beauty_facts:0010181048821,18,Squalane,squalane
+open_beauty_facts:0010181048821,19,Helianthus Annuus (Sunflower) Seed Oil,helianthus annuus seed oil
+open_beauty_facts:0010181048821,20,Carbomer,carbomer
+open_beauty_facts:0010181048821,21,Aminomethyl Propanol,aminomethyl propanol
+open_beauty_facts:0010181048821,22,Citric Acid,citric acid
+open_beauty_facts:0010181048821,23,Ethylhexylglycerin,ethylhexylglycerin
+open_beauty_facts:0010181048821,24,PEG-40 Stearate,peg-40 stearate
+open_beauty_facts:0010181048821,25,Stearyl Alcohol,stearyl alcohol
+open_beauty_facts:0010181048821,26,Tetrasodium EDTA,tetrasodium edta
+open_beauty_facts:0010181048821,27,Phenoxyethanol,phenoxyethanol
+open_beauty_facts:0010181048821,28,Hexamidine Diisethionate,hexamidine diisethionate
+open_beauty_facts:0010181048821,29,Benzyl Benzoate,benzyl benzoate
+open_beauty_facts:0010181048821,30,Vanillin,vanillin
+open_beauty_facts:0010181048821,31,Trimethylbenzenepropanol,trimethylbenzenepropanol
+open_beauty_facts:0022796916204,1,Dimethicone,dimethicone
+open_beauty_facts:0022796916204,2,isododecane,isododecane
+open_beauty_facts:0022796916204,3,C12-15 alkyl benzoate,c12-15 alkyl benzoate
+open_beauty_facts:0022796916204,4,argania spinosa kernel oil,argania spinosa kernel oil
+open_beauty_facts:0022796916204,5,phenyl trimethicone,phenyl trimethicone
+open_beauty_facts:0022796916204,6,fragrance,fragrance
+open_beauty_facts:0036336765474,1,Aqua,water
+open_beauty_facts:0036336765474,2,Cetearyl Alcohol,cetearyl alcohol
+open_beauty_facts:0036336765474,3,Cyclopentasiloxane,cyclopentasiloxane
+open_beauty_facts:0036336765474,4,Behentrimonium Chloride,behentrimonium chloride
+open_beauty_facts:0036336765474,5,Steareth-20,steareth-20
+open_beauty_facts:0036336765474,6,Amodimethicone,amodimethicone
+open_beauty_facts:0036336765474,7,Caprylic/Capric Triglyceride,caprylic capric triglyceride
+open_beauty_facts:0036336765474,8,Dimethicone,dimethicone
+open_beauty_facts:0036336765474,9,Cyclohexasiloxane,cyclohexasiloxane
+open_beauty_facts:0036336765474,10,Isopropyl Alcohol,isopropyl alcohol
+open_beauty_facts:0036336765474,11,Amodimethicone,amodimethicone
+open_beauty_facts:0036336765474,12,Cetrimonium Chloride,cetrimonium chloride
+open_beauty_facts:0036336765474,13,Trideceth-12,trideceth-12
+open_beauty_facts:0036336765474,14,Dimethyl Palmitamine,dimethyl palmitamine
+open_beauty_facts:0036336765474,15,Panthenol,panthenol
+open_beauty_facts:0036336765474,16,Phenoxyethanol,phenoxyethanol
+open_beauty_facts:0036336765474,17,Ethylhexylglycerin,ethylhexylglycerin
+open_beauty_facts:0036336765474,18,Parfum,fragrance
+open_beauty_facts:0036336765474,19,Disodium EDTA,disodium edta
+open_beauty_facts:0036336765474,20,Diazolidinyl Urea,diazolidinyl urea
+open_beauty_facts:0036336765474,21,Phenoxyethanol,phenoxyethanol
+open_beauty_facts:0036336765474,22,Argania Spinosa Kernel Oil,argania spinosa kernel oil
+open_beauty_facts:0036336765474,23,Cocos Nucifera (Coconut) Oil,cocos nucifera oil
+open_beauty_facts:0036336765474,24,CI 19140,ci 19140
+open_beauty_facts:0041608001983,1,Water,water
+open_beauty_facts:0041608001983,2,Sodium Cocoamphoacetate,sodium cocoamphoacetate
+open_beauty_facts:0041608001983,3,Propylene Glycol,propylene glycol
+open_beauty_facts:0041608001983,4,Phenoxyethanol,phenoxyethanol
+open_beauty_facts:0041608001983,5,PEG-40 Hydrogenated Castor Oil,peg-40 hydrogenated castor oil
+open_beauty_facts:0041608001983,6,Fragrance,fragrance
+open_beauty_facts:0041608001983,7,Aloe Barbadensis Leaf Juice,aloe barbadensis leaf juice
+open_beauty_facts:0041608001983,8,Disodium EDTA,disodium edta
+open_beauty_facts:0041608001983,9,Citric Acid,citric acid
+open_beauty_facts:0041608001983,10,Sodium Benzoate,sodium benzoate
+open_beauty_facts:0041608001983,11,Potassium Sorbate,potassium sorbate
+open_beauty_facts:0041608001983,12,Tocopheryl Acetate,tocopheryl acetate
+open_beauty_facts:0045893028496,1,Water (Aqua),water
+open_beauty_facts:0045893028496,2,Cetearyl Alcohol,cetearyl alcohol
+open_beauty_facts:0045893028496,3,Cetrimonium Chloride,cetrimonium chloride
+open_beauty_facts:0045893028496,4,Dimethicone,dimethicone
+open_beauty_facts:0045893028496,5,Fragrance (Parfum),fragrance
+open_beauty_facts:0045893028496,6,Glycerin,glycerin
+open_beauty_facts:0045893028496,7,Lactic Acid,lactic acid
+open_beauty_facts:0045893028496,8,Potassium Chloride,potassium chloride
+open_beauty_facts:0045893028496,9,Dipropylene Glycol,dipropylene glycol
+open_beauty_facts:0045893028496,10,Disodium EDTA,disodium edta
+open_beauty_facts:0045893028496,11,DMDM Hydantoin,dmdm hydantoin
+open_beauty_facts:0045893028496,12,TEA-Dodecylbenzenesulfonate,tea-dodecylbenzenesulfonate
+open_beauty_facts:0045893028496,13,Glycol,glycol
+open_beauty_facts:0045893028496,14,Caramel,caramel
+open_beauty_facts:0045893028496,15,Hydrolyzed Milk Protein,hydrolyzed milk protein
+open_beauty_facts:0045893028496,16,Methylchloroisothiazolinone,methylchloroisothiazolinone
+open_beauty_facts:0045893028496,17,Hydrolyzed Silk,hydrolyzed silk
+open_beauty_facts:0045893028496,18,Honey (Mel),honey
+open_beauty_facts:0045893028496,19,Methylisothiazolinone,methylisothiazolinone
+open_beauty_facts:0045893028496,20,Propylene Glycol,propylene glycol
+open_beauty_facts:0045893028496,21,Phenoxyethanol,phenoxyethanol
+open_beauty_facts:0045893028496,22,Citric Acid,citric acid
+open_beauty_facts:0045893028496,23,Citrus Medica Limonum (Lemon) Peel Oil,citrus medica limonum peel oil
+open_beauty_facts:0045893028496,24,Hexyl Cinnamal,hexyl cinnamal
+open_beauty_facts:0045893028496,25,Limonene,limonene
+open_beauty_facts:0049696718660,1,Hydrogenated Soybean Oil,hydrogenated soybean oil
+open_beauty_facts:0049696718660,2,Paraffinum Liquidum (Mineral Oil),paraffinum liquidum
+open_beauty_facts:0049696718660,3,Paraffin,paraffin
+open_beauty_facts:0049696718660,4,Isopropyl Myristate,isopropyl myristate
+open_beauty_facts:0049696718660,5,Stearic Acid,stearic acid
+open_beauty_facts:0049696718660,6,Cera Alba (Beeswax),cera alba
+open_beauty_facts:0049696718660,7,Ethylhexyl Palmitate,ethylhexyl palmitate
+open_beauty_facts:0049696718660,8,Cetearyl Alcohol,cetearyl alcohol
+open_beauty_facts:0049696718660,9,Ceteareth-20,ceteareth-20
+open_beauty_facts:0049696718660,10,Menthol,menthol
+open_beauty_facts:0049696718660,11,Mentha Piperita (Peppermint) Oil,mentha piperita oil
+open_beauty_facts:0049696718660,12,Melaleuca Alternifolia (Tea Tree) Leaf Oil,melaleuca alternifolia leaf oil
+open_beauty_facts:0049696718660,13,Mentha Arvensis Leaf Oil,mentha arvensis leaf oil
+open_beauty_facts:0049696718660,14,Eucalyptus Globulus Leaf Oil,eucalyptus globulus leaf oil
+open_beauty_facts:0049696718660,15,Rosmarinus Officinalis (Rosemary) Leaf Oil,rosmarinus officinalis leaf oil
+open_beauty_facts:0198926007569,1,Water,water
+open_beauty_facts:0198926007569,2,Dipropylene Glycol,dipropylene glycol
+open_beauty_facts:0198926007569,3,Butylene Glycol,butylene glycol
+open_beauty_facts:0198926007569,4,Cetylpyridinium Chloride,cetylpyridinium chloride
+open_beauty_facts:0198926007569,5,Polyaminopropyl Biguanide,polyaminopropyl biguanide
+open_beauty_facts:0198926007569,6,Aloe Barbadensis Leaf Extract,aloe barbadensis leaf extract
+open_beauty_facts:0198926007569,7,Chlorphenesin,chlorphenesin
+open_beauty_facts:0198926007569,8,Ethylhexylglycerin,ethylhexylglycerin
+open_beauty_facts:0198926007569,9,Sorbus Aucuparia Extract,sorbus aucuparia extract
+open_beauty_facts:0198926007569,10,Citric Acid,citric acid
+open_beauty_facts:0198926007569,11,Tocopheryl Acetate,tocopheryl acetate
+open_beauty_facts:0198926007569,12,Fragrance,fragrance
+open_beauty_facts:0616909702206,1,liquid&quot,liquid quot
+open_beauty_facts:0616909702206,2,Coconut Oil with KuKui & Jojoba Oils,coconut oil with kukui jojoba oils
+open_beauty_facts:0667558513149,1,"Water (Aqua, Eau)",water
+open_beauty_facts:0667558513149,2,Butyrospermum Parkii (Shea) Butter,butyrospermum parkii butter
+open_beauty_facts:0667558513149,3,Glycerin,glycerin
+open_beauty_facts:0667558513149,4,Dimethicone,dimethicone
+open_beauty_facts:0667558513149,5,Petrolatum,petrolatum
+open_beauty_facts:0667558513149,6,Cetearyl Alcohol,cetearyl alcohol
+open_beauty_facts:0667558513149,7,Fragrance (Parfum),fragrance
+open_beauty_facts:0667558513149,8,Glyceryl Stearate,glyceryl stearate
+open_beauty_facts:0667558513149,9,PEG-100 Stearate,peg-100 stearate
+open_beauty_facts:0667558513149,10,Cocos Nucifera (Coconut) Oil,cocos nucifera oil
+open_beauty_facts:0667558513149,11,Theobroma Cacao (Cocoa) Seed Butter,theobroma cacao seed butter
+open_beauty_facts:0667558513149,12,Phenoxyethanol,phenoxyethanol
+open_beauty_facts:0667558513149,13,Caprylyl Glycol,caprylyl glycol
+open_beauty_facts:0667558513149,14,Stearic Acid,stearic acid
+open_beauty_facts:0667558513149,15,Carbomer,carbomer
+open_beauty_facts:0667558513149,16,Triethanolamine,triethanolamine
+open_beauty_facts:0667558513149,17,Aloe Barbadensis Leaf Juice,aloe barbadensis leaf juice
+open_beauty_facts:0667558513149,18,Disodium EDTA,disodium edta
+open_beauty_facts:0667558513149,19,Ethylhexylglycerin,ethylhexylglycerin
+open_beauty_facts:0667558513149,20,Tocopheryl Acetate,tocopheryl acetate
+open_beauty_facts:0667558513149,21,Butylene Glycol,butylene glycol
+open_beauty_facts:0667558513149,22,Sodium Hydroxide,sodium hydroxide
+open_beauty_facts:0667558513149,23,Tocopherol,tocopherol
+open_beauty_facts:0667558513149,24,Limonene,limonene
+open_beauty_facts:0667558513149,25,Linalool,linalool
+open_beauty_facts:0667558513149,26,Benzyl Salicylate,benzyl salicylate
+open_beauty_facts:0667558513149,27,Citronellol,citronellol
+open_beauty_facts:0667558513149,28,Coumarin,coumarin
+open_beauty_facts:0667558513149,29,Alpha-Isomethyl Ionone,alpha-isomethyl ionone
+open_beauty_facts:0667558513149,30,Amyl Cinnamal,amyl cinnamal
+open_beauty_facts:0667558513149,31,Geraniol,geraniol
+open_beauty_facts:0667558513149,32,Eugenol,eugenol
+open_beauty_facts:0667558513149,33,Benzyl Benzoate,benzyl benzoate
+open_beauty_facts:0738280473619,1,Aqua,water
+open_beauty_facts:0738280473619,2,Polyvinyl Alcohol,polyvinyl alcohol
+open_beauty_facts:0738280473619,3,Isopropyl Alcohol,isopropyl alcohol
+open_beauty_facts:0738280473619,4,Ceramide,ceramide
+open_beauty_facts:0738280473619,5,Hyaluronic acid,hyaluronic acid
+open_beauty_facts:0738280473619,6,Phenoxyethanol,phenoxyethanol
+open_beauty_facts:0738280473619,7,Propylene Glycol,propylene glycol
+open_beauty_facts:0738280473619,8,Glycerin,glycerin
+open_beauty_facts:0738280473619,9,Fragrance,fragrance
+open_beauty_facts:0738280473619,10,Polyvinylpyrrolidone (PVP) K-30,polyvinylpyrrolidone k-30
+open_beauty_facts:0738280473619,11,Parfum,fragrance
+open_beauty_facts:0738280473619,12,Mica (and) Titanium Dioxide,mica titanium dioxide
+open_beauty_facts:0738280473619,13,Disodium EDTA,disodium edta
+open_beauty_facts:0738280473619,14,Aloe Barbadensis (Aloe Vera) Extract,aloe barbadensis extract
+open_beauty_facts:0738280473619,15,Citrus Aurantium Dulcis (Orange) Peel Extract,citrus aurantium dulcis peel extract
+open_beauty_facts:0738280473619,16,Carica Papaya Fruit Extract,carica papaya fruit extract
+open_beauty_facts:0738280473619,17,Glycyrrhiza Glabra (Licorice) Extract,glycyrrhiza glabra extract
+open_beauty_facts:0738280473619,18,Oryza Sativa (Rice) Water,oryza sativa water
+open_beauty_facts:0749174097200,1,mea sizzo aior sponge and cream away the amount,mea sizzo aior sponge and cream away the amount
+open_beauty_facts:0749174097200,2,for greasier items ase only edien,for greasier items ase only edien
+open_beauty_facts:0749174097200,3,water,water
+open_beauty_facts:0749174097200,4,sodium coco sulfate (plantde surfactant) cocamidopropyl,sodium coco sulfate cocamidopropyl
+open_beauty_facts:0760286101500,1,bentonite fed onc may colloidal silver water,bentonite fed onc may colloidal silver water
+open_beauty_facts:0760286101500,2,sea salt,sea salt
+open_beauty_facts:0760286101500,3,alba sential of pam starch seed,alba sential of pam starch seed
+open_beauty_facts:0760286101500,4,natural menthol,natural menthol
+open_beauty_facts:0760286101500,5,vegan,vegan
+open_beauty_facts:0760286101500,6,eucalyptus,eucalyptus
+open_beauty_facts:0760286101500,7,clove,clove
+open_beauty_facts:0760286101500,8,wintergreef vegan,wintergreef vegan
+open_beauty_facts:0760286101500,9,free sucalyp prpieerrnt annride,free sucalyp prpieerrnt annride
+open_beauty_facts:0810129417043,1,Water,water
+open_beauty_facts:0810129417043,2,Glycerin,glycerin
+open_beauty_facts:0810129417043,3,Aloe Barbadensis (Aloe Vera) Leaf Extract,aloe barbadensis leaf extract
+open_beauty_facts:0810129417043,4,Soluble Collagen,soluble collagen
+open_beauty_facts:0810129417043,5,Niacinamide,niacinamide
+open_beauty_facts:0810129417043,6,Rosa Centifolia Flower Extract,rosa centifolia flower extract
+open_beauty_facts:0810129417043,7,Xanthan Gum,xanthan gum
+open_beauty_facts:0810129417043,8,Hydroxyethylcellulose,hydroxyethylcellulose
+open_beauty_facts:0810129417043,9,Carbomer,carbomer
+open_beauty_facts:0810129417043,10,Triethanolamine,triethanolamine
+open_beauty_facts:0810129417043,11,Phenoxyethanol,phenoxyethanol
+open_beauty_facts:0810129417043,12,Methylparaben,methylparaben
+open_beauty_facts:0810129417043,13,Ethylparaben,ethylparaben
+open_beauty_facts:0810129417043,14,Propylparaben,propylparaben
+open_beauty_facts:0810129417043,15,Butylparaben,butylparaben
+open_beauty_facts:0810129417043,16,Disodium EDTA,disodium edta
+open_beauty_facts:0810129417043,17,Fragrance,fragrance
+open_beauty_facts:0827854005810,1,propylene glycol,propylene glycol
+open_beauty_facts:0827854005810,2,water,water
+open_beauty_facts:0827854005810,3,glycerin,glycerin
+open_beauty_facts:0827854005810,4,sodium stearate,sodium stearate
+open_beauty_facts:0827854005810,5,aloe barbadensis leaf juice,aloe barbadensis leaf juice
+open_beauty_facts:0827854005810,6,methylhydroxyethylcellulose,methylhydroxyethylcellulose
+open_beauty_facts:0827854005810,7,fragrance,fragrance
+open_beauty_facts:0827854005810,8,natural fragrance,natural fragrance
+open_beauty_facts:0827854005810,9,sodium bicarbonate,sodium bicarbonate
+open_beauty_facts:0827854005810,10,zinc ricinoleate,zinc ricinoleate
+open_beauty_facts:0827854005810,11,maltodextrin,maltodextrin
+open_beauty_facts:0827854005810,12,zea mays (corn) starch,zea mays starch
+open_beauty_facts:0827854005810,13,chamomilla recutita (matricaria) flower extract,chamomilla recutita flower extract
+open_beauty_facts:0827854005810,14,cymbopogon flexuosus oil,cymbopogon flexuosus oil
+open_beauty_facts:0827854005810,15,helianthus annuus (sunflower) seed oil,helianthus annuus seed oil
+open_beauty_facts:0827854005810,16,citric acid,citric acid
+open_beauty_facts:0827854032588,1,Sorbitol,sorbitol
+open_beauty_facts:0827854032588,2,Water,water
+open_beauty_facts:0827854032588,3,Hydrated Silica,hydrated silica
+open_beauty_facts:0827854032588,4,Cellulose Gum,cellulose gum
+open_beauty_facts:0827854032588,5,Sodium Lauryl Sulfate,sodium lauryl sulfate
+open_beauty_facts:0827854032588,6,Flavor,flavor
+open_beauty_facts:0827854032588,7,Sodium Saccharin,sodium saccharin
+open_beauty_facts:0827854032588,8,Blue 1,blue 1
+open_beauty_facts:0827854032588,9,Yellow 10,yellow 10
+open_beauty_facts:0849607086822,1,WATER,water
+open_beauty_facts:0849607086822,2,BUTYROSPERMUM PARKII (SHEA) OIL,butyrospermum parkii oil
+open_beauty_facts:0849607086822,3,BEHENYLAMIDE,behenylamide
+open_beauty_facts:0849607086822,4,C13-14 ISOPARAFFIN,c13-14 isoparaffin
+open_beauty_facts:0849607086822,5,LAURETH-7,laureth-7
+open_beauty_facts:0849607086822,6,KERATIN,keratin
+open_beauty_facts:0849607086822,7,HYDROLYZED WHEAT PROTEIN,hydrolyzed wheat protein
+open_beauty_facts:0849607086822,8,ORYZA SATIVA (RICE) EXTRACT,oryza sativa extract
+open_beauty_facts:0849607086822,9,HYDROXYETHYLCELLULOSE,hydroxyethylcellulose
+open_beauty_facts:0849607086822,10,GLYCERIN,glycerin
+open_beauty_facts:0849607086822,11,SOLANUM LYCOPERSICUM (TOMATO) FRUIT EXTRACT,solanum lycopersicum fruit extract
+open_beauty_facts:0849607086822,12,POLYQUATERNIUM-10,polyquaternium-10
+open_beauty_facts:0849607086822,13,RAPHANUS SATIVUS (RADISH) ROOT EXTRACT,raphanus sativus root extract
+open_beauty_facts:0849607086822,14,DISODIUM EDTA,disodium edta
+open_beauty_facts:0849607086822,15,CITRIC ACID,citric acid
+open_beauty_facts:0856145007158,1,Zea Mays (Corn) Starch,zea mays starch
+open_beauty_facts:0856145007158,2,Sodium Bicarbonate,sodium bicarbonate
+open_beauty_facts:0856145007158,3,Tricalcium Phosphate,tricalcium phosphate
+open_beauty_facts:0856145007158,4,Methyl Salicylate,methyl salicylate
+open_beauty_facts:26072862403630,1,vvater,vvater
+open_beauty_facts:26072862403630,2,sodium coc,sodium coc
+open_beauty_facts:26072862403630,3,olantdeyi,olantdeyi
+open_beauty_facts:26072862403630,4,surfactant,surfactant
+open_beauty_facts:26072862403630,5,cocamidopropyl,cocamidopropyl
+open_beauty_facts:4005808427048,1,Aqua,water
+open_beauty_facts:4005808427048,2,Cetearyl Alcohol,cetearyl alcohol
+open_beauty_facts:4005808427048,3,Glycerin,glycerin
+open_beauty_facts:4005808427048,4,Isopropyl Myristate,isopropyl myristate
+open_beauty_facts:4005808427048,5,Butyl Methoxydibenzoylmethane,butyl methoxydibenzoylmethane
+open_beauty_facts:4005808427048,6,Octocrylene,octocrylene
+open_beauty_facts:4005808427048,7,Ethylhexyl Salicylate,ethylhexyl salicylate
+open_beauty_facts:4005808427048,8,Butyl Methoxydibenzoylmethane,butyl methoxydibenzoylmethane
+open_beauty_facts:4005808427048,9,Glyceryl Stearate SE,glyceryl stearate se
+open_beauty_facts:4005808427048,10,Dimethicone,dimethicone
+open_beauty_facts:4005808427048,11,Ceteareth-20,ceteareth-20
+open_beauty_facts:4005808427048,12,Phenylbenzimidazole Sulfonic Acid,phenylbenzimidazole sulfonic acid
+open_beauty_facts:4005808427048,13,Tocopheryl Acetate,tocopheryl acetate
+open_beauty_facts:4005808427048,14,Sodium Ascorbyl Phosphate,sodium ascorbyl phosphate
+open_beauty_facts:4005808427048,15,Camu Camu Fruit Extract,camu camu fruit extract
+open_beauty_facts:4005808427048,16,Glycyrrhiza Glabra Root Extract,glycyrrhiza glabra root extract
+open_beauty_facts:4005808427048,17,Sodium Stearoyl Glutamate,sodium stearoyl glutamate
+open_beauty_facts:4005808427048,18,Tapioca Starch,tapioca starch
+open_beauty_facts:4005808427048,19,Sodium Hydroxide,sodium hydroxide
+open_beauty_facts:4005808427048,20,Carbomer,carbomer
+open_beauty_facts:4005808427048,21,Trisodium EDTA,trisodium edta
+open_beauty_facts:4005808427048,22,Ethylhexylglycerin,ethylhexylglycerin
+open_beauty_facts:4005808427048,23,Phenoxyethanol,phenoxyethanol
+open_beauty_facts:4005808427048,24,Limonene,limonene
+open_beauty_facts:4005808427048,25,Linalool,linalool
+open_beauty_facts:4005808427048,26,Benzyl Alcohol,benzyl alcohol
+open_beauty_facts:4005808427048,27,Parfum,fragrance
+open_beauty_facts:4070765088489,1,Ethyl Acetate,ethyl acetate
+open_beauty_facts:4070765088489,2,Alcohol Denat,alcohol denat
+open_beauty_facts:4070765088489,3,Aqua,water
+open_beauty_facts:4070765088489,4,Caprylic/Capric Triglyceride,caprylic capric triglyceride
+open_beauty_facts:4070765088489,5,Parfum,fragrance
+open_beauty_facts:4070765088489,6,Citrus Aurantium Peel Oil,citrus aurantium peel oil
+open_beauty_facts:4070765088489,7,Citrus Limon Peel Oil,citrus limon peel oil
+open_beauty_facts:4070765088489,8,Benzyl Alcohol,benzyl alcohol
+open_beauty_facts:4070765088489,9,Linalool,linalool
+open_beauty_facts:4070765088489,10,Limonene,limonene
+open_beauty_facts:4070765088489,11,Terpineol,terpineol
+open_beauty_facts:4070765088489,12,Alpha-Isomethyl Ionone,alpha-isomethyl ionone
+open_beauty_facts:4070765088489,13,Tetramethyl Acetyloctahydronaphthalenes,tetramethyl acetyloctahydronaphthalenes
+open_beauty_facts:4070765088489,14,Dimethyl Phenethyl Acetate,dimethyl phenethyl acetate
+open_beauty_facts:4806539940819,1,Hydrogenated Polyisobutene,hydrogenated polyisobutene
+open_beauty_facts:4806539940819,2,Cetyl Ethylhexanoate,cetyl ethylhexanoate
+open_beauty_facts:4806539940819,3,Polyglyceryl-2 Isostearate,polyglyceryl-2 isostearate
+open_beauty_facts:4806539940819,4,Mica,mica
+open_beauty_facts:4806539940819,5,Hydrogenated Styrene/Isoprene Copolymer,hydrogenated styrene isoprene copolymer
+open_beauty_facts:4806539940819,6,Caprylic/Capric Triglyceride,caprylic capric triglyceride
+open_beauty_facts:4806539940819,7,Trimethylsiloxysilicate,trimethylsiloxysilicate
+open_beauty_facts:4806539940819,8,Polymethylsilsesquioxane,polymethylsilsesquioxane
+open_beauty_facts:4806539940819,9,Polyhydroxystearic Acid,polyhydroxystearic acid
+open_beauty_facts:4806539940819,10,Stearalkonium Bentonite,stearalkonium bentonite
+open_beauty_facts:4806539940819,11,Propylene Carbonate,propylene carbonate
+open_beauty_facts:4806539940819,12,Ethylhexylglycerin,ethylhexylglycerin
+open_beauty_facts:4806539940819,13,Caprylyl Glycol,caprylyl glycol
+open_beauty_facts:4806539940819,14,Phenoxyethanol,phenoxyethanol
+open_beauty_facts:4806539940819,15,Parfum (Fragrance),fragrance
+open_beauty_facts:4895248010593,1,Alcohol Denat,alcohol denat
+open_beauty_facts:4895248010593,2,Aqua (Water),water
+open_beauty_facts:4895248010593,3,Parfum (Fragrance),fragrance
+open_beauty_facts:4895248010593,4,Dipropylene Glycol,dipropylene glycol
+open_beauty_facts:4895248010593,5,Propylene Glycol,propylene glycol
+open_beauty_facts:4895248010593,6,Coumarin,coumarin
+open_beauty_facts:4895248010593,7,Benzyl Alcohol,benzyl alcohol
+open_beauty_facts:5015833318227,1,Aqua (Water),water
+open_beauty_facts:5015833318227,2,Cetearyl Alcohol,cetearyl alcohol
+open_beauty_facts:5015833318227,3,Cetyl Alcohol,cetyl alcohol
+open_beauty_facts:5015833318227,4,Glycerin (Glycerol),glycerin
+open_beauty_facts:5015833318227,5,Glyceryl Stearate,glyceryl stearate
+open_beauty_facts:5015833318227,6,PEG-100 Stearate,peg-100 stearate
+open_beauty_facts:5015833318227,7,Theobroma Cacao (Cocoa) Seed Butter,theobroma cacao seed butter
+open_beauty_facts:5015833318227,8,Butyrospermum Parkii (Shea) Butter,butyrospermum parkii butter
+open_beauty_facts:5015833318227,9,Cocos Nucifera (Coconut) Oil,cocos nucifera oil
+open_beauty_facts:5015833318227,10,Disodium EDTA,disodium edta
+open_beauty_facts:5015833318227,11,Ethylhexylglycerin,ethylhexylglycerin
+open_beauty_facts:5015833318227,12,Phenoxyethanol,phenoxyethanol
+open_beauty_facts:5015833318227,13,Parfum (Fragrance),fragrance
+open_beauty_facts:5015833318227,14,Tocopheryl Acetate,tocopheryl acetate
+open_beauty_facts:5015833318227,15,Citrus Aurantium Dulcis (Orange) Peel Oil,citrus aurantium dulcis peel oil
+open_beauty_facts:5015833318227,16,Limonene,limonene
+open_beauty_facts:5015833318227,17,Pogostemon Cablin Oil,pogostemon cablin oil
+open_beauty_facts:5015833318227,18,Rose Ketone-4,rose ketone-4
+open_beauty_facts:5015833318227,19,Tetramethyl Acetyloctahydronaphthalenes,tetramethyl acetyloctahydronaphthalenes
+open_beauty_facts:59004806,1,Aluminum Zirconium Tetrachlorohydrex GLY,aluminum zirconium tetrachlorohydrex gly
+open_beauty_facts:59004806,2,PPG-14 Butyl Ether,ppg-14 butyl ether
+open_beauty_facts:59004806,3,Stearyl Alcohol,stearyl alcohol
+open_beauty_facts:59004806,4,Isopropyl Palmitate,isopropyl palmitate
+open_beauty_facts:59004806,5,Paraffin Liquidum,paraffin liquidum
+open_beauty_facts:59004806,6,Hydrogenated Castor Oil,hydrogenated castor oil
+open_beauty_facts:59004806,7,PEG-8 Distearate,peg-8 distearate
+open_beauty_facts:59004806,8,Parfum,fragrance
+open_beauty_facts:59004806,9,Polyethylene,polyethylene
+open_beauty_facts:59004806,10,BHT,bht
+open_beauty_facts:59004806,11,Citral,citral
+open_beauty_facts:59004806,12,Hexyl Cinnamal,hexyl cinnamal
+open_beauty_facts:59004806,13,Limonene,limonene
+open_beauty_facts:59004806,14,Linalool,linalool
+open_beauty_facts:59004806,15,Pinene,pinene
+open_beauty_facts:59004806,16,Tetramethyl Acetyloctahydronaphthalenes,tetramethyl acetyloctahydronaphthalenes
+open_beauty_facts:5903900966344,1,Aqua,water
+open_beauty_facts:5903900966344,2,Sorbitol,sorbitol
+open_beauty_facts:5903900966344,3,Hydrated Silica,hydrated silica
+open_beauty_facts:5903900966344,4,Glycerin,glycerin
+open_beauty_facts:5903900966344,5,Propylene Glycol,propylene glycol
+open_beauty_facts:5903900966344,6,Sodium Lauryl Sulfate,sodium lauryl sulfate
+open_beauty_facts:5903900966344,7,Sodium Bicarbonate,sodium bicarbonate
+open_beauty_facts:5903900966344,8,Pentasodium Triphosphate,pentasodium triphosphate
+open_beauty_facts:5903900966344,9,Aroma,flavor
+open_beauty_facts:5903900966344,10,Cellulose Gum,cellulose gum
+open_beauty_facts:5903900966344,11,Perlite,perlite
+open_beauty_facts:5903900966344,12,Tetrasodium Pyrophosphate,tetrasodium pyrophosphate
+open_beauty_facts:5903900966344,13,Sodium Fluoride,sodium fluoride
+open_beauty_facts:5903900966344,14,Zinc Citrate,zinc citrate
+open_beauty_facts:5903900966344,15,Papain,papain
+open_beauty_facts:5903900966344,16,Bromelain,bromelain
+open_beauty_facts:5903900966344,17,Phthalimidoperoxycaproic Acid,phthalimidoperoxycaproic acid
+open_beauty_facts:5903900966344,18,Lactobacillus/Punica Granatum Fruit Ferment Extract,lactobacillus punica granatum fruit ferment extract
+open_beauty_facts:5903900966344,19,Leuconostoc/Radish Root Ferment Filtrate,leuconostoc radish root ferment filtrate
+open_beauty_facts:5903900966344,20,Menthol,menthol
+open_beauty_facts:5903900966344,21,Sodium Saccharin,sodium saccharin
+open_beauty_facts:5903900966344,22,Carvone,carvone
+open_beauty_facts:5903900966344,23,Anethole,anethole
+open_beauty_facts:5903900966344,24,CI 77891,ci 77891
+open_beauty_facts:5903900966344,25,CI 73360,ci 73360
+open_beauty_facts:5903900966344,26,CI 74260,ci 74260
+open_beauty_facts:5903900966344,27,CI 74160,ci 74160
+open_beauty_facts:6975646324688,1,AQUA,water
+open_beauty_facts:6975646324688,2,POLYVINYL ALCOHOL,polyvinyl alcohol
+open_beauty_facts:6975646324688,3,GLYCERIN,glycerin
+open_beauty_facts:6975646324688,4,ALCOHOL,alcohol
+open_beauty_facts:6975646324688,5,PROPYLENE GLYCOL,propylene glycol
+open_beauty_facts:6975646324688,6,ALGIN,algin
+open_beauty_facts:6975646324688,7,TITANIUM DIOXIDE,titanium dioxide
+open_beauty_facts:6975646324688,8,DMDM HYDANTOIN,dmdm hydantoin
+open_beauty_facts:6975646324688,9,METHYLPARABEN,methylparaben
+open_beauty_facts:6975646324688,10,ALUMINUM HYDROXIDE,aluminum hydroxide
+open_beauty_facts:6975646324688,11,LACTOBACILLUS FERMENT,lactobacillus ferment
+open_beauty_facts:6975646324688,12,CI 16255,ci 16255
+open_beauty_facts:6975646324688,13,BUTYLENE GLYCOL,butylene glycol
+open_beauty_facts:6975646324688,14,CI 15985,ci 15985
+open_beauty_facts:6975646324688,15,ZINC OXIDE,zinc oxide
+open_beauty_facts:6975646324688,16,SACCHAROMYCES FERMENT FILTRATE,saccharomyces ferment filtrate
+open_beauty_facts:6975646324688,17,AVENA SATIVA BETA-GLUCAN,avena sativa beta-glucan
+open_beauty_facts:6975646324688,18,12-HEXANEDIOL,12-hexanediol
+open_beauty_facts:6975646324688,19,HYDROXYACETOPHENONE,hydroxyacetophenone
+open_beauty_facts:6975646324688,20,ALOE BARBADENSIS LEAF EXTRACT,aloe barbadensis leaf extract
+open_beauty_facts:6975646324688,21,ANTHEMIS NOBILIS FLOWER EXTRACT,anthemis nobilis flower extract
+open_beauty_facts:6975646324688,22,PORTULACA OLERACEA FLOWER/LEAF/STEM EXTRACT,portulaca oleracea flower leaf stem extract
+open_beauty_facts:6975646324688,23,PELARGONIUM GRAVEOLENS FLOWER/LEAF/STEM EXTRACT,pelargonium graveolens flower leaf stem extract
+open_beauty_facts:6975646324688,24,SODIUM HYALURONATE,sodium hyaluronate
+open_beauty_facts:6975646324688,25,HYDROXYETHYLCELLULOSE,hydroxyethylcellulose
+open_beauty_facts:6976375061417,1,CI77891,ci77891
+open_beauty_facts:6976375061417,2,Mica,mica
+open_beauty_facts:6976375061417,3,Isopropyl Myristate,isopropyl myristate
+open_beauty_facts:6976375061417,4,Ozokerite,ozokerite
+open_beauty_facts:6976375061417,5,Kaolin,kaolin
+open_beauty_facts:6976375061417,6,Silica,silica
+open_beauty_facts:6976375061417,7,Petrolatum,petrolatum
+open_beauty_facts:6976375061417,8,Polyethylene,polyethylene
+open_beauty_facts:6976375061417,9,Caprylic/Capric Triglyceride,caprylic capric triglyceride
+open_beauty_facts:6976375061417,10,Beeswax,beeswax
+open_beauty_facts:6976375061417,11,Magnesium Stearate,magnesium stearate
+open_beauty_facts:6976375061417,12,Sorbitan Sesquioleate,sorbitan sesquioleate
+open_beauty_facts:6976375061417,13,CI15850,ci15850
+open_beauty_facts:6976375061417,14,CI19140,ci19140
+open_beauty_facts:6976375061417,15,CI15985,ci15985
+open_beauty_facts:6976375061417,16,CI77499,ci77499
+open_beauty_facts:6976375061417,17,CI77891,ci77891
+open_beauty_facts:6976375061417,18,Mica,mica
+open_beauty_facts:6976375061417,19,Isopropyl Myristate,isopropyl myristate
+open_beauty_facts:6976375061417,20,Ozokerite,ozokerite
+open_beauty_facts:6976375061417,21,Kaolin,kaolin
+open_beauty_facts:6976375061417,22,Silica,silica
+open_beauty_facts:6976375061417,23,Petrolatum,petrolatum
+open_beauty_facts:6976375061417,24,Polyethylene,polyethylene
+open_beauty_facts:6976375061417,25,Caprylic/Capric Triglyceride,caprylic capric triglyceride
+open_beauty_facts:6976375061417,26,Beeswax,beeswax
+open_beauty_facts:6976375061417,27,Magnesium Stearate,magnesium stearate
+open_beauty_facts:6976375061417,28,Sorbitan Sesquioleate,sorbitan sesquioleate
+open_beauty_facts:6976375061417,29,CI15850,ci15850
+open_beauty_facts:6976375061417,30,CI19140,ci19140
+open_beauty_facts:6976375061417,31,CI15985,ci15985
+open_beauty_facts:6976375061417,32,CI77499,ci77499
+open_beauty_facts:6976375061417,33,CI77891,ci77891
+open_beauty_facts:6976375061417,34,Mica,mica
+open_beauty_facts:6976375061417,35,Isopropyl Myristate,isopropyl myristate
+open_beauty_facts:6976375061417,36,Ozokerite,ozokerite
+open_beauty_facts:6976375061417,37,Kaolin,kaolin
+open_beauty_facts:6976375061417,38,Silica,silica
+open_beauty_facts:6976375061417,39,Petrolatum,petrolatum
+open_beauty_facts:6976375061417,40,Polyethylene,polyethylene
+open_beauty_facts:6976375061417,41,Caprylic/Capric Triglyceride,caprylic capric triglyceride
+open_beauty_facts:6976375061417,42,Beeswax,beeswax
+open_beauty_facts:6976375061417,43,Magnesium Stearate,magnesium stearate
+open_beauty_facts:6976375061417,44,Sorbitan Sesquioleate,sorbitan sesquioleate
+open_beauty_facts:6976375061417,45,CI15850,ci15850
+open_beauty_facts:6976375061417,46,Parfum,fragrance
+open_beauty_facts:6976789131485,1,Aqua,water
+open_beauty_facts:6976789131485,2,propylene glycol,propylene glycol
+open_beauty_facts:6976789131485,3,cyclopentasiloxane,cyclopentasiloxane
+open_beauty_facts:6976789131485,4,phenylbenzimidazole sulfonic acid,phenylbenzimidazole sulfonic acid
+open_beauty_facts:6976789131485,5,triethanolamine,triethanolamine
+open_beauty_facts:6976789131485,6,cyclohexasiloxane,cyclohexasiloxane
+open_beauty_facts:6976789131485,7,dimethicone/vinyl dimethicone crosspolymer,dimethicone vinyl dimethicone crosspolymer
+open_beauty_facts:6976789131485,8,cetyl peg/ppg-10/1 dimethicone,cetyl peg ppg-10 1 dimethicone
+open_beauty_facts:6976789131485,9,sodium chloride,sodium chloride
+open_beauty_facts:6976789131485,10,dimethicone,dimethicone
+open_beauty_facts:6976789131485,11,phenoxyethanol,phenoxyethanol
+open_beauty_facts:6976789131485,12,polymethylsilsesquioxane,polymethylsilsesquioxane
+open_beauty_facts:6976789131485,13,butylene glycol,butylene glycol
+open_beauty_facts:6976789131485,14,ppg-15 stearyl ether,ppg-15 stearyl ether
+open_beauty_facts:6976789131485,15,parfum,fragrance
+open_beauty_facts:6976789131485,16,peg-40 hydrogenated castor oil,peg-40 hydrogenated castor oil
+open_beauty_facts:6976789131485,17,arctium lappa root extract,arctium lappa root extract
+open_beauty_facts:6976789131485,18,taraxacum officinale leaf extract,taraxacum officinale leaf extract
+open_beauty_facts:6976789131485,19,"1,2-hexanediol","1,2-hexanediol"
+open_beauty_facts:6976789131485,20,hydroxyacetophenone,hydroxyacetophenone
+open_beauty_facts:6976789131485,21,hyaluronic acid,hyaluronic acid
+open_beauty_facts:6976789131485,22,ceramide np,ceramide np
+open_beauty_facts:6976789131485,23,chlorella vulgaris extract,chlorella vulgaris extract
+open_beauty_facts:6976789131485,24,stephania tetrandra root extract,stephania tetrandra root extract
+open_beauty_facts:6976789131485,25,pentaerythrityl tetra-di-t-butyl hydroxyhydrocinnamate,pentaerythrityl tetra-di-t-butyl hydroxyhydrocinnamate
+open_beauty_facts:7290013093554,1,Cyclopentasiloxane,cyclopentasiloxane
+open_beauty_facts:7290013093554,2,Dimethicone,dimethicone
+open_beauty_facts:7290013093554,3,Phenyl Trimethicone,phenyl trimethicone
+open_beauty_facts:7290013093554,4,Crambe Abyssinica Seed Oil,crambe abyssinica seed oil
+open_beauty_facts:7290013093554,5,Hippophae Rhamnoides (Seabuckthorn) Oil,hippophae rhamnoides oil
+open_beauty_facts:7290013093554,6,Fragrance (Parfum),fragrance
+open_beauty_facts:7290013093561,1,Cyclopentasiloxane,cyclopentasiloxane
+open_beauty_facts:7290013093561,2,Dimethiconol,dimethiconol
+open_beauty_facts:7290013093561,3,Dimethicone,dimethicone
+open_beauty_facts:7290013093561,4,Phenyl Trimethicone,phenyl trimethicone
+open_beauty_facts:7290013093561,5,Hippophae Rhamnoides (Seabuckthorn) Oil,hippophae rhamnoides oil
+open_beauty_facts:7290013093561,6,Parfum (Fragrance),fragrance
+open_beauty_facts:7290013093561,7,Ethylhexyl Methoxycinnamate,ethylhexyl methoxycinnamate
+open_beauty_facts:7290013093561,8,Tocopheryl Acetate,tocopheryl acetate
+open_beauty_facts:7290013093561,9,Benzyl Alcohol,benzyl alcohol
+open_beauty_facts:7290013093561,10,Hexyl Cinnamal,hexyl cinnamal
+open_beauty_facts:7290013093561,11,Linalool,linalool
+open_beauty_facts:7290013093561,12,Benzyl Salicylate,benzyl salicylate
+open_beauty_facts:7290013093561,13,Hydroxycitronellal,hydroxycitronellal
+open_beauty_facts:7290013093561,14,Butylphenyl Methylpropional,butylphenyl methylpropional
+open_beauty_facts:7290013093561,15,Limonene,limonene
+open_beauty_facts:7290013093561,16,Alpha-Isomethyl Ionone,alpha-isomethyl ionone
+open_beauty_facts:7290013093561,17,Citronellol,citronellol
+open_beauty_facts:7290013093561,18,Geraniol,geraniol
+open_beauty_facts:7290013093561,19,Eugenol,eugenol
+open_beauty_facts:7290013093561,20,Benzyl Benzoate,benzyl benzoate
+open_beauty_facts:8032274181088,1,Aqua (Water),water
+open_beauty_facts:8032274181088,2,Butane,butane
+open_beauty_facts:8032274181088,3,Propane,propane
+open_beauty_facts:8032274181088,4,Isobutane,isobutane
+open_beauty_facts:8032274181088,5,Vp/Va Copolymer,vp va copolymer
+open_beauty_facts:8032274181088,6,Polyquaternium-11,polyquaternium-11
+open_beauty_facts:8032274181088,7,Parfum (Fragrance),fragrance
+open_beauty_facts:8032274181088,8,Amodimethicone,amodimethicone
+open_beauty_facts:8032274181088,9,Benzyl Alcohol,benzyl alcohol
+open_beauty_facts:8032274181088,10,Cetrimonium Chloride,cetrimonium chloride
+open_beauty_facts:8032274181088,11,Trideceth-10,trideceth-10
+open_beauty_facts:8032274181088,12,Citric Acid,citric acid
+open_beauty_facts:8032274181088,13,Linalool,linalool
+open_beauty_facts:8032274181088,14,Limonene,limonene
+open_beauty_facts:8032274181088,15,Benzyl Salicylate,benzyl salicylate
+open_beauty_facts:8032274181088,16,Hexyl Cinnamal,hexyl cinnamal
+open_beauty_facts:8032274181088,17,Alpha-Isomethyl Ionone,alpha-isomethyl ionone
+open_beauty_facts:8032274181088,18,Citronellol,citronellol
+open_beauty_facts:8032274181088,19,Butylphenyl Methylpropional,butylphenyl methylpropional
+open_beauty_facts:8032274181088,20,Hydrolyzed Milk Protein,hydrolyzed milk protein
+open_beauty_facts:8032274181088,21,Glycerin,glycerin
+open_beauty_facts:8032274181088,22,Benzyl Benzoate,benzyl benzoate
+open_beauty_facts:8032274181088,23,Hydrolyzed Wheat Protein,hydrolyzed wheat protein
+open_beauty_facts:8032274181088,24,Hydrolyzed Wheat Starch,hydrolyzed wheat starch
+open_beauty_facts:8032274181088,25,Argania Spinosa Kernel Oil,argania spinosa kernel oil
+open_beauty_facts:8032274181088,26,Helianthus Annuus (Sunflower) Seed Extract,helianthus annuus seed extract
+open_beauty_facts:8032274181088,27,BHT,bht
+open_beauty_facts:8032274181088,28,Phenoxyethanol,phenoxyethanol
+open_beauty_facts:8032274181088,29,Ethylhexylglycerin,ethylhexylglycerin
+open_beauty_facts:8720181565854,1,Butane,butane
+open_beauty_facts:8720181565854,2,Isobutane,isobutane
+open_beauty_facts:8720181565854,3,Propane,propane
+open_beauty_facts:8720181565854,4,Cyclopentasiloxane,cyclopentasiloxane
+open_beauty_facts:8720181565854,5,PPG-14 Butyl Ether,ppg-14 butyl ether
+open_beauty_facts:8720181565854,6,Aluminum Sesquichlorohydrate,aluminum sesquichlorohydrate
+open_beauty_facts:8720181565854,7,Parfum,fragrance
+open_beauty_facts:8720181565854,8,Disteardimonium Hectorite,disteardimonium hectorite
+open_beauty_facts:8720181565854,9,C12-15 Alkyl Benzoate,c12-15 alkyl benzoate
+open_beauty_facts:8720181565854,10,Octyldodecanol,octyldodecanol
+open_beauty_facts:8720181565854,11,BHT,bht
+open_beauty_facts:8720181565854,12,Dimethiconol,dimethiconol
+open_beauty_facts:8720181565854,13,Propylene Carbonate,propylene carbonate
+open_beauty_facts:8720181565854,14,Helianthus Annuus Seed Oil,helianthus annuus seed oil
+open_beauty_facts:8720181565854,15,Benzyl Alcohol,benzyl alcohol
+open_beauty_facts:8720181565854,16,Alpha-Isomethyl Ionone,alpha-isomethyl ionone
+open_beauty_facts:8720181565854,17,Citronellol,citronellol
+open_beauty_facts:8720181565854,18,Coumarin,coumarin
+open_beauty_facts:8720181565854,19,Hexyl Cinnamal,hexyl cinnamal
+open_beauty_facts:8720181565854,20,Limonene,limonene
+open_beauty_facts:8720181565854,21,Linalool,linalool
+open_beauty_facts:8720181808104,1,Alcohol Denat,alcohol denat
+open_beauty_facts:8720181808104,2,Butane,butane
+open_beauty_facts:8720181808104,3,Isobutane,isobutane
+open_beauty_facts:8720181808104,4,Propane,propane
+open_beauty_facts:8720181808104,5,Parfum,fragrance
+open_beauty_facts:8720181808104,6,Isopropyl Myristate,isopropyl myristate
+open_beauty_facts:8720181808104,7,Benzyl Alcohol,benzyl alcohol
+open_beauty_facts:8720181808104,8,Benzyl Salicylate,benzyl salicylate
+open_beauty_facts:8720181808104,9,Citral,citral
+open_beauty_facts:8720181808104,10,Citronellol,citronellol
+open_beauty_facts:8720181808104,11,Citrus Aurantium Bergamia (Bergamot) Fruit Oil,citrus aurantium bergamia fruit oil
+open_beauty_facts:8720181808104,12,Citrus Limon Peel Oil,citrus limon peel oil
+open_beauty_facts:8720181808104,13,Coumarin,coumarin
+open_beauty_facts:8720181808104,14,Dimethyl Phenethyl Butyrate,dimethyl phenethyl butyrate
+open_beauty_facts:8720181808104,15,Geraniol,geraniol
+open_beauty_facts:8720181808104,16,Hexyl Cinnamal,hexyl cinnamal
+open_beauty_facts:8720181808104,17,Limonene,limonene
+open_beauty_facts:8720181808104,18,Linalool,linalool
+open_beauty_facts:8720181808104,19,Linalyl Acetate,linalyl acetate
+open_beauty_facts:8720181808104,20,Pine,pine
+open_beauty_facts:8720181808104,21,Pogostemon Cablin Oil,pogostemon cablin oil
+open_beauty_facts:8720181808104,22,Tetramethyl Acetyloctahydronaphthalenes,tetramethyl acetyloctahydronaphthalenes
+open_beauty_facts:8720181808104,23,Vanillin,vanillin
+open_beauty_facts:8806194067117,1,Water,water
+open_beauty_facts:8806194067117,2,Dipropylene Glycol,dipropylene glycol
+open_beauty_facts:8806194067117,3,Glycerin,glycerin
+open_beauty_facts:8806194067117,4,Pentylene Glycol,pentylene glycol
+open_beauty_facts:8806194067117,5,"1,2-Hexanediol","1,2-hexanediol"
+open_beauty_facts:8806194067117,6,Triethylhexanoin,triethylhexanoin
+open_beauty_facts:8806194067117,7,Glycereth-26,glycereth-26
+open_beauty_facts:8806194067117,8,"1,2-Hexanediol","1,2-hexanediol"
+open_beauty_facts:8806194067117,9,Macadamia Ternifolia Seed Oil,macadamia ternifolia seed oil
+open_beauty_facts:8806194067117,10,Theobroma Cacao (Cocoa) Seed Butter,theobroma cacao seed butter
+open_beauty_facts:8806194067117,11,Acrylates/C10-30 Alkyl Acrylate Crosspolymer,acrylates c10-30 alkyl acrylate crosspolymer
+open_beauty_facts:8806194067117,12,Tromethamine,tromethamine
+open_beauty_facts:8806194067117,13,Butylene Glycol,butylene glycol
+open_beauty_facts:8806194067117,14,Ethylhexylglycerin,ethylhexylglycerin
+open_beauty_facts:8806194067117,15,Ceramide NP,ceramide np
+open_beauty_facts:8806194067117,16,Caprylyl Glycol,caprylyl glycol
+open_beauty_facts:8806194067117,17,Ethylhexylglycerin,ethylhexylglycerin
+open_beauty_facts:8806194067117,18,Cetearyl Alcohol,cetearyl alcohol
+open_beauty_facts:8806194067117,19,Cetearyl Olivate,cetearyl olivate
+open_beauty_facts:8806194067117,20,Sorbitan Olivate,sorbitan olivate
+open_beauty_facts:8806194067117,21,Acrylates/C10-30 Alkyl Acrylate Crosspolymer,acrylates c10-30 alkyl acrylate crosspolymer
+open_beauty_facts:8806194067117,22,Caprylic/Capric Triglyceride,caprylic capric triglyceride
+open_beauty_facts:8806194067117,23,Panthenol,panthenol
+open_beauty_facts:8806194067117,24,Hydrogenated Lecithin,hydrogenated lecithin
+open_beauty_facts:8806194067117,25,Panthenol,panthenol
+open_beauty_facts:8806194067117,26,Panthenol,panthenol
+open_beauty_facts:8806194067117,27,Panthenol,panthenol
+open_beauty_facts:8806194067117,28,Fragrance,fragrance
+open_beauty_facts:8806194067117,29,Lecithin,lecithin
+open_beauty_facts:8806194067117,30,Carbomer,carbomer
+open_beauty_facts:8806194067117,31,Disodium EDTA,disodium edta
+open_beauty_facts:8806194067117,32,Adenosine,adenosine
+open_beauty_facts:8806194067117,33,Rosa Damascena Flower Oil,rosa damascena flower oil
+open_beauty_facts:8806194067117,34,Aniba Rosaeodora (Rosewood) Wood Oil,aniba rosaeodora wood oil
+open_beauty_facts:8806194067117,35,Citrus Limon (Lemon) Peel Oil,citrus limon peel oil
+open_beauty_facts:8806194067117,36,Disodium EDTA,disodium edta
+open_beauty_facts:8806194067117,37,Linalool,linalool
+open_beauty_facts:8806194067117,38,Limonene,limonene
+open_beauty_facts:8809854130503,1,Water(Aqua),water
+open_beauty_facts:8809854130503,2,Butylene Glycol,butylene glycol
+open_beauty_facts:8809854130503,3,Propanediol,propanediol
+open_beauty_facts:8809854130503,4,Glycerin,glycerin
+open_beauty_facts:8809854130503,5,Niacinamide,niacinamide
+open_beauty_facts:8809854130503,6,Isopentyldiol,isopentyldiol
+open_beauty_facts:8809854130503,7,Panthenol,panthenol
+open_beauty_facts:8809854130503,8,Polyglyceryl-10 Laurate,polyglyceryl-10 laurate
+open_beauty_facts:8809854130503,9,Caprylyl Glycol,caprylyl glycol
+open_beauty_facts:8809854130503,10,Pentylene Glycol,pentylene glycol
+open_beauty_facts:8809854130503,11,Tromethamine,tromethamine
+open_beauty_facts:8809854130503,12,Carbomer,carbomer
+open_beauty_facts:8809854130503,13,Allantoin,allantoin
+open_beauty_facts:8809854130503,14,Betaine,betaine
+open_beauty_facts:8809854130503,15,Trehalose,trehalose
+open_beauty_facts:8809854130503,16,Xanthan Gum,xanthan gum
+open_beauty_facts:8809854130503,17,Ethylhexylglycerin,ethylhexylglycerin
+open_beauty_facts:8809854130503,18,Fragrance(Parfum),fragrance
+open_beauty_facts:8809854130503,19,Linoleic Acid,linoleic acid
+open_beauty_facts:8809854130503,20,Acrylates/Acetate Copolymer,acrylates acetate copolymer
+open_beauty_facts:8809854130503,21,Cocos Nucifera(Coconut) Fruit Extract,cocos nucifera fruit extract
+open_beauty_facts:8809854130503,22,Disodium EDTA,disodium edta
+open_beauty_facts:8809854130503,23,3-O-Ethyl Ascorbic Acid(100 ppm),3-o-ethyl ascorbic acid
+open_beauty_facts:8809854130503,24,L-Ascorbic Acid,l-ascorbic acid
+open_beauty_facts:8809854130503,25,Oleic Acid,oleic acid
+open_beauty_facts:8809854130503,26,Ascorbic Acid(50 ppm),ascorbic acid
+open_beauty_facts:8809854130503,27,Palmitic Acid,palmitic acid
+open_beauty_facts:8809854130503,28,Lactic Acid,lactic acid
+open_beauty_facts:8809854130503,29,Stearic Acid,stearic acid
+open_beauty_facts:8809854130503,30,Calcium Pantothenate,calcium pantothenate
+open_beauty_facts:8809854130503,31,Glycolic Acid,glycolic acid
+open_beauty_facts:8809854130503,32,Maltodextrin,maltodextrin
+open_beauty_facts:8809854130503,33,Sodium Starch Octenylsuccinate,sodium starch octenylsuccinate
+open_beauty_facts:8809854130503,34,Sodium Hyaluronate,sodium hyaluronate
+open_beauty_facts:8809854130503,35,Sodium Ascorbyl Phosphate(7.5 ppm),sodium ascorbyl phosphate
+open_beauty_facts:8809854130503,36,Vaccinium Myrtillus Fruit Extract,vaccinium myrtillus fruit extract
+open_beauty_facts:8809854130503,37,Saccharum Officinarum(Sugarcane) Extract,saccharum officinarum extract
+open_beauty_facts:8809854130503,38,Tocopheryl Acetate,tocopheryl acetate
+open_beauty_facts:8809854130503,39,Biotin,biotin
+open_beauty_facts:8809854130503,40,Niacinamide,niacinamide
+open_beauty_facts:8809854130503,41,Citrus Aurantium Dulcis(Orange) Fruit Extract,citrus aurantium dulcis fruit extract
+open_beauty_facts:8809854130503,42,Citrus Limon(Lemon) Fruit Extract,citrus limon fruit extract
+open_beauty_facts:8809854130503,43,Hydrolyzed Rye Flour,hydrolyzed rye flour
+open_beauty_facts:8809854130503,44,Acer Saccharum(Sugar Maple) Extract,acer saccharum extract
+open_beauty_facts:8809854130503,45,Tocopherol,tocopherol
+open_beauty_facts:8809854130503,46,Tartaric Acid,tartaric acid
+open_beauty_facts:8809854130503,47,Malic Acid,malic acid
+open_beauty_facts:8809854130503,48,Lentinus Edodes (Mushroom) Extract,lentinus edodes extract
+open_beauty_facts:8809854130503,49,Hydrolyzed Sodium Hyaluronate,hydrolyzed sodium hyaluronate
+open_beauty_facts:8809854130503,50,Hydrolyzed Hyaluronic Acid,hydrolyzed hyaluronic acid
+open_beauty_facts:8809854130503,51,Hydroxypropyltrimonium Hyaluronate,hydroxypropyltrimonium hyaluronate
+open_beauty_facts:8809854130503,52,Hydrolyzed Hyaluronic Acid,hydrolyzed hyaluronic acid
+open_beauty_facts:8809854130503,53,Silica,silica
+open_beauty_facts:8809854130503,54,Potassium Hyaluronate,potassium hyaluronate
+open_beauty_facts:8809854130503,55,Sodium Hyaluronate Crosspolymer,sodium hyaluronate crosspolymer
+open_beauty_facts:8809854130503,56,Sodium Acetylated Hyaluronate,sodium acetylated hyaluronate
+open_beauty_facts:8901088705622,1,Liquid Paraffin (Type 1) 68.9% v/v,liquid paraffin 68.9 v v
+open_beauty_facts:8901088705622,2,Vegetable oil including amla extract 30.1% v/v,vegetable oil including amla extract 30.1 v v
+open_beauty_facts:8901088705622,3,Almond Oil,almond oil
+open_beauty_facts:8901088705622,4,Perfume,fragrance
+open_beauty_facts:8901088705622,5,Menthol,menthol
+open_beauty_facts:8901088705622,6,Camphor,camphor
+open_beauty_facts:8901088705622,7,BHT,bht
+open_beauty_facts:8901088705622,8,Vitamin E acetate,vitamin e acetate
+open_beauty_facts:8901088705622,9,Hydrogenated Castor Oil,hydrogenated castor oil
+open_beauty_facts:8901088705622,10,C.I. 61565,c.i. 61565
+open_beauty_facts:8901088705622,11,C.I. 12740,c.i. 12740
+open_beauty_facts:8901088705622,12,C.I. 26100,c.i. 26100
+open_beauty_facts:8901088705622,13,Amyl cinnamal,amyl cinnamal
+open_beauty_facts:8901088705622,14,Benzyl alcohol,benzyl alcohol
+open_beauty_facts:8901088705622,15,Benzyl benzoate,benzyl benzoate
+open_beauty_facts:8901088705622,16,Coumarin,coumarin
+open_beauty_facts:8901088705622,17,Eugenol,eugenol
+open_beauty_facts:8901088705622,18,Hexyl cinnamal,hexyl cinnamal
+open_beauty_facts:8901088705622,19,Hydroxycitronellal,hydroxycitronellal
+open_beauty_facts:8901088705622,20,Isoeugenol,isoeugenol
+open_beauty_facts:8901088705622,21,Limonene,limonene
+open_beauty_facts:8901088705622,22,Linalool,linalool
+open_beauty_facts:8902064283585,1,Sodium EDTA,sodium edta
+open_beauty_facts:8902064283585,2,Behentrimonium Chloride,behentrimonium chloride
+open_beauty_facts:8902064283585,3,Silicone,silicone
+open_beauty_facts:8902064283585,4,Polyquaternium,polyquaternium
+open_beauty_facts:8902064283585,5,Hydrolyzed Keratin,hydrolyzed keratin
+open_beauty_facts:8902064283585,6,Cetrimonium Chloride,cetrimonium chloride
+open_beauty_facts:8902064283585,7,Ceto Stearyl Alcohol,ceto stearyl alcohol
+open_beauty_facts:8902064283585,8,Glycerin,glycerin
+open_beauty_facts:8902064283585,9,Pea Protein Plant Peptide,pea protein plant peptide
+open_beauty_facts:8902064283585,10,Amodimethicone,amodimethicone
+open_beauty_facts:8902064283585,11,Polyquaternium-37,polyquaternium-37
+open_beauty_facts:8902064283585,12,Linolenia Polyglycerides,linolenia polyglycerides
+open_beauty_facts:8902064283585,13,Oleic,oleic
+open_beauty_facts:8902064283585,14,Argania Spinosa Kernel Oil,argania spinosa kernel oil
+open_beauty_facts:8902064283585,15,Ceteth-10 Phosphate,ceteth-10 phosphate
+open_beauty_facts:8902064283585,16,Hydroxyethyl Urea,hydroxyethyl urea
+open_beauty_facts:8902064283585,17,Perfume,fragrance
+open_beauty_facts:8902064283585,18,DM Water,dm water
+open_beauty_facts:8904035422856,1,Water,water
+open_beauty_facts:8904035422856,2,Isopropyl Palmitate,isopropyl palmitate
+open_beauty_facts:8904035422856,3,Mineral Oil,mineral oil
+open_beauty_facts:8904035422856,4,Stearic Acid,stearic acid
+open_beauty_facts:8904035422856,5,Niacinamide,niacinamide
+open_beauty_facts:8904035422856,6,Glyceryl Stearate,glyceryl stearate
+open_beauty_facts:8904035422856,7,Glycerin,glycerin
+open_beauty_facts:8904035422856,8,Dimethicone,dimethicone
+open_beauty_facts:8904035422856,9,Cetyl Alcohol,cetyl alcohol
+open_beauty_facts:8904035422856,10,Triethanolamine,triethanolamine
+open_beauty_facts:8904035422856,11,Titanium Dioxide,titanium dioxide
+open_beauty_facts:8904035422856,12,Phenoxyethanol,phenoxyethanol
+open_beauty_facts:8904035422856,13,Acrylates/C10-30 Alkyl Acrylate Crosspolymer,acrylates c10-30 alkyl acrylate crosspolymer
+open_beauty_facts:8904035422856,14,Fragrance,fragrance
+open_beauty_facts:8904035422856,15,Disodium EDTA,disodium edta
+open_beauty_facts:8904035422856,16,Vaccinium Macrocarpon (Cranberry) Fruit Extract,vaccinium macrocarpon fruit extract
+open_beauty_facts:8904035422856,17,Alpha Arbutin,alpha arbutin
+open_beauty_facts:8904035422856,18,Tocopherol,tocopherol
+open_beauty_facts:8904035422856,19,Ethylhexylglycerin,ethylhexylglycerin
+open_beauty_facts:8904035422856,20,Perfume,fragrance
+open_beauty_facts:8904035422856,21,CI 77491,ci 77491
+open_beauty_facts:8904035422856,22,CI 42090,ci 42090
+open_beauty_facts:8906170030040,1,Purified Water,water
+open_beauty_facts:8906170030040,2,Glycerine,glycerin
+open_beauty_facts:8906170030040,3,C6-C12 Triglycerides,c6-c12 triglycerides
+open_beauty_facts:8906170030040,4,Vitamin E,tocopherol
+open_beauty_facts:8906170030040,5,Isononyl Isononanoate,isononyl isononanoate
+open_beauty_facts:8906170030040,6,Panax Ginseng Root Extract,panax ginseng root extract
+open_beauty_facts:8906170030040,7,Polyquaternium-10,polyquaternium-10
+open_beauty_facts:8906170030040,8,PG-Hydroxyethylcellulose Cocodimonium Chloride,pg-hydroxyethylcellulose cocodimonium chloride
+open_beauty_facts:8906170030040,9,Saccharide Isomerate,saccharide isomerate
+open_beauty_facts:8906170030040,10,Citric Acid (and) Sodium Citrate,citric acid sodium citrate
+open_beauty_facts:8906170030040,11,Phenoxyethanol,phenoxyethanol
+open_beauty_facts:8906170030040,12,Ethylhexylglycerin,ethylhexylglycerin
+open_beauty_facts:8906170030040,13,Carbomer,carbomer
+open_beauty_facts:8906170030040,14,Linum Usitatissimum (Linseed) Seed Extract,linum usitatissimum seed extract
+open_beauty_facts:8906170030040,15,Salvia Hispanica (Chia) Seed Extract,salvia hispanica seed extract
+open_beauty_facts:8906170030040,16,Polyquaternium-11,polyquaternium-11
+open_beauty_facts:8906170030040,17,Triethanolamine,triethanolamine
+open_beauty_facts:8906170030040,18,Sodium Gluconate,sodium gluconate
+open_beauty_facts:8906170030040,19,Fragrance,fragrance
+open_beauty_facts:8935006544314,1,Water,water
+open_beauty_facts:8935006544314,2,Ammonium Lauryl Sulfate,ammonium lauryl sulfate
+open_beauty_facts:8935006544314,3,Distearyl Phthalic Acid Amide (Tab-2V),distearyl phthalic acid amide
+open_beauty_facts:8935006544314,4,Ammonium Laureth Sulfate,ammonium laureth sulfate
+open_beauty_facts:8935006544314,5,Selenium Sulfide,selenium sulfide
+open_beauty_facts:8935006544314,6,Dimethicone,dimethicone
+open_beauty_facts:8935006544314,7,Polyquaternium-73,polyquaternium-73
+open_beauty_facts:8935006544314,8,Cocamide DEA,cocamide dea
+open_beauty_facts:8935006544314,9,Dipotassium Glycyrrhizate,dipotassium glycyrrhizate
+open_beauty_facts:8935006544314,10,Hydroxypropyl Methylcellulose,hydroxypropyl methylcellulose
+open_beauty_facts:8935006544314,11,Bentonite,bentonite
+open_beauty_facts:8935006544314,12,Citric Acid,citric acid
+open_beauty_facts:8935006544314,13,Sodium Citrate,sodium citrate
+open_beauty_facts:8935006544314,14,Sodium Benzoate,sodium benzoate
+open_beauty_facts:8935006544314,15,Phenoxyethanol,phenoxyethanol
+open_beauty_facts:8935006544314,16,Fragrance,fragrance
+open_beauty_facts:9421906853766,1,Water,water
+open_beauty_facts:9421906853766,2,Prunus Amygdalus Dulcis (Sweet Almond) Oil,prunus amygdalus dulcis oil
+open_beauty_facts:9421906853766,3,Glycerin,glycerin
+open_beauty_facts:9421906853766,4,Cetyl Alcohol,cetyl alcohol
+open_beauty_facts:9421906853766,5,Glyceryl Stearate SE,glyceryl stearate se
+open_beauty_facts:9421906853766,6,Stearic Acid,stearic acid
+open_beauty_facts:9421906853766,7,Butyrospermum Parkii (Shea) Butter,butyrospermum parkii butter
+open_beauty_facts:9421906853766,8,Simmondsia Chinensis (Jojoba) Seed Oil,simmondsia chinensis seed oil
+open_beauty_facts:9421906853766,9,Phenoxyethanol,phenoxyethanol
+open_beauty_facts:9421906853766,10,Tocopheryl Acetate,tocopheryl acetate
+open_beauty_facts:9421906853766,11,Sodium Hydroxide,sodium hydroxide
+open_beauty_facts:9421906853766,12,Mel (Honey),mel
+open_beauty_facts:9421906853766,13,Ethylhexylglycerin,ethylhexylglycerin
+open_beauty_facts:9421906853766,14,Actinidia Chinensis (Kiwi) Fruit Extract,actinidia chinensis fruit extract
+open_beauty_facts:9421906853766,15,Retinyl Palmitate,retinyl palmitate
+open_beauty_facts:9421906853766,16,Fragrance/Parfum,fragrance
+open_beauty_facts:9421906853766,17,Cyathea Medullaris Leaf Extract,cyathea medullaris leaf extract
+open_beauty_facts:9421906853766,18,Benzyl Alcohol,benzyl alcohol
+open_beauty_facts:9421906853766,19,Benzyl Benzoate,benzyl benzoate
+open_beauty_facts:9421906853766,20,Dimethyl Phenethyl Acetate,dimethyl phenethyl acetate
+open_beauty_facts:9421906853766,21,Terpineol,terpineol
