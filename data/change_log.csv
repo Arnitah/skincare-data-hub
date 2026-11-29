@@ -22636,3 +22636,35 @@ date,run_id,source_id,table,record_id,name,change,fields,details
 2026-11-28,20261128T173358Z,round_lab,products,round_lab:birch-moisturizing-pad,Birch Moisturizing Toner Pad,changed,in_stock,in_stock: false -> true
 2026-11-28,20261128T173358Z,round_lab,products,round_lab:birch-moisturizing-cream,Birch Moisturizing Cream,changed,in_stock,in_stock: false -> true
 2026-11-28,20261128T173358Z,cosrx,products,cosrx:cosrx-skin-barrier-moisturizing-body-cream,COSRX Skin Barrier Moisturizing Body Cream,changed,in_stock,in_stock: true -> false
+2026-11-29,20261129T175312Z,windy_point,raw_materials,windy_point:sodium-coco-sulfate-powder,Sodium Coco Sulfate Powder,changed,in_stock,in_stock: true -> false
+2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:0012044046029,Deep Clean Shampoo,added,,
+2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:0018787784051,All-One Lavender Pure-Castile Bar Soap,changed,"category, tags",category: open-beauty-facts -> Bar soaps; tags: incorrect product type; non food products; open beauty facts -> hygiene; soaps; bar soaps
+2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:0022400011219,Grapefruit & Apricot,added,,
+2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:0078347555507,Spring Fresh Deodorant Stick,added,,
+2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:0079400515889,Daily Moisture Hydration Conditioner,added,,
+2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:0080878171354,Pro-V Daily Moisture Renewal Conditioner,added,,
+2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:0745314976848,Body Spray Berry Berry Fruity,added,,
+2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:0810137686066,Super Greens Glow Face Cream,added,,
+2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:0840191602672,Conditioner Revitalisant,added,,
+2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:0850064164008,Fiber Pomade,added,,
+2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:0853152008161,Extra Strength N° 09 Lavender Tea Tree,added,,
+2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:0860015045829,Soft Serve Repair Conditioner,added,,
+2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:1200198049327,Bright Christmas Morning Foaming Hand Soap,added,,
+2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:3574661661995,Carefree Plus Large,added,,
+2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:3760201230756,Gel Matifiant,added,,
+2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:4005900490612,Body Lotion Aloe & Hydration,added,,
+2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:59004776,Cotton Dry,added,,
+2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:5901887000099,Ziajka maść pośladkowa przeciw oparzeniom,changed,name,name: (unnamed) -> Ziajka maść pośladkowa przeciw oparzeniom
+2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:5901887000143,Ziajka krem do pielęgnacji niemowląt,changed,name,name: (unnamed) -> Ziajka krem do pielęgnacji niemowląt
+2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:5902012655610,Foresta,added,,
+2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:80466468,DOVE Déodorant Femme Anti-Transpirant Stick Original 50ml,changed,"category, tags",category: Déodorants anti-transpirants -> fr:Open Beauty Facts; tags: incorrect product type; non food products; open beauty facts; Déodorants anti... -> Déodorants anti transpirants; Dove original; Non alimentaire; Open Beauty Facts
+2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:8904214810641,Lip Bomb Strawberry Surprise,added,,
+2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:8904506600073,Gentle Cleanser,added,,
+2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:8906092498553,Hair Conditioner Amla & Reetha,added,,
+2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:8906120587815,Anti-Hairfall Conditioner,added,,
+2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:8906165620027,Nilini Hair Colour Dark Brown,added,,
+2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:8961014263343,Body Wash Magical Orchid,added,,
+2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:8961014266740,Keratin Smooth Conditioner,added,,
+2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:8961014270006,Hairfall Solution Shampoo,added,,
+2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:9310059050231,Freshburst Mouthwash,added,,
+2026-11-29,20261129T175312Z,cosrx,products,cosrx:hydrium-triple-hyaluronic-moisture-ampoule,Hydrium Triple Hyaluronic Moisture Ampoule,changed,in_stock,in_stock: true -> false
