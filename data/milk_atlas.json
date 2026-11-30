@@ -1,7 +1,7 @@
 {
  "title": "Beauty Intelligence — Milk Ingredient Atlas",
  "imported_from": "beauty_intelligence_stage_8_52B_global_milk_inventory_v1_1.html (Nitah, research review 2026-10-20)",
- "generated": "2026-11-29",
+ "generated": "2026-11-30",
  "records": [
   {
    "atlas_id": "MILK-001",
@@ -26,26 +26,26 @@
    "research_review_date": "2026-10-20",
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
-    "products_exact": 103,
+    "products_exact": 102,
     "products_related": 0,
     "raw_materials_exact": 0,
     "raw_materials_related": 0,
     "new_matches_today": 0,
     "by_source": {
-     "open_beauty_facts": 103
+     "open_beauty_facts": 102
     },
     "by_category_group": {
      "body": 57,
-     "other": 31,
+     "other": 30,
      "hair": 12,
      "deodorant": 2,
      "fragrance": 1
     },
     "top_countries_sold": {
-     "france": 49,
+     "france": 48,
      "germany": 13,
      "norway": 8,
-     "morocco": 7,
+     "morocco": 6,
      "united states": 5,
      "australia": 4,
      "united kingdom": 4,
@@ -117,15 +117,6 @@
      },
      {
       "brand": "",
-      "name": "Baleno",
-      "source_id": "open_beauty_facts",
-      "matched_ingredient": "Poudre de lait ecreme",
-      "ingredient_position": 3,
-      "ingredient_count": 6,
-      "url": "https://world.openbeautyfacts.org/product/6111255522460"
-     },
-     {
-      "brand": "",
       "name": "Nulacta",
       "source_id": "open_beauty_facts",
       "matched_ingredient": "poudre de lait écrémé",
@@ -159,6 +150,15 @@
       "ingredient_position": 5,
       "ingredient_count": 11,
       "url": "https://world.openbeautyfacts.org/product/8683130036068"
+     },
+     {
+      "brand": "",
+      "name": "liquid hand soap",
+      "source_id": "open_beauty_facts",
+      "matched_ingredient": "sine adipe lac",
+      "ingredient_position": 6,
+      "ingredient_count": 17,
+      "url": "https://world.openbeautyfacts.org/product/2004060008264"
      }
     ],
     "example_raw_materials": [],
@@ -1026,12 +1026,12 @@
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
     "products_exact": 4,
-    "products_related": 340,
+    "products_related": 341,
     "raw_materials_exact": 0,
     "raw_materials_related": 10,
-    "new_matches_today": 0,
+    "new_matches_today": 1,
     "by_source": {
-     "open_beauty_facts": 339,
+     "open_beauty_facts": 340,
      "round_lab": 3,
      "cosrx": 2
     },
@@ -1322,7 +1322,7 @@
     "products_related": 286,
     "raw_materials_exact": 0,
     "raw_materials_related": 18,
-    "new_matches_today": 1,
+    "new_matches_today": 0,
     "by_source": {
      "open_beauty_facts": 285,
      "round_lab": 1
@@ -2461,36 +2461,36 @@
    "research_review_date": "2026-10-20",
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
-    "products_exact": 1409,
+    "products_exact": 1423,
     "products_related": 0,
     "raw_materials_exact": 7,
     "raw_materials_related": 0,
-    "new_matches_today": 2,
+    "new_matches_today": 14,
     "by_source": {
-     "open_beauty_facts": 1404,
+     "open_beauty_facts": 1418,
      "cosrx": 5
     },
     "by_category_group": {
-     "other": 491,
-     "hair": 353,
+     "other": 498,
+     "hair": 356,
      "body": 292,
-     "face": 138,
+     "face": 140,
      "deodorant": 33,
      "oral_care": 25,
      "fragrance": 24,
      "sun_care": 23,
      "makeup": 19,
-     "baby": 11
+     "baby": 13
     },
     "top_countries_sold": {
      "france": 373,
-     "germany": 305,
+     "germany": 316,
      "united states": 105,
      "spain": 85,
      "australia": 61,
      "italy": 56,
      "united kingdom": 54,
-     "switzerland": 48
+     "switzerland": 49
     },
     "example_products": [
      {
