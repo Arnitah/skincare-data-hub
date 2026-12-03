@@ -1,4 +1,54 @@
 date,run_id,source_id,table,record_id,name,change,fields,details
+2026-12-03,20261203T113826Z,cosrx,products,cosrx:cosrx-skin-barrier-moisturizing-body-cream,COSRX Skin Barrier Moisturizing Body Cream,changed,in_stock,in_stock: false -> true
+2026-12-03,20261203T113826Z,cosrx,products,cosrx:advanced-snail-96-mucin-power-essence,Advanced Snail 96 Mucin Power Essence,changed,"price_max, sizes",price_max: 25 -> 14; sizes: 3.38 fl.oz / 100mL; 1.69 fl. oz / 50ml; 1.01 fl.oz / 30mL -> 1.69 fl. oz / 50ml; 1.01 fl.oz / 30mL
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:8936089078284,Chae Woo Dam Scalp Nourishing Shampoo,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:8904409758369,Glaze Days Lip Tint,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:8904409755054,Oil Control Primer,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:8904386104920,Fantasy Face Palette,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:8901088150095,Advanced Gold Coconut Hair Oil,changed,name,name: Parachute Advansed Gold Coconut Hair Oil -> Advanced Gold Coconut Hair Oil
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:8800241502347,Collagen Sheet Mask,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:8719325558425,Wasmiddel vanilla & cotton navulling,changed,"ingredient_count, ingredients, ingredients_text, name, size","ingredient_count: 6 -> 5; ingredients_text: , 5-15% niet anionogene oppervlakteactieve stoffen, &lt;5% anionogene oppervl... -> 5-15% niet ionogene oppervlakteactieve stoffen, 5-15% anionogene oppervlaktea...; name: Marcel's Green Soap Wasmiddel vanilla & cotton navulling -> Wasmiddel vanilla & cotton navulling"
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:8700216900454,Aussome Volume Shampoo,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:8700216208581,Citrus Fresh Shampoo,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:8480000469496,Bifasico waterproof facial clean,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:8002410011456,DermaZero,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:6978634885963,Whitening and Stain-Removing Toothpaste,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:5710404914241,Conditioner Soft & Shine,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:4006000086057,Loción Corporal Reafirmante,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:4006000012773,BODY lotion DERMALOG OOTHING & MOISTURIZING DUAL SERUM,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:4005900386588,Black & White,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:4005808729982,Desodorante invisible Black & White Men antitranspirante,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:3660005145334,Bretagne France e50 ml,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:3612624849292,Elseve Glcolic Gloss Shine Sealing Conditioner,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:3600524075743,Loreal Men Expert,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:3450601046797,(unnamed),added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:0955650000002,Curl Enhancing Conditioner,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:0885418012544,Follicle Strengthening Shampoo,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:0814591012409,Advanced Climate Control Anti-Frizz Defrizzing Shampoo,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:0810027432605,Organic Lip Balm,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:0711535513308,Coconut Lemongrass Body Wash,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:0697029996522,Healthy Gums Dentist Formulated Toothpaste,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:0687735301505,Dream Big Lash Extending 7 in 1 Mascara,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:0646670547102,Epsom Salt Muscle Soak,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:0605923730388,Exfoliating Face Wash Sandalwood,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:0196633797599,Ultra Soft Diapers,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:0087327031993,Lait De Coco Fresh Body Mist,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:0074469524001,Youth Lock Shampoo,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:0074469512374,Joifull Volumizing Shampoo,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:0010181035210,Coconut Oil Formula Bonding Conditioning Masque,added,,
+2026-12-03,20261203T113826Z,aromantic,raw_materials,aromantic:organic-jojoba-oil,Organic Jojoba Oil,changed,in_stock,in_stock: false -> true
+2026-12-03,20261203T113826Z,aromantic,raw_materials,aromantic:shea-butter-oil,Shea Butter Oil,changed,in_stock,in_stock: true -> false
+2026-12-03,20261203T113826Z,aromantic,raw_materials,aromantic:organic-virgin-coconut-oil,Organic Virgin Coconut Oil,changed,in_stock,in_stock: false -> true
+2026-12-03,20261203T113826Z,aromantic,raw_materials,aromantic:preservative-eco,Preservative Eco,changed,in_stock,in_stock: false -> true
+2026-12-03,20261203T113826Z,aromantic,raw_materials,aromantic:beta-t,Beta T,changed,in_stock,in_stock: false -> true
+2026-12-03,20261203T113826Z,aromantic,raw_materials,aromantic:ecosilk-mb,EcoSilk MB,changed,in_stock,in_stock: false -> true
+2026-12-03,20261203T113826Z,windy_point,raw_materials,windy_point:hydrolyzed-rice-protein,Hydrolyzed Rice Protein,changed,in_stock,in_stock: false -> true
+2026-12-03,20261203T113826Z,lotioncrafter,raw_materials,lotioncrafter:lcpeptide-hyaboost™,LCPeptide HyaBoost™,removed,,
+2026-12-03,20261203T113826Z,lotioncrafter,raw_materials,lotioncrafter:lotionpro-165,Lotionpro™ 165,changed,description,"description: CAS No. 123-94-4; 11099-07-3; 31566-31-1; 85666-92-8, 9004-99-3 Lotionpro™ 16... -> CAS No. 123-94-4, 9004-99-3 Lotionpro™ 165  is a self-emulsifying, acid-stabl..."
+2026-12-03,20261203T113826Z,lotioncrafter,raw_materials,lotioncrafter:sepimax-zen,Sepimax Zen™,changed,description,description: CAS# 111286-86-3 Sepimax™ Zen  is a pre-neutralized polymer that can create t... -> CAS# 111286-86-3 Sepimax™ Zen  is an anionic emulsifier and pre-neutralized p...
+2026-12-03,20261203T113826Z,lotioncrafter,raw_materials,lotioncrafter:cromollient-sce,Cromollient™ SCE,changed,in_stock,in_stock: true -> false
+2026-12-03,20261203T113826Z,lotioncrafter,raw_materials,lotioncrafter:ethoxydiglycol,Ethoxydiglycol,changed,in_stock,in_stock: true -> false
+2026-12-03,20261203T113826Z,lotioncrafter,raw_materials,lotioncrafter:xylishine™c,Xylishine™ C,added,,
 2026-12-02,20261202T065627Z,cosrx,products,cosrx:low-ph-goodnight-soft-peeling-gel,Low pH Goodnight Soft Peeling Gel,changed,in_stock,in_stock: true -> false
 2026-12-02,20261202T065627Z,cosrx,products,cosrx:balancium-comfort-ceramide-cream,Balancium Comfort Ceramide Cream,changed,in_stock,in_stock: true -> false
 2026-12-02,20261202T065627Z,cosrx,products,cosrx:cosrx-pdrn-exosome-skinplaning-glaze-mask,COSRX PDRN EXOSOME Skinplaning Glaze Mask,changed,in_stock,in_stock: true -> false
@@ -1949,53 +1999,3 @@ date,run_id,source_id,table,record_id,name,change,fields,details
 2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4045612000099,CD - Intim Sensitiv Waschlotion,removed,,
 2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4025089075127,Gel douche Ananas bio & Citron vert,removed,,
 2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4021457647972,Festes Pflegeshampoo Frische & Balance - Bio-Matcha & Bio-Quinoa,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4021457619993,Soin En Profondeur Et Réparation 2 En 1 250 ML Lavera,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4021457619801,shampoo,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4021457617456,3 En 1 Nettoyant - Gommage - Masque,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4021457615872,Déo Roll-On Men Sensitiv 24H,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4021457614271,Dentifrice Dents Sensibles,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4021457614264,Dentifrice enfants à la fraise bio & framboise bio,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4021457614240,Dentifrice Basis sensitiv à l'échinacée bio et à la propolis,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4021457614172,Crème au beurre de karité bio & à l'huile d'amande bio,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4021457614080,Crème hydratante,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4017645046283,Shampooing crème au bambou,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4017645042100,Daily Care - Dentifrice sans fluor,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4017645038318,soin colorant 100% végétale,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4017645036925,Shampooing brillance à l'ortie,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4017645021013,Dentifrice Menthe bio,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4017645008274,Gel dentaire fraise,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4016479318221,Lidschatten Trio #2,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4015600755171,Oral-B 3D WHITE LUXE éclat et glamour,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4015400932161,Night Always sensitive,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4015400907572,Dentifrice Pro Expert Dents Fortes,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4015400834489,Baby-dry 5+ 13-25 kg,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4015400834113,Baby-dry 4+ Maxi+ 9-18kg,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4015400834052,Baby-dry 4+ 9-18 kg,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4015400833659,Baby dry taille 4 (8-16 kg) Maxi,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4015400833581,Baby-dry 4 / 8-16 kg,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4015400715351,Compak Active Fresh regular,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4015400696667,Premium protection Active Fit 5 11-23 kg,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4015400646839,Baby-dry 4+ (9-18 kg),removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4015400622840,Lingettes Fresh Clean,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4015400192381,Lingettes - toilette Kandoo,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4015100203059,Beology Deep Sea Extract Shampoo,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4011700411801,Deodorant Stick,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4010355384218,Rough Nature Shower Gel Men,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4010355322814,(unnamed),removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4007965507403,Elmex Junior Toothpaste 6 / 12 75ML (enfants),removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4007965507335,Elmex - Protec Caries 2 x,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4007965016097,meridol,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4007547205031,Savon Liquide a La Rose,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:40067575,Nivea Creme,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4005900757968,Nivea Naturally Good Bio Aloe Vera,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4005900757920,Naturally Good,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4005900698681,Pflegedusche creme soft,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4005900679291,Fresh Active,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4005900669599,Body Milk,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4005900572950,Nivea lait démaquillant,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4005900493057,Nivea Men dry fresh,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4005900485083,Micellaire skin breathe,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4005900471758,Nivea Men Fresh Active,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4005900471574,Fresh Active Deodorant,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4005900465689,Protect & Bronze 50,removed,,
-2026-11-07,20261107T154028Z,open_beauty_facts,products,open_beauty_facts:4005900465641,Sun protect&bronze FPS 30,removed,,

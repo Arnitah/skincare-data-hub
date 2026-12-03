@@ -5,7 +5,7 @@ ingredient_key,inci_name,inci_name_status,cas,raw_material_count,product_count,r
 "1,2 - hexanediol","1,2 - HEXANEDIOL",candidate,,0,22,,,,U,,candidate,,,open_beauty_facts
 "1,2,4-trihydroxybenzene","1,2,4-Trihydroxybenzene",candidate,533-73-3,0,2,EU: prohibited,,,U,,candidate,,,open_beauty_facts
 "1,2-dihydrolinalool","1,2-Dihydrolinalool",candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-"1,2-hexanediol","1,2-Hexanediol",candidate,,0,847,,,,U,,candidate,,,cosrx; open_beauty_facts; round_lab
+"1,2-hexanediol","1,2-Hexanediol",candidate,,0,849,,,,U,,candidate,,,cosrx; open_beauty_facts; round_lab
 "1,2-propanediol","1,2-Propanediol",candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 "1,3 butylene glycol","1,3 Butylene Glycol",candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 1-2 hexanediol,1-2 Hexanediol,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
@@ -49,7 +49,7 @@ ingredient_key,inci_name,inci_name_status,cas,raw_material_count,product_count,r
 4-t-butylcyclohexanol,4-T-Butylcyclohexanol,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
 4-tert-butyldihydrocinnamaldehyde,4-TERT-BUTYLDIHYDROCINNAMALDEHYDE,candidate,,0,1,EU: restricted (max 0.6%),,,U,,candidate,,,open_beauty_facts
 5 agents de surface anioniques,5% agents de surface anioniques,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-5 amfotere oppervlakteactieve stoffen,5% amfotere oppervlakteactieve stoffen,candidate,,0,10,,,,U,,candidate,,,open_beauty_facts
+5 amfotere oppervlakteactieve stoffen,5% amfotere oppervlakteactieve stoffen,candidate,,0,9,,,,U,,candidate,,,open_beauty_facts
 5 anionic surfactants,5% anionic surfactants,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 5 enzymes,<5% Enzymes,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 5 non-ionic surfactants,"5% non-ionic surfactants (decyl glucoside, lauryl glucoside, myristyl glucoside)",candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
@@ -58,8 +58,8 @@ ingredient_key,inci_name,inci_name_status,cas,raw_material_count,product_count,r
 5 zeep,5% zeep,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 5-15 agents de surface anioniques,5-15% AGENTS DE SURFACE ANIONIQUES,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 5-15 anionische tenside,5-15% anionische Tenside,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
-5-15 anionogene oppervlakteactieve stoffen,5-15% anionogene oppervlakteactieve stoffen,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-5-15 niet ionogene oppervlakteactieve stoffen,5-15% niet ionogene oppervlakteactieve stoffen,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
+5-15 anionogene oppervlakteactieve stoffen,5-15% anionogene oppervlakteactieve stoffen,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
+5-15 niet ionogene oppervlakteactieve stoffen,5-15% niet ionogene oppervlakteactieve stoffen,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 5-amino-6-chloro-o-cresol,5-AMINO-6-CHLORO-o-CRESOL,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 "5-bromo-5-nitro-1,3-dioxane","5-BROMO-5-NITRO-1,3-DIOXANE",candidate,30007-47-7,0,9,CA: restricted; EU: permitted preservative (limits apply) (max 0.1%),,,U,,candidate,,,open_beauty_facts
 6-methoxy-2-methylamino-3-aminopyridine hcl,6-Methoxy-2-Methylamino-3-Aminopyridine HCl,candidate,83732-72-3; 90817-34-8,0,2,EU: restricted (max (b) 0.68% as free base (1.0% as dihydroc),,,U,,candidate,,,open_beauty_facts
@@ -80,7 +80,7 @@ acacia decurrens flower wax,acacia decurrens flower wax,candidate,,0,13,,,,U,,ca
 acacia farnesiana flower extract,Acacia Farnesiana Flower Extract,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 acacia melanoxylon leaf extract,Acacia melanoxylon Leaf Extract,candidate,1173920-58-5,1,0,,,,U,,candidate,,,native_extracts
 acacia senegal acacia senegal gum,ACACIA SENEGAL / ACACIA SENEGAL GUM,candidate,,0,6,,,,U,,candidate,,,open_beauty_facts
-acacia senegal gum,Acacia Senegal Gum,candidate,,2,124,,,,U,,candidate,,,aromantic; lotioncrafter; open_beauty_facts; round_lab
+acacia senegal gum,Acacia Senegal Gum,candidate,,2,125,,,,U,,candidate,,,aromantic; lotioncrafter; open_beauty_facts; round_lab
 acacia senegal gum extract,ACACIA SENEGAL GUM EXTRACT,candidate,,0,6,,,,U,,candidate,,,open_beauty_facts
 acai senegal gum,Acai Senegal Gum,candidate,,1,0,,,,U,,candidate,,,windy_point
 aceite de almendras,Aceite de Almendras (Prunus Dulcis),candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
@@ -89,7 +89,7 @@ acer saccharum sap extract,ACER SACCHARUM (SUGAR MAPLE) SAP EXTRACT,candidate,,0
 acesulfame potassium,acesulfame potassium,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 acetamide mea,Acetamide MEA,candidate,,0,11,,,,U,,candidate,,,open_beauty_facts
 acetato de tocoferilo,ACETATO DE TOCOFERILO (VITAMINA E),candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-acetic acid,Acetic Acid,candidate,,1,134,,,,U,,candidate,,,lotioncrafter; open_beauty_facts
+acetic acid,Acetic Acid,candidate,,1,136,,,,U,,candidate,,,lotioncrafter; open_beauty_facts
 acetone,Acetone,candidate,,0,22,,,,U,,candidate,,,open_beauty_facts
 acetum,Acetum,candidate,,0,14,,,,U,,candidate,,,open_beauty_facts
 acetyl,Acetyl,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
@@ -106,7 +106,7 @@ acetyl tetrapeptide-9,ACETYL TETRAPEPTIDE-9,candidate,,0,2,,,,U,,candidate,,,ope
 acetyl tributyl citrate,Acetyl Tributyl Citrate,candidate,,0,166,,,,U,,candidate,,,open_beauty_facts
 acetyl trifluoromethylphenyl valylglycine,Acetyl Trifluoromethylphenyl Valylglycine,candidate,,0,9,,,,U,,candidate,,,open_beauty_facts
 acetyl tripeptide-30 citrulline,Acetyl Tripeptide-30 Citrulline,candidate,,1,0,,,,U,,candidate,,,lotioncrafter
-acetyl tyrosine,Acetyl Tyrosine,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
+acetyl tyrosine,Acetyl Tyrosine,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
 acetylarginyltryptophyl diphenylglycine,Acetylarginyltryptophyl Diphenylglycine,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 acetylated glycol stearate,Acetylated Glycol Stearate,candidate,,0,36,,,,U,,candidate,,,open_beauty_facts
 acetylated hydrogenated castor glyceride,Acetylated Hydrogenated Castor Glyceride,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
@@ -136,11 +136,11 @@ acryiates c10-30 alkyl acrylate crosspolymer,Acryiates/C10-30 Alkyl Acrylate Cro
 acrylate copolymer,Acrylate Copolymer,candidate,,0,7,,,,U,,candidate,,,open_beauty_facts
 acrylates,ACRYLATES,candidate,,0,10,,,,U,,candidate,,,open_beauty_facts
 acrylates acrylamide copolymer,Acrylates/Acrylamide Copolymer,candidate,,0,9,EU: restricted,,,U,,candidate,,,open_beauty_facts
-acrylates beheneth-25 methacrylate copolymer,Acrylates/Beheneth-25 Methacrylate Copolymer,candidate,,0,24,,,,U,,candidate,,,open_beauty_facts
+acrylates beheneth-25 methacrylate copolymer,Acrylates/Beheneth-25 Methacrylate Copolymer,candidate,,0,25,,,,U,,candidate,,,open_beauty_facts
 acrylates c10-30 alky acrylate crosspolymer,acrylates/c10-30 alky acrylate crosspolymer,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 acrylates c10-30 alkyl,ACRYLATES/C10-30 ALKYL,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
 acrylates c10-30 alkyl acrylate cross - polymer,acrylates/c10-30 alkyl acrylate cross - polymer,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-acrylates c10-30 alkyl acrylate crosspolymer,Acrylates/C10-30 Alkyl Acrylate Crosspolymer,candidate,,1,771,,,,U,,candidate,,,cosrx; lotioncrafter; open_beauty_facts; round_lab
+acrylates c10-30 alkyl acrylate crosspolymer,Acrylates/C10-30 Alkyl Acrylate Crosspolymer,candidate,,1,772,,,,U,,candidate,,,cosrx; lotioncrafter; open_beauty_facts; round_lab
 acrylates c10-30 alkyl acrylatecrosspolymer,Acrylates/C10-30 Alkyl AcrylateCrosspolymer,candidate,,0,3,,,,U,,candidate,,,cosrx; open_beauty_facts
 acrylates c10-30 alkyl acrylates,Acrylates/C10-30 Alkyl Acrylates,candidate,,1,0,,,,U,,candidate,,,lotioncrafter
 acrylates c10-30 alkyl acrylates crosspolymer,acrylates/C10-30 alkyl/acrylates crosspolymer,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
@@ -214,7 +214,7 @@ alkohol,Alkohol,candidate,,0,19,,,,U,,candidate,,,open_beauty_facts
 alkohol denat,alkohol denat,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 allan - toin,ALLAN - TOIN,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 allantoin,Allantoin,candidate,,4,1060,,,,U,,candidate,,,aromantic; cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts; round_lab; windy_point
-allantoine,allantoine,candidate,,0,7,,,,U,,candidate,,,open_beauty_facts
+allantoine,allantoine,candidate,,0,8,,,,U,,candidate,,,open_beauty_facts
 alliaria officinalis extract,Alliaria officinalis extract,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 allyl stearate va copolymer,ALLYL STEARATE/VA COPOLYMER,candidate,,0,6,,,,U,,candidate,,,open_beauty_facts
 aloe barbadensis extract,Aloe Barbadensis Extract,candidate,,0,64,,,,U,,candidate,,,open_beauty_facts
@@ -290,7 +290,7 @@ aminopropyl triethoxysilane,AMINOPROPYL TRIETHOXYSILANE,candidate,,0,9,,,,U,,can
 aminosaureester,Aminosäureester,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 amla,Amla,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 ammonia,Ammonia,candidate,1336-21-6; 7664-41-7,0,22,EU: restricted (max 6% (as NH3)),,,U,,candidate,,,open_beauty_facts
-ammonium,ammonium,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
+ammonium,Ammonium,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 ammonium acetate,AMMONIUM ACETATE,candidate,,0,7,,,,U,,candidate,,,open_beauty_facts
 ammonium acryloyldimethyltaurate steareth-25 methacrylate crosspolymer,AMMONIUM ACRYLOYLDIMETHYLTAURATE/STEARETH-25 METHACRYLATE CROSSPOLYMER,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 ammonium acryloyldimethyltaurate vp copolymer,Ammonium Acryloyldimethyltaurate/VP Copolymer,candidate,,2,154,,,,U,,candidate,,,cosrx; lotioncrafter; open_beauty_facts; round_lab; windy_point
@@ -305,7 +305,7 @@ ammonium sulfate,Ammonium Sulfate,candidate,,1,34,,,,U,,candidate,,,lotioncrafte
 ammonium thiolactate,Ammonium Thiolactate,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 ammonium xylenesulfonate,ammonium xylenesulfonate,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 ammoniumpolyacryloyldimethyl taurate,AMMONIUMPOLYACRYLOYLDIMETHYL TAURATE,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-amodimethicone,Amodimethicone,candidate,,0,444,,,,U,,candidate,,,cosrx; open_beauty_facts
+amodimethicone,Amodimethicone,candidate,,0,447,,,,U,,candidate,,,cosrx; open_beauty_facts
 amodimethicone and cetrimonium chloride and trideceth-12,AMODIMETHICONE AND CETRIMONIUM CHLORIDE AND TRIDECETH-12,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
 amonium sulfate,Amonium Sulfate,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 amorphophallus konjac root powder,Amorphophallus Konjac Root Powder,candidate,,1,6,,,,U,,candidate,,,formulator_sample_shop; open_beauty_facts
@@ -319,7 +319,7 @@ amyloglucosidase,Amyloglucosidase,candidate,,0,20,,,,U,,candidate,,,open_beauty_
 amylopectin,Amylopectin,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 ananas sativa extract,Ananas sativa extract,candidate,,1,0,,,,U,,candidate,,,aromantic
 ananas sativa fruit extract,Ananas sativa Fruit Extract,candidate,68917-26-0,1,0,,,,U,,candidate,,,native_extracts
-ananas sativus fruit extract,Ananas Sativus (Pineapple) Fruit Extract,candidate,68917-26-1,3,26,,,,U,,candidate,,,formulator_sample_shop; native_extracts; open_beauty_facts
+ananas sativus fruit extract,Ananas Sativus (Pineapple) Fruit Extract,candidate,68917-26-1,3,27,,,,U,,candidate,,,formulator_sample_shop; native_extracts; open_beauty_facts
 anethol,Anethol,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 angelica acutiloba root extract,ANGELICA ACUTILOBA ROOT EXTRACT,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 angelica archangelica extract,Angelica archangelica Extract,candidate,84775-41-7,1,1,,,,U,,candidate,,,native_extracts; open_beauty_facts
@@ -396,7 +396,7 @@ arthrospira platensis extract,Arthrospira Platensis Extract,candidate,,0,2,,,,U,
 artocarpus heterophyllus seed extract,Artocarpus Heterophyllus Seed Extract,candidate,,1,0,,,,U,,candidate,,,formulator_sample_shop
 ascophyllum nodosum extract,Ascophyllum Nodosum Extract,candidate,84775-78-0,2,18,,,,U,,candidate,,,formulator_sample_shop; native_extracts; open_beauty_facts
 ascophyllum nodosum powder,Ascophyllum Nodosum Powder,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
-ascorbic acid,Ascorbic Acid,candidate,,2,355,,,,U,,candidate,,,cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts; round_lab
+ascorbic acid,Ascorbic Acid,candidate,,2,356,,,,U,,candidate,,,cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts; round_lab
 ascorbicacid,ASCORBICACID,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
 ascorby glucoside,Ascorby! Glucoside,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 ascorbyl phosphate,Ascorbyl Phosphate,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
@@ -424,14 +424,14 @@ avena sativa kernel meal,Avena Sativa (Oat) Kernel Meal,candidate,,1,3,,MILK-010
 avena sativa leaf stem extract,avena sativa (oat) leaf/stem extract (avena sativa leaf/stem extract),candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
 avena sativa meal extract,Avena Sativa (Oat) Meal Extract,candidate,84012-26-0,1,26,,MILK-010:related,,U,,candidate,,,native_extracts; open_beauty_facts
 avena sativa milk,Avena Sativa Milk,candidate,,0,2,,MILK-010:exact,,U,,candidate,,,open_beauty_facts
-avena sativa peptide,Avena Sativa (Oat) Peptide,candidate,,0,11,,MILK-010:related,,U,,candidate,,,cosrx; open_beauty_facts
+avena sativa peptide,Avena Sativa (Oat) Peptide,candidate,,0,12,,MILK-010:related,,U,,candidate,,,cosrx; open_beauty_facts
 avena strigosa seed extract,AVENA STRIGOSA SEED EXTRACT,candidate,,0,6,,,,U,,candidate,,,open_beauty_facts
 avenasativa kernel flour,AvenaSativa (Oat) Kernel Flour,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 avene thermal spring water,AVENE THERMAL SPRING WATER (AVENE AQUA),candidate,,0,26,,,,U,,candidate,,,open_beauty_facts
 avobenzone,Avobenzone,candidate,,0,11,,,,U,,candidate,,,open_beauty_facts; round_lab
 avobenzone 3,Avobenzone 3%,candidate,,0,8,,,,U,,candidate,,,open_beauty_facts
 avocado fruit extract,AVOCADO (PERSEA GRATISSIMA) FRUIT EXTRACT,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-azadirachta indica seed oil,Azadirachta Indica (Neem) Seed Oil,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
+azadirachta indica seed oil,Azadirachta Indica (Neem) Seed Oil,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 azelaic acid,Azelaic Acid,candidate,,0,23,,,,U,,candidate,,,cosrx; open_beauty_facts; round_lab
 b.h.t,B.H.T,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 babassu oil,babassu oil,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
@@ -509,20 +509,20 @@ benzotriazolyl,Benzotriazolyl,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 benzoyl peroxide,Benzoyl Peroxide (10.0%),candidate,94-36-0,0,1,CA: restricted; EU: restricted (max 0.7% (after mixing for use)),,,U,,candidate,,,open_beauty_facts
 benzyl acetate,Benzyl Acetate,candidate,,0,10,,,,U,,candidate,,,open_beauty_facts
 benzyl acohol,Benzyl Acohol,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-benzyl alcohol,Benzyl Alcohol,candidate,100-51-6,13,3415,EU: restricted; EU: permitted preservative (limits apply) (max 1.0%),,,U,,candidate,,,aromantic; cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts; windy_point
+benzyl alcohol,Benzyl Alcohol,candidate,100-51-6,13,3423,EU: restricted; EU: permitted preservative (limits apply) (max 1.0%),,,U,,candidate,,,aromantic; cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts; windy_point
 benzyl alcohol benzyl salicylate,BENZYL ALCOHOL BENZYL SALICYLATE,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 benzyl alcohol citronellol,BENZYL ALCOHOL CITRONELLOL,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
 benzyl alcohol linalool,BENZYL ALCOHOL LINALOOL,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 benzyl alcohol methylchloroisothiazolinone,BENZYL ALCOHOL METHYLCHLOROISOTHIAZOLINONE,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 benzyl alcohol quot,BENZYL ALCOHOL &quot,candidate,,0,6,,,,U,,candidate,,,open_beauty_facts
 benzyl alcool,BENZYL ALCOOL,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
-benzyl benzoate,Benzyl Benzoate,candidate,120-51-4,0,794,EU: restricted,,,U,,candidate,,,cosrx; open_beauty_facts
+benzyl benzoate,Benzyl Benzoate,candidate,120-51-4,0,797,EU: restricted,,,U,,candidate,,,cosrx; open_beauty_facts
 benzyl benzonate,Benzyl Benzonate,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 benzyl cinnamate,Benzyl Cinnamate,candidate,103-41-3,0,70,EU: restricted,,,U,,candidate,,,open_beauty_facts
 benzyl glycol,Benzyl Glycol,candidate,,0,10,,,,U,,candidate,,,open_beauty_facts
 benzyl sali - cylate,Benzyl Sali - cylate,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 benzyl salicilate,benzyl salicilate,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-benzyl salicylate,Benzyl Salicylate,candidate,118-58-1,0,1896,EU: restricted,,,U,,candidate,,,cosrx; open_beauty_facts
+benzyl salicylate,Benzyl Salicylate,candidate,118-58-1,0,1899,EU: restricted,,,U,,candidate,,,cosrx; open_beauty_facts
 benzyl salicylate citronellol,BENZYL SALICYLATE CITRONELLOL,candidate,,0,7,,,,U,,candidate,,,open_beauty_facts
 benzyl salicylate linalool,benzyl salicylate linalool,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 benzyl salycilate,BENZYL SALYCILATE,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
@@ -546,7 +546,7 @@ bez barwnikow i bielenia chlorem pierwiastkowym,Bez barwników i bielenia chlore
 bhringraj,Bhringraj,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 bht,BHT,candidate,,0,1229,"EU: restricted (max a) 0,001 %)",,,U,,candidate,,,cosrx; open_beauty_facts
 bicarbonate,bicarbonate,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-bicarbonate de sodium,bicarbonate de sodium,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
+bicarbonate de sodium,bicarbonate de sodium,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 bicarbonate de soude,bicarbonate de soude,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 bidens pilosa extract,Bidens Pilosa Extract,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 bienenwachs,Bienenwachs,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
@@ -554,7 +554,7 @@ bifida ferment lysate,Bifida Ferment Lysate,candidate,,0,25,,,,U,,candidate,,,op
 bifidobacterium,Bifidobacterium,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 biosaccharide gum-1,Biosaccharide Gum-1,candidate,,0,104,,,,U,,candidate,,,open_beauty_facts; round_lab
 biosaccharide gum-2,Biosaccharide Gum-2,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
-biotin,Biotin,candidate,,2,214,,,,U,,candidate,,,cosrx; formulator_sample_shop; open_beauty_facts
+biotin,Biotin,candidate,,2,216,,,,U,,candidate,,,cosrx; formulator_sample_shop; open_beauty_facts
 biotinoyl tripeptide-1,Biotinoyl Tripeptide-1,candidate,,0,16,,,,U,,candidate,,,open_beauty_facts
 bis,Bis,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 bis - diglyceryl polyacyladipate-2,BIS - DIGLYCERYL POLYACYLADIPATE-2,candidate,,0,8,,,,U,,candidate,,,open_beauty_facts
@@ -639,7 +639,7 @@ butylated hydroxyanisole,butylated hydroxyanisole,candidate,,0,3,,,,U,,candidate
 butylated hydroxytoluene,Butylated Hydroxytoluene,candidate,128-37-0,0,34,"EU: restricted (max a) 0,001 %)",,,U,,candidate,,,open_beauty_facts
 butylene,Butylene,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
 butylene ethylene styrene copolymer,Butylene/Ethylene/Styrene Copolymer,candidate,,1,27,,,,U,,candidate,,,cosrx; lotioncrafter; open_beauty_facts
-butylene glycol,Butylene Glycol,candidate,,44,1636,,,,U,,candidate,,,aromantic; cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts; round_lab; windy_point
+butylene glycol,Butylene Glycol,candidate,,44,1642,,,,U,,candidate,,,aromantic; cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts; round_lab; windy_point
 butylene glycol dicaprylate dicaprate,Butylene Glycol Dicaprylate/Dicaprate,candidate,,0,89,,,,U,,candidate,,,cosrx; open_beauty_facts
 butylene glycol glycerin,BUTYLENE GLYCOL GLYCERIN,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 butylene gycol,Butylene Gycol,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
@@ -668,7 +668,7 @@ butyrospermum parki,butyrospermum parki (shea butter),candidate,,0,2,,,,U,,candi
 butyrospermum parki butter,butyrospermum parki (shea) butter,candidate,,0,43,,,,U,,candidate,,,open_beauty_facts
 butyrospermum parki shea butter,BUTYROSPERMUM PARKI SHEA BUTTER,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
 butyrospermum parkii,Butyrospermum Parkii (Shea Butter),candidate,,2,102,,,,U,,candidate,,,formulator_sample_shop; lotioncrafter; open_beauty_facts
-butyrospermum parkii butter,Butyrospermum Parkii Butter,candidate,,7,1761,,,,U,,candidate,,,aromantic; cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts; round_lab
+butyrospermum parkii butter,Butyrospermum Parkii Butter,candidate,,7,1766,,,,U,,candidate,,,aromantic; cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts; round_lab
 butyrospermum parkii butter butter,Butyrospermum Parkii Butter (Butyrospermum Parkii (Shea) Butter),candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 butyrospermum parkii butter butyrospermum parkii butter,Butyrospermum Parkii Butter/Butyrospermum Parkii (Shea) Butter,candidate,,0,7,,,,U,,candidate,,,open_beauty_facts
 butyrospermum parkii butter extract,BUTYROSPERMUM PARKII (SHEA) BUTTER EXTRACT,candidate,,1,80,,,,U,,candidate,,,formulator_sample_shop; open_beauty_facts
@@ -692,11 +692,11 @@ c.i. 61570,C.I. 61570,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 c10-13 isoparaffin,c10-13 isoparaffin,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 c10-16 alkyldimethylamine oxide,C10-16 ALKYLDIMETHYLAMINE OXIDE,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 c10-30 cholesterol lanosterol esters,C10-30 Cholesterol/Lanosterol Esters,candidate,,0,12,,,,U,,candidate,,,open_beauty_facts
-c10-40 isoalkylamidopropylethyldimonium ethosulfate,C10-40 Isoalkylamidopropylethyldimonium Ethosulfate,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
+c10-40 isoalkylamidopropylethyldimonium ethosulfate,C10-40 Isoalkylamidopropylethyldimonium Ethosulfate,candidate,,0,6,,,,U,,candidate,,,open_beauty_facts
 c11-13 isoalkane,C11-13 Isoalkane,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 c12-15 alcohols,C12-15 Alcohols,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 c12-15 alcohols ethoxylated,C12-15 Alcohols Ethoxylated,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-c12-15 alkyl benzoate,C12-15 Alkyl Benzoate,candidate,,5,808,,,,U,,candidate,,,aromantic; cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts
+c12-15 alkyl benzoate,C12-15 Alkyl Benzoate,candidate,,5,810,,,,U,,candidate,,,aromantic; cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts
 c12-16 alkyl glucoside,C12-16 Alkyl Glucoside,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 c12-20 alkyl glucoside,C12-20 Alkyl Glucoside,candidate,,1,60,,,,U,,candidate,,,cosrx; lotioncrafter; open_beauty_facts; round_lab
 c12-20 alkyl glycoside,C12-20 Alkyl Glycoside,candidate,,1,1,,,,U,,candidate,,,aromantic; open_beauty_facts
@@ -727,12 +727,12 @@ calcite,Calcite,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 calcium alginate,Calcium Alginate,candidate,,0,7,,,,U,,candidate,,,open_beauty_facts
 calcium aluminium borosilicate,calcium aluminium borosilicate,candidate,,0,7,,,,U,,candidate,,,open_beauty_facts
 calcium aluminum borosilicate,CALCIUM ALUMINUM BOROSILICATE,candidate,,0,142,,,,U,,candidate,,,open_beauty_facts
-calcium carbonate,Calcium Carbonate,candidate,471-34-1,0,268,EU: permitted colorant,,,U,,candidate,,,open_beauty_facts
-calcium gluconate,Calcium Gluconate,candidate,,0,103,,,,U,,candidate,,,open_beauty_facts
+calcium carbonate,Calcium Carbonate,candidate,471-34-1,0,269,EU: permitted colorant,,,U,,candidate,,,open_beauty_facts
+calcium gluconate,Calcium Gluconate,candidate,,0,104,,,,U,,candidate,,,open_beauty_facts
 calcium hydroxide,Calcium Hydroxide,candidate,1305-62-0,0,78,EU: restricted (max (a) 7% (as calcium hydroxide)),,,U,,candidate,,,open_beauty_facts
 calcium hydroxide. ingredients issus de l agriculture biologique,Calcium Hydroxide. *Ingrédients issus de l'agriculture biologique,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 calcium hydroxyde,calcium hydroxyde,candidate,,0,10,,,,U,,candidate,,,open_beauty_facts
-calcium pantothenate,Calcium Pantothenate,candidate,,1,45,,,,U,,candidate,,,lotioncrafter; open_beauty_facts
+calcium pantothenate,Calcium Pantothenate,candidate,,1,46,,,,U,,candidate,,,lotioncrafter; open_beauty_facts
 calcium peroxide,Calcium Peroxide,candidate,1305-79-9,0,6,"CA: restricted; EU: restricted (max (a) 12 % of H2O2 (40 volumes), present o)",,,U,,candidate,,,open_beauty_facts
 calcium phosphate,calcium phosphate,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 calcium sodium phosphosilicate,Calcium Sodium Phosphosilicate (NOVAMIN),candidate,,0,8,,,,U,,candidate,,,open_beauty_facts
@@ -748,7 +748,7 @@ calendula offcinalis flower extract,Calendula Offcinalis Flower Extract,candidat
 calendula officinalis extract,Calendula Officinalis Extract,candidate,,0,34,,,,U,,candidate,,,open_beauty_facts
 calendula officinalis flower,Calendula Officinalis Flower,candidate,,2,13,,,,U,,candidate,,,aromantic; open_beauty_facts; windy_point
 calendula officinalis flower ext - ract,Calendula Officinalis Flower Ext - ract,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-calendula officinalis flower extract,Calendula Officinalis Flower Extract,candidate,84776-23-8,12,299,,,,U,,candidate,,,aromantic; formulator_sample_shop; lotioncrafter; native_extracts; open_beauty_facts; windy_point
+calendula officinalis flower extract,Calendula Officinalis Flower Extract,candidate,84776-23-8,12,303,,,,U,,candidate,,,aromantic; formulator_sample_shop; lotioncrafter; native_extracts; open_beauty_facts; windy_point
 calendula officinalis flower extract2,Calendula Officinalis Flower Extract²,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 calendula officinalis flower water,CALENDULA OFFICINALIS FLOWER WATER,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 calendula officinalis water,Calendula Officinalis (Calendula) Water,candidate,,1,0,,,,U,,candidate,,,lotioncrafter
@@ -840,7 +840,7 @@ carboxylic acid,CARBOXYLIC ACID,candidate,,0,2,,,,U,,candidate,,,open_beauty_fac
 carboxymethyl cellulose,Carboxymethyl Cellulose,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
 carboxymethyl hydroxyethylcellulose,Carboxymethyl Hydroxyethylcellulose,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 cardiospermum halicacabum flower leaf vine extract,CARDIOSPERMUM HALICACABUM FLOWER/LEAF/VINE EXTRACT,candidate,,0,6,,,,U,,candidate,,,open_beauty_facts
-carica papaya fruit extract,Carica Papaya (Papaya) Fruit Extract,candidate,84012-30-6,5,73,,,,U,,candidate,,,aromantic; formulator_sample_shop; native_extracts; open_beauty_facts
+carica papaya fruit extract,Carica Papaya (Papaya) Fruit Extract,candidate,84012-30-6,5,74,,,,U,,candidate,,,aromantic; formulator_sample_shop; native_extracts; open_beauty_facts
 carica papaya fruit extract papaya fruit extract,CARICA PAPAYA FRUIT EXTRACT/ PAPAYA FRUIT EXTRACT,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 carica papaya fruit juice,Carica papaya fruit juice,candidate,,1,1,,,,U,,candidate,,,aromantic; open_beauty_facts
 carica papaya leaf extract,Carica Papaya (Papaya) Leaf Extract,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
@@ -850,7 +850,7 @@ carnauba wax,Carnauba Wax,candidate,,0,11,,,,U,,candidate,,,open_beauty_facts
 carnitine,Carnitine,candidate,,0,21,,,,U,,candidate,,,open_beauty_facts
 carota sativa seed oil,CAROTA SATIVA SEED OIL,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 carraghenane,carraghénane,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
-carrot seed oil,Carrot Seed Oil,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
+carrot seed oil,Carrot Seed Oil,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 carthamus tinctorius,carthamus tinctorius (marshmallow root infused in safflower oil*),candidate,,0,6,,,,U,,candidate,,,open_beauty_facts
 carthamus tinctorius oil,Carthamus Tinctorius (Safflower) Oil,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 carthamus tinctorius seed oil,Carthamus Tinctorius (Safflower) Seed Oil,candidate,,11,97,,,,U,,candidate,,,aromantic; cosrx; formulator_sample_shop; open_beauty_facts
@@ -871,7 +871,7 @@ cedrus atlantica wood oil,CEDRUS ATLANTICA WOOD OIL,candidate,,0,9,EU: restricte
 ceinture,ceinture (polypropylène),candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 cellu - lose gum,Cellu - lose Gum,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 cellulose acetate,Cellulose Acetate,candidate,,0,10,,,,U,,candidate,,,open_beauty_facts
-cellulose gum,Cellulose Gum,candidate,,0,1008,,,,U,,candidate,,,cosrx; open_beauty_facts; round_lab
+cellulose gum,Cellulose Gum,candidate,,0,1009,,,,U,,candidate,,,cosrx; open_beauty_facts; round_lab
 centaurea,centaurea,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 centaurea cyanus flower,Centaurea Cyanus (Cornflower) Flower,candidate,,1,1,,,,U,,candidate,,,open_beauty_facts; windy_point
 centaurea cyanus flower extract,Centaurea Cyanus Flower Extract,candidate,84012-18-0,1,28,,,,U,,candidate,,,native_extracts; open_beauty_facts
@@ -943,9 +943,9 @@ cetrimonium chioride,Cetrimonium Chioride,candidate,,0,2,,,,U,,candidate,,,open_
 cetrimonium methosulfate,Cetrimonium Methosulfate,candidate,,0,10,,,,U,,candidate,,,open_beauty_facts
 cetyalcohol,cetyalcohol,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 cetyl acetate,Cetyl Acetate,candidate,,0,14,,,,U,,candidate,,,open_beauty_facts
-cetyl alcohol,Cetyl Alcohol,candidate,,11,1746,,,,U,,candidate,,,cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts; windy_point
+cetyl alcohol,Cetyl Alcohol,candidate,,11,1747,,,,U,,candidate,,,cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts; windy_point
 cetyl behenate,Cetyl Behenate,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-cetyl betaine,Cetyl Betaine,candidate,,0,8,,,,U,,candidate,,,open_beauty_facts
+cetyl betaine,Cetyl Betaine,candidate,,0,9,,,,U,,candidate,,,open_beauty_facts
 cetyl dimethicone,Cetyl Dimethicone,candidate,,0,39,,,,U,,candidate,,,open_beauty_facts
 cetyl ethylhexanoate,Cetyl Ethylhexanoate,candidate,,1,83,,,,U,,candidate,,,cosrx; lotioncrafter; open_beauty_facts; round_lab
 cetyl hydroxyethylcellulose,CETYL HYDROXYETHYLCELLULOSE,candidate,,0,36,,,,U,,candidate,,,open_beauty_facts
@@ -1004,7 +1004,7 @@ ci 16035. ingredient of natural origin,CI 16035. *Ingredient of Natural Origin,c
 ci 17200,CI 17200,candidate,,0,544,EU: restricted (max 0.5 %); EU: permitted colorant,,,U,,candidate,,,open_beauty_facts
 ci 17200 procter gamble,CI 17200 Procter & Gamble,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 ci 18965,CI 18965,candidate,6359-98-4,0,11,EU: permitted colorant,,,U,,candidate,,,open_beauty_facts
-ci 19140,CI 19140,candidate,12225-21-7; 1934-21-0,1,998,EU: restricted (max 0.5%); EU: permitted colorant,,,U,,candidate,,,aromantic; open_beauty_facts
+ci 19140,CI 19140,candidate,12225-21-7; 1934-21-0,1,999,EU: restricted (max 0.5%); EU: permitted colorant,,,U,,candidate,,,aromantic; open_beauty_facts
 ci 20470,CI 20470,candidate,1064-48-8,0,4,EU: permitted colorant (max Rinse-off products),,,U,,candidate,,,open_beauty_facts
 ci 26100,CI 26100,candidate,85-86-9,0,21,EU: prohibited; EU: permitted colorant (max Not to be used in products applied on mu),,,U,,candidate,,,open_beauty_facts
 ci 28440,CI 28440,candidate,2519-30-4,0,47,EU: permitted colorant,,,U,,candidate,,,open_beauty_facts
@@ -1108,7 +1108,7 @@ citroellol,Citroellol,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 citroenzuur,Citroenzuur,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 citronellal,Citronellal,candidate,,0,7,,,,U,,candidate,,,open_beauty_facts
 citronello,Citronello,candidate,,0,12,,,,U,,candidate,,,open_beauty_facts
-citronellol,Citronellol,candidate,106-22-9; 1117-61-9; 26489-01-0; 7540-51-4,1,2946,EU: restricted,,,U,,candidate,,,aromantic; cosrx; open_beauty_facts; round_lab
+citronellol,Citronellol,candidate,106-22-9; 1117-61-9; 26489-01-0; 7540-51-4,1,2953,EU: restricted,,,U,,candidate,,,aromantic; cosrx; open_beauty_facts; round_lab
 citronellol alpha-isomethyl ionone,Citronellol Alpha-Isomethyl Ionone,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 citronellol coumarin,CITRONELLOL COUMARIN,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 citronellol geraniol,CITRONELLOL GERANIOL,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
@@ -1120,7 +1120,7 @@ citronellyl acetate,Citronellyl Acetate,candidate,,0,3,,,,U,,candidate,,,open_be
 citronelo,Citronelo,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 citronnelle,Citronnelle,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 citruc aurantinum dulcis peel oil,citruc aurantinum dulcis (orange) peel oil,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-citrulline,Citrulline,candidate,,0,11,,,,U,,candidate,,,open_beauty_facts
+citrulline,Citrulline,candidate,,0,12,,,,U,,candidate,,,open_beauty_facts
 citrullus colocynthis fruit extract,Citrullus Colocynthis Fruit Extract,candidate,,1,0,,,,U,,candidate,,,formulator_sample_shop
 citrullus lanatus seed extract,citrullus lanatus (watermelon) seed extract,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 citrullus lanatus seed oil,Citrullus Lanatus (Watermelon) Seed Oil,candidate,,1,3,,,,U,,candidate,,,formulator_sample_shop; open_beauty_facts
@@ -1149,7 +1149,7 @@ citrus aurantium dulcis peel extract,Citrus Aurantium Dulcis (Orange) Peel Extra
 citrus aurantium dulcis peel oil expressed,Citrus Aurantium Dulcis Peel Oil Expressed,candidate,,2,7,,,,U,,candidate,,,aromantic; open_beauty_facts
 citrus aurantium dulcis peel wax,Citrus Aurantium Dulcis (Orange) Peel Wax,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 citrus aurantium leaf oil,Citrus aurantium Leaf Oil,candidate,,1,0,,,,U,,candidate,,,aromantic
-citrus aurantium oil,Citrus Aurantium (néroli) oil,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
+citrus aurantium oil,Citrus Aurantium (néroli) oil,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 citrus aurantium peel powder,Citrus aurantium peel powder,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 citrus australis fruit extract,Citrus australis Fruit Extract,candidate,Not assigned,1,0,,,,U,,candidate,,,native_extracts
 citrus bergamia peel oil expressed,citrus bergamia peel oil expressed,candidate,,3,3,,,,U,,candidate,,,aromantic; open_beauty_facts
@@ -1173,7 +1173,7 @@ citrus limon juice,Citrus Limon Juice,candidate,,0,12,,,,U,,candidate,,,open_bea
 citrus limon juice extract,CITRUS LIMON (LEMON) JUICE EXTRACT,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 citrus limon lemon peel oil,CITRUS LIMON LEMON PEEL OIL,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 citrus limon peel extract,Citrus Limon (Lemon) Peel Extract,candidate,,0,22,,,,U,,candidate,,,open_beauty_facts
-citrus limon peel oil,Citrus Limon Peel Oil,candidate,,3,277,EU: restricted,,,U,,candidate,,,aromantic; open_beauty_facts
+citrus limon peel oil,Citrus Limon Peel Oil,candidate,,3,280,EU: restricted,,,U,,candidate,,,aromantic; open_beauty_facts
 citrus limon peel oil lemon peel oil,Citrus Limon Peel Oil/Lemon Peel Oil,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 citrus limon peel powder,CITRUS LIMON PEEL POWDER,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 citrus limon seed oil,Citrus Limon Seed Oil,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
@@ -1193,7 +1193,7 @@ citrus paradisi juice,CITRUS PARADISI JUICE,candidate,,0,13,,,,U,,candidate,,,op
 citrus paradisi peel oil,Citrus Paradisi (Grapefruit) Peel Oil,candidate,,2,25,,,,U,,candidate,,,aromantic; open_beauty_facts
 citrus paradisi seed oil,Citrus Paradisi (Grapefruit) Seed Oil,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 citrus reticulata peel oil,Citrus Reticulata (Tangerine) Peel Oil,candidate,,1,27,,,,U,,candidate,,,aromantic; open_beauty_facts
-citrus sinensis oil,Citrus Sinensis oil,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
+citrus sinensis oil,Citrus Sinensis oil,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
 citrus sinensis peel oil,Citrus Sinensis (Orange) Peel Oil,candidate,,0,2,EU: restricted,,,U,,candidate,,,open_beauty_facts
 citrus tangerina extract,Citrus Tangerina Extract,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 citrus tangerina peel extract,Citrus Tangerina (Tangerine) Peel Extract,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
@@ -1226,7 +1226,7 @@ cocamidopropyl betaine sodium chloride,cocamidopropyl betaine sodium chloride,ca
 cocamidopropyl betane,COCAMIDOPROPYL BETANE,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 cocamidopropyl dimethylamine,Cocamidopropyl Dimethylamine,candidate,,0,7,,,,U,,candidate,,,open_beauty_facts
 cocamidopropyl pg-dimonium chloride phosphate,Cocamidopropyl PG-Dimonium Chloride Phosphate,candidate,,0,35,,,,U,,candidate,,,open_beauty_facts
-cocamidopropylamine oxide,Cocamidopropylamine Oxide,candidate,,0,20,,,,U,,candidate,,,open_beauty_facts
+cocamidopropylamine oxide,Cocamidopropylamine Oxide,candidate,,0,21,,,,U,,candidate,,,open_beauty_facts
 cocamidoprpyl betaine,cocamidoprpyl betaine,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 coccinia indica fruit extract,Coccinia Indica Fruit Extract,candidate,,0,20,,,,U,,candidate,,,cosrx; open_beauty_facts; round_lab
 coco amido propyl betaine,Coco Amido Propyl Betaine,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
@@ -1238,7 +1238,7 @@ coco-ca - prylate,coco-ca - prylate,candidate,,0,2,,,,U,,candidate,,,open_beauty
 coco-caprilato,Coco-caprilato,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 coco-caprylate,Coco-Caprylate,candidate,,0,123,,,,U,,candidate,,,open_beauty_facts
 coco-caprylate caprate,Coco-Caprylate/Caprate,candidate,,1,267,,,,U,,candidate,,,cosrx; formulator_sample_shop; open_beauty_facts; round_lab
-coco-glucoside,Coco-Glucoside,candidate,,4,1224,,,,U,,candidate,,,aromantic; cosrx; lotioncrafter; open_beauty_facts; round_lab; windy_point
+coco-glucoside,Coco-Glucoside,candidate,,4,1226,,,,U,,candidate,,,aromantic; cosrx; lotioncrafter; open_beauty_facts; round_lab; windy_point
 coco-glucoside and glyceryl oleate,Coco-Glucoside and Glyceryl Oleate,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 coco-glucoside glyceryl oleate,Coco-Glucoside (and) Glyceryl Oleate,candidate,,0,14,,,,U,,candidate,,,open_beauty_facts
 coco-octanoate decanoate,coco-octanoate/decanoate,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
@@ -1260,7 +1260,7 @@ cocos nucifera fruit extract coconut fruit extract,COCOS NUCIFERA FRUIT EXTRACT 
 cocos nucifera fruit oil,Cocos Nucifera (Coconut) Fruit Oil,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 cocos nucifera fruit powder,Cocos Nucifera (Coconut) Fruit Powder,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 cocos nucifera fruit water,Cocos Nucifera (Coconut) Fruit Water,candidate,,0,3,,MILK-009:related,,U,,candidate,,,open_beauty_facts
-cocos nucifera oil,Cocos Nucifera (Coconut) Oil,candidate,,6,1104,,,,U,,candidate,,,aromantic; cosrx; formulator_sample_shop; open_beauty_facts; round_lab; windy_point
+cocos nucifera oil,Cocos Nucifera (Coconut) Oil,candidate,,6,1111,,,,U,,candidate,,,aromantic; cosrx; formulator_sample_shop; open_beauty_facts; round_lab; windy_point
 cocos nucifera oil coconut oil,COCOS NUCIFERA OIL / COCONUT OIL,candidate,,0,91,,,,U,,candidate,,,open_beauty_facts
 cocos nucifera oil coconut oil persea gratissima oil avocado oil,COCOS NUCIFERA OIL/COCONUT OIL PERSEA GRATISSIMA OIL/AVOCADO OIL,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 cocos nucifera oil cocos nucifera oil,Cocos Nucifera Oil/Cocos Nucifera (Coconut) Oil,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
@@ -1321,7 +1321,7 @@ copernica cerifera wax cire de carnauba,Copernica Cerifera (Carnauba) Wax/Cire d
 copernicia cerifera,Copernicia Cerifera,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 copernicia cerifera cera alba,Copernicia cerifera (carnauba wax) cera alba (beeswax),candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 copernicia cerifera cera wax,Copernicia Cerifera Cera (Copernicia Cerifera (Carnauba) Wax),candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
-copernicia cerifera wax,Copernicia Cerifera (Carnauba) Wax,candidate,,6,89,,,,U,,candidate,,,cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts; round_lab
+copernicia cerifera wax,Copernicia Cerifera (Carnauba) Wax,candidate,,6,90,,,,U,,candidate,,,cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts; round_lab
 copolimero stirene acrilati,Copolimero stirene/acrilati,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 copper gluconate,Copper Gluconate,candidate,,0,55,,,,U,,candidate,,,open_beauty_facts
 copper powder,Copper Powder,candidate,,0,1,US: permitted with conditions,,,U,,candidate,,,open_beauty_facts
@@ -1336,7 +1336,7 @@ corn starch modified,Corn Starch Modified,candidate,,0,20,,,,U,,candidate,,,open
 corpo,Corpo,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 corylus avellana seed extract,CORYLUS AVELLANA (HAZELNUT) SEED EXTRACT,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 couche d acquisition,"couche d'acquisition (polyester, co-polyester)",candidate,,0,9,,,,U,,candidate,,,open_beauty_facts
-coumarin,Coumarin,candidate,91-64-5,0,1770,EU: restricted,,,U,,candidate,,,open_beauty_facts
+coumarin,Coumarin,candidate,91-64-5,0,1773,EU: restricted,,,U,,candidate,,,open_beauty_facts
 crambe abyssinica seed oil,Crambe Abyssinica Seed Oil,candidate,,2,20,,,,U,,candidate,,,formulator_sample_shop; lotioncrafter; open_beauty_facts
 crataegus monogyna fruit extract,Crataegus monogyna Fruit Extract,candidate,90045-52-6 / 8057-51-0,1,1,,,,U,,candidate,,,native_extracts; open_beauty_facts
 crataegus oxyacantha stem extract,Crataegus Oxyacantha Stem Extract,candidate,,1,0,,,,U,,candidate,,,formulator_sample_shop
@@ -1353,7 +1353,7 @@ cucumis melon fruit extract,Cucumis (Melo) Melon Fruit Extract,candidate,,1,0,,,
 cucumis sativus,Cucumis Sativus,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 cucumis sativus distillate,Cucumis Sativus (Cucumber) Distillate,candidate,,1,0,,,,U,,candidate,,,lotioncrafter
 cucumis sativus extract,Cucumis Sativus (Cucumber) Extract,candidate,89998-01-6,1,2,,,,U,,candidate,,,native_extracts; open_beauty_facts
-cucumis sativus fruit extract,Cucumis Sativus (Cucumber) Fruit Extract,candidate,,4,110,,,,U,,candidate,,,aromantic; formulator_sample_shop; open_beauty_facts; windy_point
+cucumis sativus fruit extract,Cucumis Sativus (Cucumber) Fruit Extract,candidate,,4,111,,,,U,,candidate,,,aromantic; formulator_sample_shop; open_beauty_facts; windy_point
 cucumis sativus fruit extract cucumber fruit extract,CUCUMIS SATIVUS FRUIT EXTRACT/CUCUMBER FRUIT EXTRACT,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 cucumis sativus fruit water,Cucumis Sativus Fruit Water (Cucumber),candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 cucurbita pepo fruit extract,Cucurbita Pepo (Pumpkin) Fruit Extract,candidate,,1,4,,,,U,,candidate,,,formulator_sample_shop; open_beauty_facts
@@ -1399,7 +1399,7 @@ cynanchum atratum extract,Cynanchum Atratum Extract,candidate,,0,2,,,,U,,candida
 cyperus esculentus root oil,Cyperus Esculentus Root Oil,candidate,,1,2,,,,U,,candidate,,,aromantic; open_beauty_facts
 cyperus rotundus root extract,Cyperus Rotundus Root Extract,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 cystine,Cystine,candidate,,0,17,,,,U,,candidate,,,cosrx; open_beauty_facts
-cystine bis-pg-propyl silanetriol,cystine bis-pg-propyl silanetriol,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
+cystine bis-pg-propyl silanetriol,Cystine Bis-PG-Propyl Silanetriol,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 d pantolactone,D Pantolactone,candidate,,1,0,,,,U,,candidate,,,aromantic
 d-20245 hamburg reg. tm. of beiersdorf ag,D-20245 Hamburg =reg. tm. of Beiersdorf AG,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 d-alpha tocopherol,D-Alpha Tocopherol (Vitamin E),candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
@@ -1425,7 +1425,7 @@ decylen glycol,Decylen Glycol,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 decylene glycol,Decylene Glycol,candidate,,0,113,,,,U,,candidate,,,open_beauty_facts
 decylglucoside,Decylglucoside,candidate,,1,1,,,,U,,candidate,,,aromantic; open_beauty_facts
 dehydro-acetic acid,dehydro-acetic acid,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-dehydroacetic acid,Dehydroacetic Acid,candidate,,2,520,EU: permitted preservative (limits apply) (max 0.6% (as acid)),,,U,,candidate,,,cosrx; lotioncrafter; open_beauty_facts; round_lab
+dehydroacetic acid,Dehydroacetic Acid,candidate,,2,523,EU: permitted preservative (limits apply) (max 0.6% (as acid)),,,U,,candidate,,,cosrx; lotioncrafter; open_beauty_facts; round_lab
 dehydroxanthan gum,Dehydroxanthan Gum,candidate,,0,24,,,,U,,candidate,,,open_beauty_facts
 demineralised water,Demineralised water,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 demineralisiertes wasser,Demineralisiertes Wasser,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
@@ -1471,7 +1471,7 @@ diethylhexyl malate,Diethylhexyl Malate,candidate,,0,3,,,,U,,candidate,,,open_be
 diethylhexyl maleate,diethylhexyl maleate,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 diethylhexyl sodium sulfosuccinate,DIETHYLHEXYL SODIUM SULFOSUCCINATE,candidate,,0,24,,,,U,,candidate,,,cosrx; open_beauty_facts
 diethylhexyl syringylidenemalonate,Diethylhexyl Syringylidenemalonate,candidate,,0,38,,,,U,,candidate,,,open_beauty_facts
-diglycerin,Diglycerin,candidate,,0,41,,,,U,,candidate,,,open_beauty_facts; round_lab
+diglycerin,Diglycerin,candidate,,0,42,,,,U,,candidate,,,open_beauty_facts; round_lab
 diheptanoate,Diheptanoate,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 dihydroxyacetone,Dihydroxyacetone,candidate,96-26-4,1,22,"EU: restricted (max (a) 6,25 %); US: permitted with conditions",,,U,,candidate,,,aromantic; open_beauty_facts
 dihydroxyindoline hbr,Dihydroxyindoline HBr,candidate,,0,1,EU: restricted (max 2.0%),,,U,,candidate,,,open_beauty_facts
@@ -1525,7 +1525,7 @@ diphenyl dimethicone,Diphenyl Dimethicone,candidate,,0,11,,,,U,,candidate,,,open
 dipolyhydroxystearate,Dipolyhydroxystearate,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 dipotassium edta,DIPOTASSIUM EDTA,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 dipotassium glycyrrhizate,Dipotassium Glycyrrhizate,candidate,,0,131,,,,U,,candidate,,,cosrx; open_beauty_facts; round_lab
-dipropylene glycol,Dipropylene Glycol,candidate,,2,565,,,,U,,candidate,,,aromantic; cosrx; open_beauty_facts; round_lab
+dipropylene glycol,Dipropylene Glycol,candidate,,2,566,,,,U,,candidate,,,aromantic; cosrx; open_beauty_facts; round_lab
 dipropyleneglycol,DipropyleneGlycol,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 dipyrosyl glycyrrhizate,dipyrosyl glycyrrhizate,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 discontinue use,discontinue use,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
@@ -1542,7 +1542,7 @@ disodium ethylene,disodium ethylene,candidate,,0,2,,,,U,,candidate,,,open_beauty
 disodium etidronate,Disodium Etidronate,candidate,,0,5,EU: restricted (max (a) 1.5% (as etidronic acid)),,,U,,candidate,,,open_beauty_facts
 disodium lauroamphodiacetate,Disodium Lauroamphodiacetate,candidate,,0,6,,,,U,,candidate,,,open_beauty_facts
 disodium peg-5 laurylcitrate sulfosuccinate,Disodium PEG-5 Laurylcitrate Sulfosuccinate,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
-disodium succinate,DISODIUM SUCCINATE,candidate,,0,7,,,,U,,candidate,,,open_beauty_facts
+disodium succinate,DISODIUM SUCCINATE,candidate,,0,8,,,,U,,candidate,,,open_beauty_facts
 disopropyl adipate,DISOPROPYL ADIPATE,candidate,,0,6,,,,U,,candidate,,,open_beauty_facts
 disopropyl sebacate,disopropyl sebacate,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 disostearyl malate,DISOSTEARYL MALATE,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
@@ -1613,7 +1613,7 @@ epilobium angustifolium leaf extract,Epilobium angustifolium Leaf Extract,candid
 epimedium sagittatum extract,Epimedium sagittatum Extract,candidate,Listed Mono ID: 21149,1,0,,,,U,,candidate,,,native_extracts
 equisetum arvense,Equisetum arvense,candidate,,1,1,,,,U,,candidate,,,aromantic; open_beauty_facts
 equisetum arvense extract asparagopsis armata extract,Equisetum Arvense Extract Asparagopsis Armata Extract,candidate,,1,0,,,,U,,candidate,,,formulator_sample_shop
-equisetum arvense leaf extract,Equisetum Arvense Leaf Extract,candidate,,1,15,,,,U,,candidate,,,formulator_sample_shop; open_beauty_facts
+equisetum arvense leaf extract,Equisetum Arvense Leaf Extract,candidate,,1,16,,,,U,,candidate,,,formulator_sample_shop; open_beauty_facts
 equisetum giganteum extract,equisetum giganteum extract,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 equisetum hiemale extract,Equisetum Hiemale Extract,candidate,,1,0,,,,U,,candidate,,,formulator_sample_shop
 erand gardens,erand gardens,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
@@ -1650,12 +1650,12 @@ ethyl ether,ethyl ether,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 ethyl ferulate,ETHYL FERULATE,candidate,,0,6,,,,U,,candidate,,,open_beauty_facts
 ethyl hexanediol,Ethyl Hexanediol,candidate,,0,19,,,,U,,candidate,,,cosrx; open_beauty_facts
 ethyl hexyl salicylate,ETHYL HEXYL SALICYLATE,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-ethyl lauroyl arginate hcl,ETHYL LAUROYL ARGINATE HCL,candidate,60372-77-2,0,7,"EU: restricted (max 0,8 %)",,,U,,candidate,,,open_beauty_facts
+ethyl lauroyl arginate hcl,Ethyl Lauroyl Arginate HCl,candidate,60372-77-2,0,8,"EU: restricted (max 0,8 %)",,,U,,candidate,,,open_beauty_facts
 ethyl linalool,ETHYL LINALOOL,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 ethyl linoleate,Ethyl Linoleate,candidate,,0,13,,,,U,,candidate,,,open_beauty_facts
 ethyl linolenate,Ethyl Linolenate,candidate,,0,8,,,,U,,candidate,,,open_beauty_facts
 ethyl macadamiate,Ethyl Macadamiate,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
-ethyl menthane carboxamide,ETHYL MENTHANE CARBOXAMIDE,candidate,,0,11,,,,U,,candidate,,,open_beauty_facts
+ethyl menthane carboxamide,ETHYL MENTHANE CARBOXAMIDE,candidate,,0,12,,,,U,,candidate,,,open_beauty_facts
 ethyl methacrylate,ethyl methacrylate,candidate,97-63-2,0,1,CA: restricted,,,U,,candidate,,,open_beauty_facts
 ethyl oleate,Ethyl Oleate,candidate,,0,14,,,,U,,candidate,,,open_beauty_facts
 ethyl palmitate,Ethyl Palmitate,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
@@ -1677,7 +1677,7 @@ ethylhexy glycerin,Ethylhexy glycerin,candidate,,0,3,,,,U,,candidate,,,open_beau
 ethylhexy salicylate,ETHYLHEXY SALICYLATE,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 ethylhexyglycerin,ethylhexyglycerin,candidate,,0,18,,,,U,,candidate,,,open_beauty_facts
 ethylhexyglycerine,ethylhexyglycerine,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-ethylhexyiglycerin,Ethylhexyiglycerin,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
+ethylhexyiglycerin,Ethylhexyiglycerin,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 ethylhexyl - glycerin,Ethylhexyl - glycerin,candidate,,0,14,,,,U,,candidate,,,open_beauty_facts
 ethylhexyl dimethyl paba,Ethylhexyl Dimethyl PABA,candidate,21245-02-3,0,1,EU: permitted UV filter (limits apply) (max 8%),,,U,,candidate,,,open_beauty_facts
 ethylhexyl isopalmitate,Ethylhexyl Isopalmitate,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
@@ -1700,6 +1700,7 @@ etocrylene,ETOCRYLENE,candidate,,0,12,,,,U,,candidate,,,open_beauty_facts
 eucalyptus citriodora oil,EUCALYPTUS CITRIODORA OIL,candidate,,0,7,,,,U,,candidate,,,open_beauty_facts
 eucalyptus extract,Eucalyptus Extract,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 eucalyptus globulus,Eucalyptus Globulus,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
+eucalyptus globulus essential oil,Eucalyptus Globulus (Eucalyptus) Essential Oil,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 eucalyptus globulus leaf extract,Eucalyptus Globulus Leaf Extract,candidate,,1,57,,,,U,,candidate,,,formulator_sample_shop; open_beauty_facts
 eucalyptus leaf oil,eucalyptus leaf oil,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 eucalyptus radiata flower leaf stem oil,Eucalyptus Radiata Flower/Leaf/Stem Oil,candidate,,2,0,,,,U,,candidate,,,aromantic
@@ -1709,14 +1710,14 @@ eugenia caryophyllus bud extract,Eugenia Caryophyllus Bud Extract,candidate,8496
 eugenia caryophyllus bud oil,Eugenia Caryophyllus Bud Oil,candidate,,0,15,EU: restricted,,,U,,candidate,,,open_beauty_facts
 eugenia caryophyllus leaf oil,Eugenia Caryophyllus Leaf Oil,candidate,,0,19,EU: restricted,,,U,,candidate,,,open_beauty_facts
 eugenia caryophyllus oil,Eugenia Caryophyllus Oil,candidate,,0,20,,,,U,,candidate,,,open_beauty_facts
-eugenyl acetate,Eugenyl Acetate,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
+eugenyl acetate,Eugenyl Acetate,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 euglena gracilis polysaccharide,EUGLENA GRACILIS POLYSACCHARIDE,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 euphorbia cerifera cera,Euphorbia Cerifera Cera,candidate,,0,32,,,,U,,candidate,,,open_beauty_facts
 euphorbia cerifera cera euphorbia cerifera wax,EUPHORBIA CERIFERA CERA / EUPHORBIA CERIFERA (CANDELILLA) WAX,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 euphorbia cerifera wax cire de candelilla,euphorbia cerifera (candelilla) wax/cire de candelilla,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 euphrasia officinalis,Euphrasia Officinalis,candidate,,1,0,,,,U,,candidate,,,aromantic
 euphrasia officinalis extract,Euphrasia Officinalis Extract,candidate,84625-36-5,4,3,,,,U,,candidate,,,formulator_sample_shop; native_extracts; open_beauty_facts
-euterpe oleracea fruit extract,Euterpe Oleracea Fruit Extract,candidate,879496-95-4 / 906351-38-0,2,38,,,,U,,candidate,,,formulator_sample_shop; native_extracts; open_beauty_facts
+euterpe oleracea fruit extract,Euterpe Oleracea Fruit Extract,candidate,879496-95-4 / 906351-38-0,2,39,,,,U,,candidate,,,formulator_sample_shop; native_extracts; open_beauty_facts
 evening primrose oil,Evening Primrose Oil,candidate,,0,11,,,,U,,candidate,,,open_beauty_facts
 evernia prunastri extract,Evernia Prunastri (Oakmoss) Extract,candidate,90028-68-5,0,19,EU: restricted,,,U,,candidate,,,open_beauty_facts
 ext,ext,candidate,,0,8,,,,U,,candidate,,,open_beauty_facts
@@ -1725,7 +1726,7 @@ extracto de pepino,extracto de pepino (auaumis sativus ),candidate,,0,2,,,,U,,ca
 extrait de romarin,EXTRAIT DE ROMARIN,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 extrato de pepino,Extrato de pepino,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 faex extract,Faex Extract,candidate,,1,9,,,,U,,candidate,,,aromantic; open_beauty_facts
-faex extract yeast extract,Faex Extract / Yeast Extract,candidate,,0,11,,,,U,,candidate,,,open_beauty_facts
+faex extract yeast extract,Faex Extract / Yeast Extract,candidate,,0,12,,,,U,,candidate,,,open_beauty_facts
 faex extract yeast extract extrait de levure,faex extract/yeast extract/extrait de levure,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 fagus sylvatica bud extract,Fagus Sylvatica Bud Extract,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 fair,fair,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
@@ -1752,7 +1753,7 @@ filtrato di fermento di radice di ravanello leuconostoc,Filtrato di fermento di 
 fine chalk,Fine Chalk (a gentle cleanser),candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 fiscus carica fruit extract,Fiscus Carica (Fig) Fruit Extract,candidate,,1,0,,,,U,,candidate,,,formulator_sample_shop
 flaking,flaking,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-flavor,Aroma,candidate,,0,1626,,,,U,,candidate,,,open_beauty_facts
+flavor,Aroma,candidate,,0,1628,,,,U,,candidate,,,open_beauty_facts
 flavors,flavors,candidate,,0,8,,,,U,,candidate,,,open_beauty_facts
 flavour saveur,flavour/saveur,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 flavours,flavours,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
@@ -1770,7 +1771,7 @@ fraganda,fraganda,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 fragaria ananassa fruit extract,fragaria ananassa fruit extract,candidate,1175540-74-5,1,16,,,,U,,candidate,,,native_extracts; open_beauty_facts
 fragaria ananassa seed oil,fragaria ananassa (strawberry) seed oil,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 fragaria vesca fruit,Fragaria Vesca (Strawberry) Fruit,candidate,,1,1,,,,U,,candidate,,,formulator_sample_shop; open_beauty_facts
-fragrance,Parfum,candidate,,33,12468,,,,U,,candidate,,,aromantic; cosrx; formulator_sample_shop; open_beauty_facts; windy_point
+fragrance,Parfum,candidate,,33,12487,,,,U,,candidate,,,aromantic; cosrx; formulator_sample_shop; open_beauty_facts; windy_point
 fragrance oils,FRAGRANCE OILS,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 fragrance quot,fragrance (parfum)&quot,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 fragrance-free,Fragrance-free,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
@@ -1835,7 +1836,7 @@ gentiana lutea root extract,Gentiana Lutea Root Extract,candidate,72968-42-4 / 9
 gentiana scabra root extract,gentiana scabra root extract,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 geogard,geogard (ecocert),candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 geranio,geranio,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-geraniol,Geraniol,candidate,106-24-1,2,2519,EU: restricted,,,U,,candidate,,,aromantic; cosrx; open_beauty_facts; round_lab
+geraniol,Geraniol,candidate,106-24-1,2,2520,EU: restricted,,,U,,candidate,,,aromantic; cosrx; open_beauty_facts; round_lab
 geraniol limonene,geraniol limonene,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
 geraniol quot,Geraniol&quot,candidate,,0,6,,,,U,,candidate,,,open_beauty_facts
 geranium extract,Geranium extract,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
@@ -1882,7 +1883,7 @@ glycereth-25 pca isostearate,Glycereth-25 PCA Isostearate,candidate,,0,4,,,,U,,c
 glycereth-26,Glycereth-26,candidate,,0,53,,,,U,,candidate,,,open_beauty_facts; round_lab
 glycereth-7 caprylate caprate,Glycereth-7 Caprylate/Caprate,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 glyceril stearate,Glyceril Stearate,candidate,,0,8,,,,U,,candidate,,,open_beauty_facts
-glycerin,Glycerin,candidate,56-81-5,180,11702,CA: restricted,,,U,,candidate,,,aromantic; cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts; round_lab; windy_point
+glycerin,Glycerin,candidate,56-81-5,179,11721,CA: restricted,,,U,,candidate,,,aromantic; cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts; round_lab; windy_point
 glycerin .1217017-post color shampooaqua water,GLYCERIN(F.I.L. C202318/2).1217017-POST COLOR SHAMPOOAQUA / WATER,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 glycerin .1217043 a - shine protect efterbehandlingaqua water,GLYCERIN(F.I.L. C202318/2).1217043 A - SHINE PROTECT EFTERBEHANDLINGAQUA/WATER,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 glycerin cetearyl alcohol,glycerin cetearyl alcohol,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
@@ -1903,7 +1904,7 @@ glyceryl acrylate acrylic acid copolymer,Glyceryl Acrylate/Acrylic Acid Copolyme
 glyceryl behenate eicosadioate,Glyceryl Behenate/Eicosadioate,candidate,,0,10,,,,U,,candidate,,,open_beauty_facts
 glyceryl caprate,Glyceryl Caprate,candidate,,0,10,,,,U,,candidate,,,open_beauty_facts
 glyceryl caprilate,Glyceryl Caprilate,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-glyceryl caprylate,Glyceryl Caprylate,candidate,,3,401,,,,U,,candidate,,,cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts; round_lab
+glyceryl caprylate,Glyceryl Caprylate,candidate,,3,402,,,,U,,candidate,,,cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts; round_lab
 glyceryl cocoate,Glyceryl Cocoate,candidate,,0,7,,,,U,,candidate,,,open_beauty_facts
 glyceryl dibehenate,Glyceryl Dibehenate,candidate,,0,28,,,,U,,candidate,,,open_beauty_facts
 glyceryl dilaurate,glyceryl dilaurate,candidate,,0,13,,,,U,,candidate,,,open_beauty_facts
@@ -1924,11 +1925,11 @@ glyceryl stearat,Glyceryl Stearat,candidate,,0,2,,,,U,,candidate,,,open_beauty_f
 glyceryl stearate citrate,Glyceryl Stearate Citrate,candidate,,0,451,,,,U,,candidate,,,cosrx; open_beauty_facts; round_lab
 glyceryl stearate peg 100 stearate,Glyceryl Stearate (and) PEG 100 Stearate,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 glyceryl stearate peg-100 stearate,Glyceryl Stearate (and) PEG-100 Stearate,candidate,,0,15,,,,U,,candidate,,,open_beauty_facts
-glyceryl stearate se,Glyceryl Stearate SE,candidate,,2,407,,,,U,,candidate,,,open_beauty_facts; round_lab; windy_point
+glyceryl stearate se,Glyceryl Stearate SE,candidate,,2,409,,,,U,,candidate,,,open_beauty_facts; round_lab; windy_point
 glyceryl stearate triethanolamine,glyceryl stearate triethanolamine,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 glyceryl stearates,Glyceryl Stearates,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 glyceryl stearte,Glyceryl Stearte,candidate,,1,0,,,,U,,candidate,,,windy_point
-glyceryl undecylenate,Glyceryl Undecylenate,candidate,,2,56,,,,U,,candidate,,,lotioncrafter; open_beauty_facts
+glyceryl undecylenate,Glyceryl Undecylenate,candidate,,2,57,,,,U,,candidate,,,lotioncrafter; open_beauty_facts
 glyceryloleate,GLYCERYLOLEATE,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 glycine,Glycine,candidate,,4,326,,,,U,,candidate,,,cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts; round_lab; windy_point
 glycine soja glycine soja sterols,Glycine Soja/Glycine Soja (Soybean) Sterols,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
@@ -1943,7 +1944,7 @@ glycine soja sprout extract,Glycine Soja (Soybean) Sprout Extract,candidate,,0,2
 glycine soja sterols,Glycine Soja (Soybean) Sterols,candidate,,0,35,,,,U,,candidate,,,cosrx; open_beauty_facts
 glycine soja wax,glycine soja (non gmm soybean) wax,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 glycine soya oil,Glycine Soya (Soybean) Oil,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-glycol distearate,Glycol Distearate,candidate,,0,1435,,,,U,,candidate,,,cosrx; open_beauty_facts
+glycol distearate,Glycol Distearate,candidate,,0,1439,,,,U,,candidate,,,cosrx; open_beauty_facts
 glycol distearate .1177657-harmaskeaqua water,GLYCOL DISTEARATE(F.I.L. C226772/1).1177657-HÅRMASKEAQUA / WATER,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 glycol distearate and cocamide mea,GLYCOL DISTEARATE AND COCAMIDE MEA,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 glycol distearate cocamide mea,GLYCOL DISTEARATE COCAMIDE MEA,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
@@ -1960,6 +1961,7 @@ glycyrrhiza glabra extract,Glycyrrhiza Glabra Extract,candidate,,0,8,,,,U,,candi
 glycyrrhiza glabra leaf extract,Glycyrrhiza Glabra (Licorice) Leaf Extract,candidate,,2,0,,,,U,,candidate,,,formulator_sample_shop
 glycyrrhiza glabra root extract,Glycyrrhiza Glabra (Licorice) Root Extract,candidate,84775-66-6,6,118,,,,U,,candidate,,,cosrx; formulator_sample_shop; lotioncrafter; native_extracts; open_beauty_facts
 glycyrrhiza uralensis root extract,GLYCYRRHIZA URALENSIS (LICORICE) ROOT EXTRACT,candidate,,0,9,,,,U,,candidate,,,cosrx; open_beauty_facts
+glycyrrhizate dipotassique,Glycyrrhizate dipotassique,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 glyerin,Glyerin,candidate,,1,1,,,,U,,candidate,,,lotioncrafter; open_beauty_facts
 glygerin,GLYGERIN,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 glyoxal,glyoxal,candidate,107-22-2,0,9,EU: restricted (max 100 mg/kg),,,U,,candidate,,,open_beauty_facts
@@ -2009,7 +2011,7 @@ hc yellow no. 2,HC Yellow No. 2,candidate,,0,3,,,,U,,candidate,,,open_beauty_fac
 hdi trimethylol hexyllactone crosspolymer,HDI/Trimethylol Hexyllactone Crosspolymer,candidate,,1,56,,,,U,,candidate,,,lotioncrafter; open_beauty_facts
 heat,heat,candidate,,0,7,,,,U,,candidate,,,open_beauty_facts
 hecho en ee,hecho en ee,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-hedera helix extract,Hedera Helix (Ivy) Extract,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
+hedera helix extract,Hedera Helix (Ivy) Extract,candidate,,0,6,,,,U,,candidate,,,open_beauty_facts
 hedera helix leaf extract,HEDERA HELIX LEAF EXTRACT,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
 hedera helix leaf stem extract,HEDERA HELIX LEAF/STEM EXTRACT,candidate,,0,12,,,,U,,candidate,,,open_beauty_facts
 hedychium coronarium root extract,Hedychium Coronarium Root Extract,candidate,,0,7,,,,U,,candidate,,,open_beauty_facts
@@ -2023,7 +2025,7 @@ helianthus annuus seed,Helianthus Annuus (Sunflower) Seed,candidate,,0,2,,,,U,,c
 helianthus annuus seed butter,Helianthus Annuus (Sunflower) seed butter,candidate,,1,0,,,,U,,candidate,,,formulator_sample_shop
 helianthus annuus seed cera,Helianthus Annuus Seed Cera,candidate,,0,69,,,,U,,candidate,,,open_beauty_facts
 helianthus annuus seed extract,Helianthus Annuus (Sunflower) Seed Extract,candidate,,1,24,,,,U,,candidate,,,formulator_sample_shop; open_beauty_facts
-helianthus annuus seed oil,Helianthus Annuus Seed Oil,candidate,,101,1692,,,,U,,candidate,,,aromantic; cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts; round_lab
+helianthus annuus seed oil,Helianthus Annuus Seed Oil,candidate,,101,1694,,,,U,,candidate,,,aromantic; cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts; round_lab
 helianthus annuus seed oil helianthus annuus seed oil,Helianthus Annuus Seed Oil/Helianthus Annuus (Sunflower) Seed Oil,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 helianthus annuus seed oil sunflower seed oil,HELIANTHUS ANNUUS SEED OIL / SUNFLOWER SEED OIL,candidate,,0,117,,,,U,,candidate,,,open_beauty_facts
 helianthus annuus seed oil tocopherol,HELIANTHUS ANNUUS (SUNFLOWER) SEED OIL TOCOPHEROL,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
@@ -2050,7 +2052,7 @@ hexadecanol,Hexadecanol,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 hexadecene,Hexadecene,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts; round_lab
 hexadimethrine chloride,HEXADIMETHRINE CHLORIDE,candidate,,0,56,,,,U,,candidate,,,open_beauty_facts
 hexamethylindanopy - ran,HEXAMETHYLINDANOPY - RAN,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-hexamethylindanopyran,Hexamethylindanopyran,candidate,1222-05-5,0,210,EU: restricted,,,U,,candidate,,,open_beauty_facts
+hexamethylindanopyran,Hexamethylindanopyran,candidate,1222-05-5,0,213,EU: restricted,,,U,,candidate,,,open_beauty_facts
 hexamidine diisethionate,Hexamidine Diisethionate,candidate,,0,3,EU: permitted preservative (limits apply) (max 0.1%),,,U,,candidate,,,open_beauty_facts
 hexanal,HEXANAL,candidate,,0,35,,,,U,,candidate,,,open_beauty_facts
 hexanediol,Hexanediol,candidate,,0,19,,,,U,,candidate,,,open_beauty_facts
@@ -2059,7 +2061,7 @@ hexapeptide-4,Hexapeptide-4,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 hexy cinnamal,Hexy Cinnamal,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
 hexyl,HEXYL,candidate,,0,9,,,,U,,candidate,,,open_beauty_facts
 hexyl acetate,Hexyl Acetate,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
-hexyl cinnamal,Hexyl Cinnamal,candidate,101-86-0,0,2761,EU: restricted,,,U,,candidate,,,cosrx; open_beauty_facts
+hexyl cinnamal,Hexyl Cinnamal,candidate,101-86-0,0,2764,EU: restricted,,,U,,candidate,,,cosrx; open_beauty_facts
 hexyl cinnamal linalool,HEXYL CINNAMAL LINALOOL,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
 hexyl cinnamalamyl cinnamal,HEXYL CINNAMALAMYL CINNAMAL,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 hexyl cinnamaldehyde,Hexyl Cinnamaldehyde,candidate,,0,8,,,,U,,candidate,,,open_beauty_facts
@@ -2124,10 +2126,10 @@ humulus lupulus flower extract,Humulus Lupulus Flower Extract,candidate,,0,3,,,,
 humulus lupus flower extract,Humulus Lupus (Hops) Flower Extract,candidate,,1,0,,,,U,,candidate,,,lotioncrafter
 hy - drogenated rapeseed oil,Hy - drogenated Rapeseed Oil,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 hyaluronate,Hyaluronate,candidate,,0,8,,,,U,,candidate,,,cosrx; open_beauty_facts
-hyaluronic acid,Hyaluronic Acid,candidate,,5,225,,,,U,,candidate,,,cosrx; formulator_sample_shop; open_beauty_facts; round_lab
+hyaluronic acid,Hyaluronic Acid,candidate,,5,226,,,,U,,candidate,,,cosrx; formulator_sample_shop; open_beauty_facts; round_lab
 hydrastis canadensis extract,Hydrastis Canadensis (Goldenseal) Extract,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 hydrate silica,Hydrate Silica,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-hydrated silica,Hydrated Silica,candidate,,0,1225,,,,U,,candidate,,,cosrx; open_beauty_facts
+hydrated silica,Hydrated Silica,candidate,,0,1227,,,,U,,candidate,,,cosrx; open_beauty_facts
 hydrated silica glycerin,HYDRATED SILICA GLYCERIN,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 hydrated silica nano,hydrated silica [nano],candidate,,0,12,,,,U,,candidate,,,open_beauty_facts
 hydrated slica,Hydrated Slica,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
@@ -2139,7 +2141,7 @@ hydrogen dimethicone,Hydrogen Dimethicone,candidate,,0,27,,,,U,,candidate,,,open
 hydrogen peroxide,Hydrogen Peroxide,candidate,7722-84-1,0,161,"CA: restricted; EU: restricted (max (a) 12 % of H2O2 (40 volumes), present o)",,,U,,candidate,,,open_beauty_facts
 hydrogenated,Hydrogenated,candidate,,0,7,,,,U,,candidate,,,open_beauty_facts
 hydrogenated apricot kernel oil,Hydrogenated Apricot Kernel Oil,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-hydrogenated castor oil,Hydrogenated Castor Oil,candidate,,4,415,,,,U,,candidate,,,formulator_sample_shop; lotioncrafter; open_beauty_facts
+hydrogenated castor oil,Hydrogenated Castor Oil,candidate,,4,416,,,,U,,candidate,,,formulator_sample_shop; lotioncrafter; open_beauty_facts
 hydrogenated castor oil dimer dilinoleate,HYDROGENATED CASTOR OIL DIMER DILINOLEATE,candidate,,0,15,,,,U,,candidate,,,open_beauty_facts
 hydrogenated castor oil sebacic acid copolymer,HYDROGENATED CASTOR OIL/SEBACIC ACID COPOLYMER,candidate,,0,10,,,,U,,candidate,,,open_beauty_facts
 hydrogenated castor ol,hydrogenated castor ol,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
@@ -2196,7 +2198,7 @@ hydrolyzed egg protein,Hydrolyzed Egg Protein,candidate,,0,2,,,,U,,candidate,,,o
 hydrolyzed glycosaminoglycans,Hydrolyzed Glycosaminoglycans,candidate,,0,18,,,,U,,candidate,,,open_beauty_facts
 hydrolyzed hemp seed extract,Hydrolyzed Hemp Seed Extract,candidate,,0,3,,MILK-015:related,,U,,candidate,,,open_beauty_facts
 hydrolyzed kale protein,Hydrolyzed Kale Protein,candidate,,2,0,,,,U,,candidate,,,formulator_sample_shop
-hydrolyzed keratin,Hydrolyzed Keratin,candidate,,3,326,,,,U,,candidate,,,formulator_sample_shop; lotioncrafter; open_beauty_facts
+hydrolyzed keratin,Hydrolyzed Keratin,candidate,,3,329,,,,U,,candidate,,,formulator_sample_shop; lotioncrafter; open_beauty_facts
 hydrolyzed keratin protein,Hydrolyzed keratin protein,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 hydrolyzed linseed extract,Hydrolyzed Linseed Extract,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 hydrolyzed opuntia ficus-indica flower extract,Hydrolyzed Opuntia Ficus-Indica Flower Extract,candidate,,1,3,,,,U,,candidate,,,formulator_sample_shop; open_beauty_facts
@@ -2219,7 +2221,7 @@ hydroxy - acetophenone,Hydroxy - acetophenone,candidate,,0,4,,,,U,,candidate,,,o
 hydroxyace - tophenone,Hydroxyace - tophenone,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
 hydroxyacetophe none,hydroxyacetophe none,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 hydroxyanthraquinoneaminopropyl methyl morpholinium methosulfate,HYDROXYANTHRAQUINONEAMINOPROPYL METHYL MORPHOLINIUM METHOSULFATE,candidate,110-91-8,0,3,EU: prohibited,,,U,,candidate,,,open_beauty_facts
-hydroxyapatite,Hydroxyapatite,candidate,1306-06-5,0,67,EU: restricted (max (a) 10 %),,,U,,candidate,,,open_beauty_facts
+hydroxyapatite,Hydroxyapatite,candidate,1306-06-5,0,68,EU: restricted (max (a) 10 %),,,U,,candidate,,,open_beauty_facts
 hydroxybenzoates,Hydroxybenzoates,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 hydroxycitro - nellal,HYDROXYCITRO - NELLAL,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 hydroxycitronelal,HYDROXYCITRONELAL,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
@@ -2234,8 +2236,8 @@ hydroxyethyl cetyldimonium phosphate,Hydroxyethyl Cetyldimonium Phosphate,candid
 "hydroxyethyl-3,4-methylenedioxyaniline hci","Hydroxyethyl-3,4-Methylenedioxyaniline HCI",candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 hydroxyethyl-cellulose,HYDROXYETHYL-CELLULOSE,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 hydroxyethylacrylate sodium acryloyldimethyl taurate copolymer,HYDROXYETHYLACRYLATE/SODIUM ACRYLOYLDIMETHYL TAURATE COPOLYMER,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-hydroxyethylcellulose,Hydroxyethylcellulose,candidate,,2,608,,,,U,,candidate,,,cosrx; lotioncrafter; open_beauty_facts; round_lab; windy_point
-hydroxyethylpiperazine ethane sulfonic acid,HYDROXYETHYLPIPERAZINE ETHANE SULFONIC ACID,candidate,,0,44,,,,U,,candidate,,,open_beauty_facts
+hydroxyethylcellulose,Hydroxyethylcellulose,candidate,,2,609,,,,U,,candidate,,,cosrx; lotioncrafter; open_beauty_facts; round_lab; windy_point
+hydroxyethylpiperazine ethane sulfonic acid,HYDROXYETHYLPIPERAZINE ETHANE SULFONIC ACID,candidate,,0,45,,,,U,,candidate,,,open_beauty_facts
 hydroxyhydrocinnamate,HYDROXYHYDROCINNAMATE,candidate,,0,6,,,,U,,candidate,,,open_beauty_facts
 hydroxyisohexyl-3-cyclohexene carboxaldehyde,Hydroxyisohexyl-3-Cyclohexene Carboxaldehyde,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 hydroxymethoxyphenyl decanone,Hydroxymethoxyphenyl Decanone,candidate,,0,5,,,,U,,candidate,,,cosrx; open_beauty_facts
@@ -2244,16 +2246,16 @@ hydroxypinacolone retinoate,HYDROXYPINACOLONE RETINOATE,candidate,,0,6,,,,U,,can
 hydroxyproplytrimonium hydrolyzed soy protein,Hydroxyproplytrimonium Hydrolyzed Soy Protein,candidate,,1,0,,MILK-012:related,,U,,candidate,,,formulator_sample_shop
 hydroxypropyl,HYDROXYPROPYL,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
 hydroxypropyl bispalmitamide mea,Hydroxypropyl Bispalmitamide MEA,candidate,,0,2,,,,U,,candidate,,,cosrx; open_beauty_facts
-hydroxypropyl chitosan,HYDROXYPROPYL CHITOSAN,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
+hydroxypropyl chitosan,HYDROXYPROPYL CHITOSAN,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 hydroxypropyl cyclodextrin,Hydroxypropyl Cyclodextrin,candidate,,1,30,,,,U,,candidate,,,cosrx; lotioncrafter; open_beauty_facts
 hydroxypropyl guar,Hydroxypropyl Guar,candidate,,0,48,,,,U,,candidate,,,open_beauty_facts
-hydroxypropyl guar hydroxypropyltrimonium chloride,Hydroxypropyl Guar Hydroxypropyltrimonium Chloride,candidate,,0,223,,,,U,,candidate,,,open_beauty_facts
+hydroxypropyl guar hydroxypropyltrimonium chloride,Hydroxypropyl Guar Hydroxypropyltrimonium Chloride,candidate,,0,224,,,,U,,candidate,,,open_beauty_facts
 hydroxypropyl guar hydroxypropyltrimoniumchloride,HYDROXYPROPYL GUAR HYDROXYPROPYLTRIMONIUMCHLORIDE,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 hydroxypropyl methyl cellulose,Hydroxypropyl Methyl Cellulose,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 hydroxypropyl methylcel - lulose,Hydroxypropyl Methylcel - lulose,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-hydroxypropyl methylcellulose,Hydroxypropyl Methylcellulose,candidate,,1,185,,,,U,,candidate,,,lotioncrafter; open_beauty_facts
+hydroxypropyl methylcellulose,Hydroxypropyl Methylcellulose,candidate,,1,186,,,,U,,candidate,,,lotioncrafter; open_beauty_facts
 hydroxypropyl oxidized starch pg-trimonium chloride,Hydroxypropyl Oxidized Starch PG-Trimonium Chloride,candidate,,0,13,,,,U,,candidate,,,open_beauty_facts
-hydroxypropyl starch phosphate,Hydroxypropyl Starch Phosphate,candidate,,0,140,,,,U,,candidate,,,cosrx; open_beauty_facts; round_lab
+hydroxypropyl starch phosphate,Hydroxypropyl Starch Phosphate,candidate,,0,141,,,,U,,candidate,,,cosrx; open_beauty_facts; round_lab
 hydroxypropylammonium gluconate,Hydroxypropylammonium Gluconate,candidate,,0,15,,,,U,,candidate,,,open_beauty_facts
 hydroxypropylcellulose,Hydroxypropylcellulose,candidate,,0,19,,,,U,,candidate,,,open_beauty_facts
 hydroxypropylguar hydroxypropyltrimonium chloride,Hydroxypropylguar Hydroxypropyltrimonium Chloride,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
@@ -2296,7 +2298,7 @@ indigo powder,Indigo Powder,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 indigofera tinctoria leaf extract,indigofera tinctoria leaf extract,candidate,,0,4,EU: restricted (max As from 3 June 2021: 25 %.),,,U,,candidate,,,open_beauty_facts
 inflamed,inflamed,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 ingredients issus de l agriculture biologique,Ingrédients issus de l'agriculture biologique,candidate,,0,9,,,,U,,candidate,,,open_beauty_facts
-inulin,Inulin,candidate,,1,141,,,,U,,candidate,,,aromantic; open_beauty_facts
+inulin,Inulin,candidate,,1,142,,,,U,,candidate,,,aromantic; open_beauty_facts
 inulina,inulina,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 iodopropinil butilcarbamato,Iodopropinil butilcarbamato,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 iodopropynyl butylcarbamate,Iodopropynyl Butylcarbamate,candidate,55406-53-6,2,131,EU: permitted preservative (limits apply) (max a) 0.02%),,,U,,candidate,,,formulator_sample_shop; open_beauty_facts; windy_point
@@ -2318,7 +2320,7 @@ iso - amyl laurate,Iso - amyl Laurate,candidate,,0,2,,,,U,,candidate,,,open_beau
 iso propyl myristate,Iso Propyl Myristate,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 isoamyl laurate,Isoamyl Laurate,candidate,,2,98,,,,U,,candidate,,,aromantic; formulator_sample_shop; open_beauty_facts; round_lab
 isoamyl p-methoxycinnamate,Isoamyl p-Methoxycinnamate,candidate,71617-10-2,0,16,EU: permitted UV filter (limits apply) (max 10%),,,U,,candidate,,,cosrx; open_beauty_facts
-isobutane,Isobutane,candidate,75-28-5,0,793,CA: restricted,,,U,,candidate,,,open_beauty_facts
+isobutane,Isobutane,candidate,75-28-5,0,795,CA: restricted,,,U,,candidate,,,open_beauty_facts
 isobutano,isobutano,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 isobutyl paraben,Isobutyl Paraben,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 isobutylparaben,Isobutylparaben,candidate,,0,18,,,,U,,candidate,,,open_beauty_facts
@@ -2331,24 +2333,24 @@ isodecyl oleate,isodecyl oleate,candidate,,0,2,,,,U,,candidate,,,open_beauty_fac
 isodecyl salicylate,ISODECYL SALICYLATE,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 isoeugenol,Isoeugenol,candidate,5912-86-7; 5932-68-3; 97-54-1,0,166,"EU: restricted (max b) 0,02 %)",,,U,,candidate,,,open_beauty_facts
 isoeugonol,Isoeugonol,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-isohexadecane,Isohexadecane,candidate,,3,276,,,,U,,candidate,,,lotioncrafter; open_beauty_facts; windy_point
+isohexadecane,Isohexadecane,candidate,,3,277,,,,U,,candidate,,,lotioncrafter; open_beauty_facts; windy_point
 isoleucine,Isoleucine,candidate,,1,71,,,,U,,candidate,,,cosrx; formulator_sample_shop; open_beauty_facts
 isomalt,Isomalt,candidate,,0,22,,,,U,,candidate,,,open_beauty_facts
 isomerized linoleic acid,Isomerized Linoleic Acid,candidate,,0,18,,,,U,,candidate,,,open_beauty_facts
 isoniacinamide,Isoniacinamide,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
 isopropanol,Isopropanol,candidate,,1,2,,,,U,,candidate,,,aromantic; open_beauty_facts
 isopropanolamine,Isopropanolamine,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
-isopropyl alcohol,Isopropyl Alcohol,candidate,,0,747,,,,U,,candidate,,,cosrx; open_beauty_facts
+isopropyl alcohol,Isopropyl Alcohol,candidate,,0,748,,,,U,,candidate,,,cosrx; open_beauty_facts
 isopropyl isostearate,Isopropyl Isostearate,candidate,,0,53,,,,U,,candidate,,,open_beauty_facts
 isopropyl lanolate,Isopropyl Lanolate,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 isopropyl myristate,Isopropyl Myristate,candidate,,3,652,,,,U,,candidate,,,formulator_sample_shop; lotioncrafter; open_beauty_facts; windy_point
-isopropyl palmitate,Isopropyl Palmitate,candidate,,0,731,,,,U,,candidate,,,cosrx; open_beauty_facts; round_lab
+isopropyl palmitate,Isopropyl Palmitate,candidate,,0,734,,,,U,,candidate,,,cosrx; open_beauty_facts; round_lab
 isopropyl stearate,Isopropyl Stearate,candidate,,0,9,,,,U,,candidate,,,open_beauty_facts
 isopropyl titanium triisostearate,Isopropyl Titanium Triisostearate,candidate,,0,21,,,,U,,candidate,,,open_beauty_facts
 isopropyl titanium trisostearate,ISOPROPYL TITANIUM TRISOSTEARATE,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 isopropylalcohol,ISOPROPYLALCOHOL,candidate,,0,6,,,,U,,candidate,,,open_beauty_facts
 isosorbide dicaprylate,Isosorbide Dicaprylate,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
-isostearamide mipa,Isostearamide MIPA,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
+isostearamide mipa,Isostearamide MIPA,candidate,,0,6,,,,U,,candidate,,,open_beauty_facts
 isostearamidopropyl ethyldimonium ethosulfate,ISOSTEARAMIDOPROPYL ETHYLDIMONIUM ETHOSULFATE,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 isostearoyl hydrolyzed silk,isostearoyl hydrolyzed silk,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 isostearyl alcohol,ISOSTEARYL ALCOHOL,candidate,,0,16,,,,U,,candidate,,,open_beauty_facts
@@ -2382,7 +2384,7 @@ kaolin or titanium dioxide,KAOLIN OR (OU) TITANIUM DIOXIDE,candidate,,0,2,,,,U,,
 kapoor,kapoor,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 karpura - 0.50 g,"Karpura (Cinnamomum camphora, Lf, satva) - 0.50 g",candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 kelvin drive,kelvin drive,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-keratin,Keratin,candidate,,0,15,CA: restricted,,,U,,candidate,,,open_beauty_facts
+keratin,Keratin,candidate,,0,16,CA: restricted,,,U,,candidate,,,open_beauty_facts
 keratin amino acids,Keratin Amino Acids,candidate,,1,16,,,,U,,candidate,,,formulator_sample_shop; open_beauty_facts
 kernel oil,Kernel Oil,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 khair 1.64g,"Khair (Acacia catechu, Willd.-Bark-Powder) 1.64g",candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
@@ -2405,7 +2407,7 @@ l-pyrrolidonecarboxylic acid,L-Pyrrolidonecarboxylic Acid,candidate,,0,2,,,,U,,c
 lac,Lac (Milk),candidate,,0,3,,MILK-001:exact,,U,,candidate,,,open_beauty_facts
 lactamide mea,LACTAMIDE MEA,candidate,,0,7,,,,U,,candidate,,,open_beauty_facts
 lactate,lactate,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-lactic acid,Lactic Acid,candidate,50-21-5,7,1427,CA: restricted,MILK-026:exact,,U,,candidate,,,aromantic; cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts
+lactic acid,Lactic Acid,candidate,50-21-5,7,1432,CA: restricted,MILK-026:exact,,U,,candidate,,,aromantic; cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts
 lactic aid,lactic aid,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 lacticacid,lacticacid,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 lactid acid,Lactid Acid,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
@@ -2480,7 +2482,7 @@ lauroyl myristoyl methyl glucamide,Lauroyl/Myristoyl Methyl Glucamide,candidate,
 lauroyl sarcosine,Lauroyl Sarcosine,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 laurtrimonium chloride,Laurtrimonium Chloride,candidate,,0,18,,,,U,,candidate,,,open_beauty_facts
 laurus nobilis leaf extract,Laurus Nobilis Leaf Extract,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-lauryl glucoside,Lauryl Glucoside,candidate,,4,553,,,,U,,candidate,,,aromantic; formulator_sample_shop; open_beauty_facts; windy_point
+lauryl glucoside,Lauryl Glucoside,candidate,,4,554,,,,U,,candidate,,,aromantic; formulator_sample_shop; open_beauty_facts; windy_point
 lauryl glucoside sodium cocoamphoacetate,LAURYL GLUCOSIDE SODIUM COCOAMPHOACETATE,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 lauryl hydroxysultaine,Lauryl Hydroxysultaine,candidate,,0,29,,,,U,,candidate,,,cosrx; open_beauty_facts; round_lab
 lauryl lactate,Lauryl Lactate,candidate,,0,17,,,,U,,candidate,,,open_beauty_facts
@@ -2543,7 +2545,7 @@ limnanthes alba seed oil meadowfoam seed oil,LIMNANTHES ALBA SEED OIL / MEADOWFO
 limo - nene,Limo - nene,candidate,,0,9,,,,U,,candidate,,,open_beauty_facts
 limomene,LIMOMENE,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 limonane,Limonane,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
-limonene,Limonene,candidate,138-86-3; 5989-27-5; 5989-54-8; 7705-14-8,2,5888,EU: restricted,,,U,,candidate,,,aromantic; cosrx; open_beauty_facts; round_lab
+limonene,Limonene,candidate,138-86-3; 5989-27-5; 5989-54-8; 7705-14-8,2,5899,EU: restricted,,,U,,candidate,,,aromantic; cosrx; open_beauty_facts; round_lab
 limonene - linalool,Limonene - Linalool,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 limonene hydroxycitronellal,limonene hydroxycitronellal,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 limonene linalool,LIMONENE LINALOOL,candidate,,0,13,,,,U,,candidate,,,open_beauty_facts
@@ -2573,14 +2575,14 @@ linalool2,Linalool²,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 linalool3,Linalool³,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 linaloolbiologique,LINALOOL*biologique,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 linaly acetate,Linaly Acetate,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-linalyl acetate,Linalyl Acetate,candidate,115-95-7,0,528,EU: restricted,,,U,,candidate,,,open_beauty_facts
+linalyl acetate,Linalyl Acetate,candidate,115-95-7,0,531,EU: restricted,,,U,,candidate,,,open_beauty_facts
 lindera strychnifolia root extract,Lindera Strychnifolia Root Extract,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 lindlyl acetate,Lindlyl Acetate,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 linnaea borealis extract,Linnaea Borealis Extract,candidate,,1,0,,,,U,,candidate,,,formulator_sample_shop
 linoleamidopropyl pg-dimonium chloride phosphate,Linoleamidopropyl PG-Dimonium Chloride Phosphate,candidate,,0,48,,,,U,,candidate,,,open_beauty_facts
 linoleamidopropyl pg-dimonium chloride phosphate dimethicone,Linoleamidopropyl PG-Dimonium Chloride Phosphate Dimethicone,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 linoleate,linoléate-,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-linoleic acid,Linoleic Acid,candidate,,1,67,,,,U,,candidate,,,formulator_sample_shop; open_beauty_facts
+linoleic acid,Linoleic Acid,candidate,,1,69,,,,U,,candidate,,,formulator_sample_shop; open_beauty_facts
 linolool,Linolool,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 linseed oil,Linseed Oil (Linum Usitatissimum Seed Oil),candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 linum usitatissimum flower extract linseed flower extract,Linum Usitatissimum Flower Extract / Linseed Flower Extract,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
@@ -2620,8 +2622,8 @@ macadamia integrifolia seed oil or macadamia ternifolia seed oil,Macadamia Integ
 macadamia integrifolia tetraphylla seed oil,MACADAMIA INTEGRIFOLIA/TETRAPHYLLA SEED OIL,candidate,,0,15,,,,U,,candidate,,,open_beauty_facts
 macis,Macis,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 maclura cochinchinensis leaf prenylflavonoids bioflavonoids,Maclura Cochinchinensis Leaf Prenylflavonoids/Bioflavonoids,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-macrocystis pyrifera extract,Macrocystis Pyrifera (Kelp) Extract,candidate,,2,25,,,,U,,candidate,,,formulator_sample_shop; open_beauty_facts
-magnesium aluminum silicate,Magnesium Aluminum Silicate,candidate,,0,156,,,,U,,candidate,,,open_beauty_facts
+macrocystis pyrifera extract,Macrocystis Pyrifera (Kelp) Extract,candidate,,2,26,,,,U,,candidate,,,formulator_sample_shop; open_beauty_facts
+magnesium aluminum silicate,Magnesium Aluminum Silicate,candidate,,0,157,,,,U,,candidate,,,open_beauty_facts
 magnesium carbonate,Magnesium Carbonate,candidate,,0,33,EU: permitted colorant,,,U,,candidate,,,open_beauty_facts
 magnesium carbonate hydroxide,Magnesium Carbonate Hydroxide,candidate,,0,104,,,,U,,candidate,,,open_beauty_facts
 magnesium chioride,Magnesium Chioride,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
@@ -2631,7 +2633,7 @@ magnesium hydroxide,Magnesium Hydroxide,candidate,,1,83,,,,U,,candidate,,,open_b
 magnesium lactate,Magnesium Lactate,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 magnesium laureth sulfate,Magnesium Laureth Sulfate,candidate,,0,16,,,,U,,candidate,,,open_beauty_facts
 magnesium laureth-8 sulfate,magnesium laureth-8 sulfate,candidate,,0,9,,,,U,,candidate,,,open_beauty_facts
-magnesium nitrate,Magnesium Nitrate,candidate,,0,343,,,,U,,candidate,,,open_beauty_facts
+magnesium nitrate,Magnesium Nitrate,candidate,,0,344,,,,U,,candidate,,,open_beauty_facts
 magnesium oleth sulfate,magnesium oleth sulfate,candidate,,0,8,,,,U,,candidate,,,open_beauty_facts
 magnesium oxide,Magnesium Oxide,candidate,,2,31,,,,U,,candidate,,,aromantic; open_beauty_facts
 magnesium palmitoyl glutamate,magnesium palmitoyl glutamate,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
@@ -2650,8 +2652,8 @@ malissa officinalis,Malissa Officinalis,candidate,,0,2,,,,U,,candidate,,,open_be
 malodextrine,malodextrine,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 malpighia emarginata,Malpighia Emarginata,candidate,,1,0,,,,U,,candidate,,,aromantic
 malpighia glabra fruit extract,Malpighia Glabra Fruit Extract,candidate,,0,7,,,,U,,candidate,,,open_beauty_facts
-malt extract,Malt Extract,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts; round_lab
-maltitol,Maltitol,candidate,,1,18,,,,U,,candidate,,,cosrx; open_beauty_facts; windy_point
+malt extract,Malt Extract,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts; round_lab
+maltitol,Maltitol,candidate,,2,18,,,,U,,candidate,,,cosrx; lotioncrafter; open_beauty_facts; windy_point
 malto - dextrin,MALTO - DEXTRIN,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 maltodextrin,Maltodextrin,candidate,,8,491,,,,U,,candidate,,,aromantic; cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts; windy_point
 maltol,MALTOL,candidate,,0,27,,,,U,,candidate,,,open_beauty_facts
@@ -2667,7 +2669,7 @@ manganese pca,Manganese PCA,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 manganese sulfate,Manganese Sulfate,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
 mangifera indica,MANGIFERA INDICA,candidate,,1,2,,,,U,,candidate,,,formulator_sample_shop; open_beauty_facts
 mangifera indica flower extract,Mangifera Indica (Mango) Flower Extract,candidate,,1,0,,,,U,,candidate,,,formulator_sample_shop
-mangifera indica fruit extract,Mangifera Indica (Mango) Fruit Extract,candidate,90063-86-8,4,62,,,,U,,candidate,,,formulator_sample_shop; lotioncrafter; native_extracts; open_beauty_facts
+mangifera indica fruit extract,Mangifera Indica (Mango) Fruit Extract,candidate,90063-86-8,4,63,,,,U,,candidate,,,formulator_sample_shop; lotioncrafter; native_extracts; open_beauty_facts
 mangifera indica fruit extracti,MANGIFERA INDICA FRUIT EXTRACTI,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 mangifera indica juice,Mangifera Indica Juice,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
 mangifera indica seed butter,Mangifera Indica (Mango) Seed Butter,candidate,,7,82,,,,U,,candidate,,,aromantic; cosrx; lotioncrafter; open_beauty_facts; windy_point
@@ -2679,14 +2681,14 @@ mantener fuera del alcance de los ninos,Mantener fuera del alcance de los niños
 maranta amndinacea root powder,Maranta Amndinacea (Arrowroot) Root Powder,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 maranta arundinacea root extract,Maranta Arundinacea Root Extract,candidate,,0,6,,,,U,,candidate,,,open_beauty_facts
 maris aqua sea water eau de mer,Maris Aqua/Sea Water/Eau de mer,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
-maris limus extract,Maris Limus Extract,candidate,,1,22,,,,U,,candidate,,,aromantic; open_beauty_facts
+maris limus extract,Maris Limus Extract,candidate,,1,23,,,,U,,candidate,,,aromantic; open_beauty_facts
 maris sal sea salt,Maris Sal/Sea Salt,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 maris salt,Maris salt,candidate,,2,1,,,,U,,candidate,,,open_beauty_facts; windy_point
 massage onto scalp,massage onto scalp,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
 materials or surfaces inactive ingredients water,materials or surfaces inactive ingredients water,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 matricaria chamomilla l. water,Matricaria Chamomilla L. (German Chamomile) Water,candidate,,1,0,,,,U,,candidate,,,lotioncrafter
 matricaria flower extract,Matricaria Flower Extract,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
-mauritia flexuosa fruit oil,Mauritia Flexuosa Fruit Oil,candidate,,0,22,,,,U,,candidate,,,open_beauty_facts
+mauritia flexuosa fruit oil,Mauritia Flexuosa Fruit Oil,candidate,,0,23,,,,U,,candidate,,,open_beauty_facts
 may chang oil,may chang (litsea cubeba) oil,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 may stain or damage some fabrics,may stain or damage some fabrics,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 meadowfoam estolide,Meadowfoam Estolide,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
@@ -2725,7 +2727,7 @@ mentha piperita leaf,mentha piperita (peppermint) leaf,candidate,,0,2,,,,U,,cand
 mentha piperita leaf extract,Mentha Piperita (Peppermint) Leaf Extract,candidate,,4,68,,,,U,,candidate,,,aromantic; cosrx; formulator_sample_shop; open_beauty_facts
 mentha piperita leaf stem oil,Mentha Piperita (Peppermint) Leaf/Stem Oil,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 mentha piperita leaf water,Mentha Piperita Leaf Water,candidate,,0,27,,,,U,,candidate,,,open_beauty_facts
-mentha piperita oil,Mentha Piperita Oil,candidate,8006-90-4; 84082-70-2,1,314,EU: restricted,,,U,,candidate,,,formulator_sample_shop; open_beauty_facts; round_lab
+mentha piperita oil,Mentha Piperita Oil,candidate,8006-90-4; 84082-70-2,1,316,EU: restricted,,,U,,candidate,,,formulator_sample_shop; open_beauty_facts; round_lab
 mentha piperita oil quot,mentha piperita (peppermint) oil&quot,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 mentha piperita water,Mentha Piperita Water,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 mentha rotundifolia leaf extract,Mentha Rotundifolia Leaf Extract,candidate,,0,6,,,,U,,candidate,,,open_beauty_facts
@@ -2733,15 +2735,15 @@ mentha spicata flower leaf stem oil,Mentha Spicata Flower/Leaf/Stem Oil,candidat
 mentha spicata leaf oil,Mentha Spicata (Spearmint) Leaf Oil,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 mentha suaveolens leaf extract,Mentha Suaveolens Leaf Extract,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 mentha viridis leaf extract,Mentha Viridis (Spearmint) Leaf Extract,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-mentha viridis leaf oil,Mentha Viridis Leaf Oil,candidate,8008-79-5; 84696-51-5,0,140,EU: restricted,,,U,,candidate,,,open_beauty_facts
+mentha viridis leaf oil,Mentha Viridis Leaf Oil,candidate,8008-79-5; 84696-51-5,0,141,EU: restricted,,,U,,candidate,,,open_beauty_facts
 mentho,MENTHO,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-menthol,Menthol,candidate,1490-04-6; 15356-60-2; 2216-51-5; 89-78-1,4,915,EU: restricted,,,U,,candidate,,,aromantic; lotioncrafter; open_beauty_facts; windy_point
+menthol,Menthol,candidate,1490-04-6; 15356-60-2; 2216-51-5; 89-78-1,4,920,EU: restricted,,,U,,candidate,,,aromantic; lotioncrafter; open_beauty_facts; windy_point
 menthyl lactate,Menthyl Lactate,candidate,,0,84,,,,U,,candidate,,,cosrx; open_beauty_facts
 menthyl pca,menthyl pca,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 mentolo,Mentolo,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 menyanthes trifoliata leaf extract,menyanthes trifoliata leaf extract,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 methionine,Methionine,candidate,,0,11,,,,U,,candidate,,,cosrx; open_beauty_facts
-methoxy peg ppg-7 3 aminopropyl dimethicone,Methoxy PEG/PPG-7/3 Aminopropyl Dimethicone,candidate,,0,11,,,,U,,candidate,,,open_beauty_facts
+methoxy peg ppg-7 3 aminopropyl dimethicone,Methoxy PEG/PPG-7/3 Aminopropyl Dimethicone,candidate,,0,13,,,,U,,candidate,,,open_beauty_facts
 methoxy peg-114 polyepsilon caprolactone,METHOXY PEG-114/POLYEPSILON CAPROLACTONE,candidate,,0,1,EU: restricted (max 0.1%),,,U,,candidate,,,open_beauty_facts
 methoxy peg-22 dodecyl glycol copolymer,Methoxy PEG-22/Dodecyl Glycol Copolymer,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 methoxyhydroxyethylmethylanisole,METHOXYHYDROXYETHYLMETHYLANISOLE,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
@@ -2751,7 +2753,7 @@ methyl - paraben,Methyl - paraben,candidate,,0,3,,,,U,,candidate,,,open_beauty_f
 methyl 2-octynoate,Methyl 2-Octynoate,candidate,111-12-6,0,12,EU: restricted (max (b) 0.01% when used alone),,,U,,candidate,,,open_beauty_facts
 methyl benzoate,Methyl Benzoate,candidate,,0,22,,,,U,,candidate,,,open_beauty_facts
 methyl cyclodextrin,Methyl Cyclodextrin,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
-methyl gluceth-10,Methyl Gluceth-10,candidate,,1,11,,,,U,,candidate,,,cosrx; lotioncrafter; open_beauty_facts
+methyl gluceth-10,Methyl Gluceth-10,candidate,,1,12,,,,U,,candidate,,,cosrx; lotioncrafter; open_beauty_facts
 methyl glucose sesquistearate,Methyl Glucose Sesquistearate,candidate,,1,22,,,,U,,candidate,,,lotioncrafter; open_beauty_facts
 methyl hydroxybenzoate,methyl hydroxybenzoate,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
 methyl lactate,Methyl Lactate,candidate,,0,7,,,,U,,candidate,,,open_beauty_facts
@@ -2774,10 +2776,10 @@ methylglucose distearate,methylglucose distearate,candidate,,0,2,,,,U,,candidate
 methylheptyl isostearate,methylheptyl isostearate,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 methylichloroisothiazolinone,Methylichloroisothiazolinone,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 methylisothiazoline,Methylisothiazoline,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-methylisothiazolinone,Methylisothiazolinone,candidate,2682-20-4,0,955,"CA: restricted; EU: permitted preservative (limits apply) (max 0.0015% (of a mixture in the ratio 3:1 o); EU: permitted preservative (limits apply) (max 0,0015 % Rinse-off products)",,,U,,candidate,,,open_beauty_facts
+methylisothiazolinone,Methylisothiazolinone,candidate,2682-20-4,0,957,"CA: restricted; EU: permitted preservative (limits apply) (max 0.0015% (of a mixture in the ratio 3:1 o); EU: permitted preservative (limits apply) (max 0,0015 % Rinse-off products)",,,U,,candidate,,,open_beauty_facts
 methylisothlazolinone,methylisothlazolinone,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 methylparabe propylparaben,METHYLPARABE PROPYLPARABEN,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-methylpropanediol,Methylpropanediol,candidate,,0,223,,,,U,,candidate,,,cosrx; open_beauty_facts; round_lab
+methylpropanediol,Methylpropanediol,candidate,,0,224,,,,U,,candidate,,,cosrx; open_beauty_facts; round_lab
 methylsilanol hydroxyproline aspartate,methylsilanol hydroxyproline aspartate,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 methylsilanol mannuronate,METHYLSILANOL MANNURONATE,candidate,,0,7,,,,U,,candidate,,,open_beauty_facts
 methylthiopropylamido acetyl methionine,METHYLTHIOPROPYLAMIDO ACETYL METHIONINE,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
@@ -2821,7 +2823,7 @@ morinda citrifolia fruit extract,Morinda Citrifolia Fruit Extract,candidate,,0,9
 moringa,moringa,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 moringa oleifera,Moringa Oleifera* (huile de moringa),candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 moringa oleifera seed extract,Moringa Oleifera Seed Extract,candidate,,1,22,,,,U,,candidate,,,cosrx; formulator_sample_shop; open_beauty_facts; round_lab
-moringa oleifera seed oil,Moringa Oleifera Seed Oil,candidate,,1,39,,,,U,,candidate,,,aromantic; cosrx; open_beauty_facts
+moringa oleifera seed oil,Moringa Oleifera Seed Oil,candidate,,1,40,,,,U,,candidate,,,aromantic; cosrx; open_beauty_facts
 moringa pterygosperma seed extract,Moringa Pterygosperma Seed Extract,candidate,,0,13,,,,U,,candidate,,,open_beauty_facts
 moringa pterygosperma seed oil,Moringa Pterygosperma Seed Oil,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 moroccan lava clay,Moroccan Lava Clay,candidate,,0,12,,,,U,,candidate,,,open_beauty_facts
@@ -2842,7 +2844,7 @@ myreth-3 myristate,MYRETH-3 MYRISTATE,candidate,,0,5,,,,U,,candidate,,,open_beau
 myrica pubescens fruit wax,Myrica Pubescens Fruit Wax,candidate,,2,2,,,,U,,candidate,,,formulator_sample_shop; open_beauty_facts
 myristate,myristate,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
 myristoyl nonapeptide-3,MYRISTOYL NONAPEPTIDE-3,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
-myristoyl pentapeptide-17,Myristoyl Pentapeptide-17,candidate,,1,5,,,,U,,candidate,,,formulator_sample_shop; open_beauty_facts
+myristoyl pentapeptide-17,Myristoyl Pentapeptide-17,candidate,,1,6,,,,U,,candidate,,,formulator_sample_shop; open_beauty_facts
 myristoyl sarcosine,Myristoyl Sarcosine,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 myristyl alcohol,Myristyl Alcohol,candidate,,0,190,,,,U,,candidate,,,open_beauty_facts
 myristyl glucoside,Myristyl Glucoside,candidate,,1,19,,,,U,,candidate,,,formulator_sample_shop; open_beauty_facts
@@ -2869,7 +2871,7 @@ natural almond fragrance,Natural Almond Fragrance,candidate,,0,3,,,,U,,candidate
 natural cleansing agents,natural cleansing agents (derived from coconut oil and corn oil),candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 natural essential oils,Natural Essential Oils,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 natural flavor,natural flavor,candidate,,0,31,,,,U,,candidate,,,open_beauty_facts
-natural flavors,Natural Flavors,candidate,,0,6,,,,U,,candidate,,,open_beauty_facts
+natural flavors,Natural Flavors,candidate,,0,7,,,,U,,candidate,,,open_beauty_facts
 natural fragrance oils,Natural Fragrance Oils,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 natural menthol,Natural Menthol,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 natural origin fragrance,Natural Origin Fragrance,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
@@ -2880,7 +2882,7 @@ naturliche anissaure,natürliche Anissäure,candidate,,0,2,,,,U,,candidate,,,ope
 neem,neem,candidate,,0,6,,,,U,,candidate,,,open_beauty_facts
 neem extract,Neem Extract,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 neem leaf extract,Neem Leaf Extract,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
-nelumbo nucifera flower extract,Nelumbo Nucifera Flower Extract,candidate,85085-51-4 / 84696-24-2 / 90064-35-0,2,49,,,,U,,candidate,,,formulator_sample_shop; native_extracts; open_beauty_facts
+nelumbo nucifera flower extract,Nelumbo Nucifera Flower Extract,candidate,85085-51-4 / 84696-24-2 / 90064-35-0,2,50,,,,U,,candidate,,,formulator_sample_shop; native_extracts; open_beauty_facts
 nelumbo nucifera leaf extract,Nelumbo Nucifera Leaf Extract,candidate,,0,6,,,,U,,candidate,,,cosrx; open_beauty_facts
 nelumbo nucifera root extract,Nelumbo Nucifera Root Extract,candidate,,1,3,,,,U,,candidate,,,lotioncrafter; open_beauty_facts
 neohesperidin dihydrochalcone,NEOHESPERIDIN DIHYDROCHALCONE,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
@@ -2971,7 +2973,7 @@ olea european fruit oil,Olea European (Olive) Fruit Oil,candidate,,0,3,,,,U,,can
 oleaminopropylamineth-3 hci,Oleaminopropylamineth-3 HCI,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 oleato de sodio,oleato de sodio,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 oleato de sorbitana,OLEATO DE SORBITANA,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-oleic acid,Oleic Acid,candidate,,0,160,,,,U,,candidate,,,cosrx; open_beauty_facts; round_lab
+oleic acid,Oleic Acid,candidate,,0,161,,,,U,,candidate,,,cosrx; open_beauty_facts; round_lab
 oleic linoleic linolenic polyglycerides,Oleic/Linoleic/Linolenic Polyglycerides,candidate,,0,24,,,,U,,candidate,,,open_beauty_facts
 oleo de amendoa doce,óleo de amêndoa doce,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 oleo de coco,Óleo de coco,candidate,,0,9,,,,U,,candidate,,,open_beauty_facts
@@ -3016,12 +3018,12 @@ opuntia vulgaris extract,Opuntia Vulgaris Extract,candidate,,0,2,,,,U,,candidate
 orange,orange,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 orange extract,Orange Extract,candidate,,1,3,,,,U,,candidate,,,lotioncrafter; open_beauty_facts
 orange oil,Orange Oil,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
-orbignya oleifera oil,Orbignya Oleifera (Babassu) Oil,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
+orbignya oleifera oil,Orbignya Oleifera (Babassu) Oil,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 orchid extract,ORCHID EXTRACT,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
 orchis morio flower extract,ORCHIS MORIO FLOWER EXTRACT,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 oregano,Oregano,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 org,org,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-organic aloe barbadensis leaf juice,Organic Aloe Barbadensis Leaf Juice,candidate,,0,16,,,,U,,candidate,,,open_beauty_facts
+organic aloe barbadensis leaf juice,Organic Aloe Barbadensis Leaf Juice,candidate,,0,17,,,,U,,candidate,,,open_beauty_facts
 organic argania spinosa kernel oil,Organic Argania Spinosa (Organic Argan) Kernel Oil,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 organic chamomilla recutita flower extract,Organic Chamomilla Recutita (Matricaria) Flower Extract,candidate,,0,6,,,,U,,candidate,,,open_beauty_facts
 organic chamomilla recutita flower extract. plant derived,Organic Chamomilla Recutita (Matricaria) Flower Extract*. *Plant derived,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
@@ -3066,7 +3068,7 @@ oryza sativa seed water,ORYZA SATIVA (RICE) SEED WATER,candidate,,0,6,,MILK-011:
 oryza sativa starch,ORYZA SATIVA STARCH,candidate,,2,91,,,,U,,candidate,,,aromantic; open_beauty_facts
 oryza sativa starch rice starch,ORYZA SATIVA STARCH / RICE STARCH,candidate,,0,8,,,,U,,candidate,,,open_beauty_facts
 oryzanol,Oryzanol,candidate,,0,15,,,,U,,candidate,,,open_beauty_facts
-ostrea shell extract,Ostrea Shell Extract,candidate,,0,20,,,,U,,candidate,,,open_beauty_facts
+ostrea shell extract,Ostrea Shell Extract,candidate,,0,21,,,,U,,candidate,,,open_beauty_facts
 other information,other information,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 outside us,outside us,candidate,,0,6,,,,U,,candidate,,,open_beauty_facts
 oxidized glutathione,OXIDIZED GLUTATHIONE,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
@@ -3110,7 +3112,7 @@ palmkernel acid,palmkernel acid,candidate,,0,2,,,,U,,candidate,,,open_beauty_fac
 panax ginseng extract,Panax Ginseng Extract,candidate,,0,7,,,,U,,candidate,,,open_beauty_facts
 panax ginseng flower extract,PANAX GINSENG FLOWER EXTRACT,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 panax ginseng root,Panax Ginseng Root,candidate,,1,0,,,,U,,candidate,,,formulator_sample_shop
-panax ginseng root extract,Panax Ginseng Root Extract,candidate,50647-08-0 / 84650-12-4 / 90045-38-8,4,116,,,,U,,candidate,,,formulator_sample_shop; lotioncrafter; native_extracts; open_beauty_facts
+panax ginseng root extract,Panax Ginseng Root Extract,candidate,50647-08-0 / 84650-12-4 / 90045-38-8,4,117,,,,U,,candidate,,,formulator_sample_shop; lotioncrafter; native_extracts; open_beauty_facts
 pancratium maritimum extract,Pancratium Maritimum Extract,candidate,,0,6,,,,U,,candidate,,,open_beauty_facts
 panisic acid,PANISIC ACID,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 panthenol pantenol,PANTHENOL/PANTENOL,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
@@ -3184,7 +3186,7 @@ peg-100 stearate cetyl alcohol,peg-100 stearate cetyl alcohol,candidate,,0,2,,,,
 peg-100 stearate glyceryl stearate,PEG-100 stearate (and) Glyceryl stearate,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 peg-100 stearate stearate,PEG-100 STEARATE STEARATE,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 peg-100 stearato,PEG-100 Stearato,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-peg-12 dimethicone,PEG-12 Dimethicone,candidate,,0,89,,,,U,,candidate,,,open_beauty_facts
+peg-12 dimethicone,PEG-12 Dimethicone,candidate,,0,90,,,,U,,candidate,,,open_beauty_facts
 peg-12 dimeticona,peg-12 dimeticona,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 peg-12 distearate,PEG-12 Distearate,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
 peg-12 methyl glucose dioleate,PEG-12 methyl glucose dioleate,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
@@ -3256,13 +3258,13 @@ pentaerythrityl tetra-di - t-butyl hydroxyhydrocinnamate,PENTAERYTHRITYL TETRA-D
 pentaerythrityl tetra-di-butyl hydroxyhydrocinnamate,Pentaerythrityl Tetra-di-butyl Hydroxyhydrocinnamate,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
 pentaerythrityl tetra-di-t - butyl hydroxyhydrocinnamate,PENTAERYTHRITYL TETRA-DI-T - BUTYL HYDROXYHYDROCINNAMATE,candidate,,0,11,,,,U,,candidate,,,open_beauty_facts
 pentaerythrityl tetra-di-t-butyl hydroxy - hydrocinnamate,Pentaerythrityl Tetra-di-t-butyl Hydroxy - hydrocinnamate,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-pentaerythrityl tetra-di-t-butyl hydroxyhydrocinnamate,PENTAERYTHRITYL TETRA-DI-T-BUTYL HYDROXYHYDROCINNAMATE,candidate,,0,506,,,,U,,candidate,,,cosrx; open_beauty_facts
+pentaerythrityl tetra-di-t-butyl hydroxyhydrocinnamate,PENTAERYTHRITYL TETRA-DI-T-BUTYL HYDROXYHYDROCINNAMATE,candidate,,0,507,,,,U,,candidate,,,cosrx; open_beauty_facts
 pentaerythrityl tetra-di-t-butylhydroxyhydrocinnamate,Pentaerythrityl Tetra-di-t-butylHydroxyhydrocinnamate,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 pentaerythrityl tetraacrylate,PENTAERYTHRITYL TETRAACRYLATE,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 pentaerythrityl tetrabehenate,Pentaerythrityl Tetrabehenate,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
 pentaerythrityl tetracaprylate tetracaprate,PENTAERYTHRITYL TETRACAPRYLATE/TETRACAPRATE,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 pentaerythrityl tetradi-t-butyl hydroxyhydrocinnamate,Pentaerythrityl Tetradi-t-butyl Hydroxyhydrocinnamate,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-pentaerythrityl tetraethylhexanoate,Pentaerythrityl Tetraethylhexanoate,candidate,,0,44,,,,U,,candidate,,,cosrx; open_beauty_facts; round_lab
+pentaerythrityl tetraethylhexanoate,Pentaerythrityl Tetraethylhexanoate,candidate,,0,45,,,,U,,candidate,,,cosrx; open_beauty_facts; round_lab
 pentaerythrityl tetramercaptopropionate,PENTAERYTHRITYL TETRAMERCAPTOPROPIONATE,candidate,,0,13,,,,U,,candidate,,,open_beauty_facts
 pentaerythrityl triacrylate,PENTAERYTHRITYL TRIACRYLATE,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 pentaerythrityltetra-di-t-butyl hydroxhydrocinnamate,pentaerythrityltetra-di-t-butyl hydroxhydrocinnamate,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
@@ -3273,7 +3275,7 @@ pentapotassium triphosphate,pentapotassium triphosphate,candidate,,0,2,,,,U,,can
 pentasodium pentetate,PENTASODIUM PENTETATE,candidate,140-01-2,0,70,EU: prohibited,,,U,,candidate,,,open_beauty_facts
 pentilene glicole,Pentilene glicole,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 pentilenoglicol,PENTILENOGLICOL,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-pentylene glycol,Pentylene Glycol,candidate,,6,838,,,,U,,candidate,,,cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts; round_lab; windy_point
+pentylene glycol,Pentylene Glycol,candidate,,6,840,,,,U,,candidate,,,cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts; round_lab; windy_point
 peppermint oil,Peppermint Oil,candidate,,0,30,,,,U,,candidate,,,open_beauty_facts
 perfum,Perfum,candidate,,0,7,,,,U,,candidate,,,open_beauty_facts
 perilla frutescens extract,Perilla Frutescens Extract,candidate,,1,0,,,,U,,candidate,,,formulator_sample_shop
@@ -3306,7 +3308,7 @@ phenoxyeth - anol,Phenoxyeth - anol,candidate,,0,5,,,,U,,candidate,,,open_beauty
 phenoxyetha - nol,Phenoxyetha - nol,candidate,,0,7,,,,U,,candidate,,,open_beauty_facts
 phenoxyethand,phenoxyethand,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 phenoxyethano,PHENOXYETHANO,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
-phenoxyethanol,Phenoxyethanol,candidate,122-99-6,42,5348,EU: permitted preservative (limits apply) (max 1.0%),,,U,,candidate,,,aromantic; cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts; windy_point
+phenoxyethanol,Phenoxyethanol,candidate,122-99-6,42,5359,EU: permitted preservative (limits apply) (max 1.0%),,,U,,candidate,,,aromantic; cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts; windy_point
 phenoxyethanol and ethylhexylglycerin,Phenoxyethanol and Ethylhexylglycerin,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 phenoxyethanol benzyl alcohol,phenoxyethanol benzyl alcohol,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 phenoxyethanol caprylyl glycol,PHENOXYETHANOL CAPRYLYL GLYCOL,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
@@ -3326,7 +3328,7 @@ phoenix dactylifera extract,Phoenix Dactylifera Extract,candidate,,0,3,,,,U,,can
 phoenix dactylifera seed,Phoenix Dactylifera (Date) Seed,candidate,,1,0,,,,U,,candidate,,,formulator_sample_shop
 phoenix dactylifera seed extract,Phoenix Dactylifera (Date) Seed Extract,candidate,,1,0,,,,U,,candidate,,,lotioncrafter
 phormium tenax extract,Phormium Tenax (Harakeke) Extract,candidate,,0,6,,,,U,,candidate,,,open_beauty_facts
-phosphatidylcholine,PHOSPHATIDYLCHOLINE,candidate,,0,19,,,,U,,candidate,,,open_beauty_facts; round_lab
+phosphatidylcholine,PHOSPHATIDYLCHOLINE,candidate,,0,21,,,,U,,candidate,,,open_beauty_facts; round_lab
 phosphonates,Phosphonates,candidate,,0,13,,,,U,,candidate,,,open_beauty_facts
 phosphoric acid,Phosphoric Acid,candidate,,0,302,,,,U,,candidate,,,open_beauty_facts
 phosphoric acid acido fosforico,Phosphoric Acid/ Acido Fosfórico,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
@@ -3341,7 +3343,7 @@ phytantriol,Phytantriol,candidate,,0,12,,,,U,,candidate,,,open_beauty_facts
 phytosteryl behenyl octyldodecyl lauroyl glutamate,PHYTOSTERYL/BEHENYL/OCTYLDODECYL LAUROYL GLUTAMATE,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 phytosteryl isostearyl cetyl stearyl behenyl dimer dilinoleate,Phytosteryl/Isostearyl/Cetyl/Stearyl/Behenyl Dimer Dilinoleate,candidate,,0,17,,,,U,,candidate,,,cosrx; open_beauty_facts
 picea mariana leaf,Picea Mariana Leaf,candidate,,1,0,,,,U,,candidate,,,aromantic
-pigment blue 15,pigment blue 15,candidate,,0,5,EU: prohibited; EU: permitted colorant,,,U,,candidate,,,open_beauty_facts
+pigment blue 15,PIGMENT BLUE 15,candidate,,0,5,EU: prohibited; EU: permitted colorant,,,U,,candidate,,,open_beauty_facts
 pigment green 7,pigment green 7,candidate,,0,2,EU: prohibited; EU: permitted colorant (max Not to be used in eye products),,,U,,candidate,,,open_beauty_facts
 pigment red 122,PIGMENT RED 122,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 pigment-based inks,Pigment-based Inks,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
@@ -3399,7 +3401,7 @@ polyacrylamidopropyltrimonium chloride,polyacrylamidopropyltrimonium chloride,ca
 polyacrylate crosspolymer-6,Polyacrylate Crosspolymer-6,candidate,,3,91,,,,U,,candidate,,,cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts; round_lab; windy_point
 polyacrylate de sodium,polyacrylate de sodium,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 polyacrylate-1 crosspolymer,POLYACRYLATE-1 CROSSPOLYMER,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
-polyacrylate-13,Polyacrylate-13,candidate,,1,48,,,,U,,candidate,,,cosrx; lotioncrafter; open_beauty_facts
+polyacrylate-13,Polyacrylate-13,candidate,,1,49,,,,U,,candidate,,,cosrx; lotioncrafter; open_beauty_facts
 polyacrylate-32,Polyacrylate-32,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 polyamide-2,Polyamide-2,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 polyamide-8,Polyamide-8,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
@@ -3427,7 +3429,7 @@ polyglyceryl-2 isostearate dimer dilinoleate copolymer,POLYGLYCERYL-2 ISOSTEARAT
 polyglyceryl-2 oleyl ether,POLYGLYCERYL-2 OLEYL ETHER,candidate,,0,7,,,,U,,candidate,,,open_beauty_facts
 polyglyceryl-2 sesquiisostearate,Polyglyceryl-2 Sesquiisostearate,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 polyglyceryl-2 sesquioleate,Polyglyceryl-2 Sesquioleate,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
-polyglyceryl-2 triisostearate,Polyglyceryl-2 Triisostearate,candidate,,0,75,,,,U,,candidate,,,cosrx; open_beauty_facts; round_lab
+polyglyceryl-2 triisostearate,Polyglyceryl-2 Triisostearate,candidate,,0,76,,,,U,,candidate,,,cosrx; open_beauty_facts; round_lab
 polyglyceryl-3 beeswax,Polyglyceryl-3 Beeswax,candidate,,3,19,,,,U,,candidate,,,aromantic; formulator_sample_shop; lotioncrafter; open_beauty_facts
 polyglyceryl-3 caprate,Polyglyceryl-3 Caprate,candidate,,0,16,,,,U,,candidate,,,open_beauty_facts
 polyglyceryl-3 caprate caprylate succinate,Polyglyceryl-3 Caprate/Caprylate/Succinate,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
@@ -3453,7 +3455,7 @@ polyglyceryl-6 ricinoleate,Polyglyceryl-6 Ricinoleate,candidate,,1,9,,,,U,,candi
 polygonum fagopyrum seed extract,POLYGONUM FAGOPYRUM SEED EXTRACT,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
 polyhexamethylene biguanide,Polyhexamethylene Biguanide,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 polyhydroystearic acid,polyhydroystearic acid,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-polyisobutene,Polyisobutene,candidate,,1,130,,,,U,,candidate,,,cosrx; lotioncrafter; open_beauty_facts
+polyisobutene,Polyisobutene,candidate,,1,131,,,,U,,candidate,,,cosrx; lotioncrafter; open_beauty_facts
 polylactic acid,Polylactic Acid,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 polymethyl methacrylate,Polymethyl Methacrylate,candidate,,0,49,,,,U,,candidate,,,cosrx; open_beauty_facts
 polymethylsilsesquioxane,Polymethylsilsesquioxane,candidate,,2,98,,,,U,,candidate,,,cosrx; formulator_sample_shop; open_beauty_facts; round_lab
@@ -3472,15 +3474,15 @@ polyquaternium 22,Polyquaternium 22,candidate,,0,2,,,,U,,candidate,,,open_beauty
 polyquaternium 6,Polyquaternium 6,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 polyquaternium 7,Polyquaternium 7,candidate,,0,14,,,,U,,candidate,,,open_beauty_facts
 polyquaternium crosspolymer-3,POLYQUATERNIUM CROSSPOLYMER-3,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-polyquaternium-10,Polyquaternium-10,candidate,,1,732,,,,U,,candidate,,,cosrx; lotioncrafter; open_beauty_facts
-polyquaternium-11,Polyquaternium-11,candidate,,0,56,,,,U,,candidate,,,open_beauty_facts
+polyquaternium-10,Polyquaternium-10,candidate,,1,733,,,,U,,candidate,,,cosrx; lotioncrafter; open_beauty_facts
+polyquaternium-11,Polyquaternium-11,candidate,,0,57,,,,U,,candidate,,,open_beauty_facts
 polyquaternium-113,Polyquaternium-113,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 polyquaternium-30,POLYQUATERNIUM-30,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 polyquaternium-32,POLYQUATERNIUM-32,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 polyquaternium-39,Polyquaternium-39,candidate,,0,49,,,,U,,candidate,,,open_beauty_facts
 polyquaternium-44,Polyquaternium-44,candidate,,0,10,,,,U,,candidate,,,open_beauty_facts
 polyquaternium-46,polyquaternium-46,candidate,,0,6,,,,U,,candidate,,,open_beauty_facts
-polyquaternium-47,Polyquaternium-47,candidate,,0,21,,,,U,,candidate,,,open_beauty_facts
+polyquaternium-47,Polyquaternium-47,candidate,,0,23,,,,U,,candidate,,,open_beauty_facts
 polyquaternium-51,Polyquaternium-51,candidate,,1,17,,,,U,,candidate,,,cosrx; formulator_sample_shop; open_beauty_facts; round_lab
 polyquaternium-53,POLYQUATERNIUM-53,candidate,,0,12,,,,U,,candidate,,,open_beauty_facts
 polyquaternium-67,Polyquaternium-67,candidate,,0,15,,,,U,,candidate,,,open_beauty_facts; round_lab
@@ -3499,7 +3501,7 @@ polysorbate-60,Polysorbate-60,candidate,,0,8,,,,U,,candidate,,,open_beauty_facts
 polysorbate-80,Polysorbate-80,candidate,,0,7,,,,U,,candidate,,,open_beauty_facts
 polysorbate20,Polysorbate20,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 polystyrene,Polystyrene,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
-polyurethane,Polyurethane,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
+polyurethane,Polyurethane,candidate,,0,6,,,,U,,candidate,,,open_beauty_facts
 polyurethane crosspolymer-2,POLYURETHANE CROSSPOLYMER-2,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 polyurethane-1,Polyurethane-1,candidate,,0,27,,,,U,,candidate,,,open_beauty_facts
 polyurethane-10,POLYURETHANE-10,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
@@ -3582,7 +3584,7 @@ production europe gmbh co. kg,Production Europe GmbH & Co. KG,candidate,,0,2,,,,
 profumo,Profumo,candidate,,0,34,,,,U,,candidate,,,open_beauty_facts
 promote hair growth,promote hair growth,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 propandiol,Propandiol,candidate,,0,7,,,,U,,candidate,,,open_beauty_facts
-propane,Propane,candidate,,0,816,,,,U,,candidate,,,open_beauty_facts
+propane,Propane,candidate,,0,818,,,,U,,candidate,,,open_beauty_facts
 propane - diol,Propane - diol,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 propanediolo,Propanediolo,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 propano,Propano,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
@@ -3681,10 +3683,10 @@ quartz,Quartz,candidate,,0,19,,,,U,,candidate,,,open_beauty_facts
 quaternium-15,quaternium-15,candidate,51229-78-8,0,2,EU: prohibited,,,U,,candidate,,,open_beauty_facts
 quaternium-22,Quaternium-22,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 quaternium-60,Quaternium-60,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-quaternium-80,Quaternium-80,candidate,,0,73,,,,U,,candidate,,,open_beauty_facts
+quaternium-80,Quaternium-80,candidate,,0,74,,,,U,,candidate,,,open_beauty_facts
 quaternium-82,Quaternium-82,candidate,,0,6,,,,U,,candidate,,,open_beauty_facts
 quaternium-90 bentonite,QUATERNIUM-90 BENTONITE,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
-quaternium-95,Quaternium-95,candidate,,0,8,,,,U,,candidate,,,open_beauty_facts
+quaternium-95,Quaternium-95,candidate,,0,9,,,,U,,candidate,,,open_beauty_facts
 quercus robur bark extract,Quercus Robur Bark Extract,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 quillaja saponaria bark extract,Quillaja Saponaria Bark Extract,candidate,,0,15,,,,U,,candidate,,,open_beauty_facts; round_lab
 quillaja saponaria molina,Quillaja Saponaria Molina,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
@@ -3726,11 +3728,12 @@ riboflavin,Riboflavin,candidate,,1,15,EU: permitted colorant,,,U,,candidate,,,fo
 ribose,RIBOSE,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 rice amino acids,Rice Amino Acids,candidate,,3,5,,,,U,,candidate,,,formulator_sample_shop; lotioncrafter; open_beauty_facts; windy_point
 rice milk shea butter,rice milk shea butter,candidate,,0,2,,MILK-011:exact,,U,,candidate,,,open_beauty_facts
+rice oil glycereth-8 esters,rice oil glycereth-8 esters,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 rice starch,rice starch,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 ricinus communis,Ricinus communis (,candidate,,4,8,,,,U,,candidate,,,open_beauty_facts; windy_point
 ricinus communis castor seed oil,ricinus communis [castor] seed oil,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 ricinus communis oil castor seed oil,RICINUS COMMUNIS OIL / CASTOR SEED OIL,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
-ricinus communis seed oil,Ricinus Communis Seed Oil,candidate,,9,449,,,,U,,candidate,,,aromantic; cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts
+ricinus communis seed oil,Ricinus Communis Seed Oil,candidate,,9,450,,,,U,,candidate,,,aromantic; cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts
 ricinus communis seed oil castor seed oil,RICINUS COMMUNIS SEED OIL / CASTOR SEED OIL,candidate,,0,16,,,,U,,candidate,,,open_beauty_facts
 riethylene glycol,riethylene glycol,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 riga,Riga,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
@@ -3744,7 +3747,7 @@ ropylene glycol,&ropylene Glycol,candidate,,0,2,,,,U,,candidate,,,open_beauty_fa
 rosa canina flower extract,ROSA CANINA FLOWER EXTRACT,candidate,,0,26,,,,U,,candidate,,,open_beauty_facts
 rosa canina flower oil,Rosa Canina Flower Oil,candidate,,0,1,EU: restricted,,,U,,candidate,,,open_beauty_facts
 rosa canina fruit extract,Rosa Canina Fruit Extract,candidate,84696-47-9,3,34,,,,U,,candidate,,,formulator_sample_shop; native_extracts; open_beauty_facts
-rosa canina fruit oil,Rosa Canina Fruit Oil,candidate,,3,120,,,,U,,candidate,,,aromantic; lotioncrafter; open_beauty_facts
+rosa canina fruit oil,Rosa Canina Fruit Oil,candidate,,3,122,,,,U,,candidate,,,aromantic; lotioncrafter; open_beauty_facts
 rosa canina leaf extract,Rosa Canina Leaf Extract,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 rosa canina rubiginosa seed oil,Rosa Canina/Rubiginosa (Rosehip) Seed Oil,candidate,,1,0,,,,U,,candidate,,,lotioncrafter
 rosa centifolia,Rosa Centifolia,candidate,,1,2,,,,U,,candidate,,,aromantic; open_beauty_facts
@@ -3760,7 +3763,7 @@ rosa moschata,Rosa Moschata (,candidate,,1,0,,,,U,,candidate,,,windy_point
 rosa moschata oil,Rosa Moschata Oil,candidate,,0,4,EU: restricted,,,U,,candidate,,,open_beauty_facts
 rose extract,Rose Extract,candidate,,1,5,,,,U,,candidate,,,formulator_sample_shop; open_beauty_facts
 rose ketone,Rose Ketone,candidate,,0,6,,,,U,,candidate,,,open_beauty_facts
-rose ketones,Rose Ketones,candidate,,0,76,,,,U,,candidate,,,open_beauty_facts
+rose ketones,Rose Ketones,candidate,,0,77,,,,U,,candidate,,,open_beauty_facts
 rose water,Rose Water,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 rosehip fruit extract,Rosehip Fruit Extract,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
 rosemarinus officinalis leaf oil,Rosemarinus Officinalis (Rosemary) Leaf Oil,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
@@ -3771,7 +3774,7 @@ rosmarinus officinalis,Rosmarinus Officinalis,candidate,,0,6,,,,U,,candidate,,,o
 rosmarinus officinalis flower leaf stem oil,Rosmarinus Officinalis (Rosemary) Flower/Leaf/Stem Oil,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 rosmarinus officinalis flower oil,Rosmarinus Officinalis Flower Oil,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 rosmarinus officinalis leaf,Rosmarinus Officinalis Leaf,candidate,,1,3,,,,U,,candidate,,,aromantic; open_beauty_facts
-rosmarinus officinalis leaf extract,Rosmarinus Officinalis (Rosemary) Leaf Extract,candidate,84604-14-8,20,294,,,,U,,candidate,,,aromantic; formulator_sample_shop; lotioncrafter; native_extracts; open_beauty_facts
+rosmarinus officinalis leaf extract,Rosmarinus Officinalis (Rosemary) Leaf Extract,candidate,84604-14-8,20,298,,,,U,,candidate,,,aromantic; formulator_sample_shop; lotioncrafter; native_extracts; open_beauty_facts
 rosmarinus officinalis leaf oil rosemary leaf oil,Rosmarinus Officinalis Leaf Oil/Rosemary Leaf Oil,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
 rosmarinus officinalis leaf stem oil,rosmarinus officinalis (rosemary) leaf/stem oil,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 royal jelly extract,Royal Jelly Extract,candidate,,0,16,,,,U,,candidate,,,cosrx; open_beauty_facts
@@ -3915,7 +3918,7 @@ simmondsia chinensis,simmondsia chinensis (jojoba oil),candidate,,0,7,,,,U,,cand
 simmondsia chinensis esters,Simmondsia Chinensis (Jojoba) Esters,candidate,,2,4,,,,U,,candidate,,,lotioncrafter; open_beauty_facts
 simmondsia chinensis leaf extract,Simmondsia Chinensis (Jojoba) Leaf Extract,candidate,,1,1,,,,U,,candidate,,,formulator_sample_shop; open_beauty_facts
 simmondsia chinensis oil,Simmondsia Chinensis Oil,candidate,,0,20,,,,U,,candidate,,,open_beauty_facts
-simmondsia chinensis seed oil,Simmondsia Chinensis (Jojoba) Seed Oil,candidate,,11,713,,,,U,,candidate,,,aromantic; cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts; round_lab
+simmondsia chinensis seed oil,Simmondsia Chinensis (Jojoba) Seed Oil,candidate,,11,714,,,,U,,candidate,,,aromantic; cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts; round_lab
 simmondsia chinensis seed oil quot,Simmondsia chinensis seed oil&quot,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 sirop de glucose,sirop de glucose,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 sleareth-20,Sleareth-20,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
@@ -3963,7 +3966,7 @@ sodium butyroyl hyaluronate,SODIUM BUTYROYL HYALURONATE,candidate,,0,2,,,,U,,can
 sodium c10-16 alkylbenzenesulfonate,Sodium C10-16 Alkylbenzenesulfonate,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 sodium c12-13 pareth sulfate,Sodium C12-13 Pareth Sulfate,candidate,,0,35,,,,U,,candidate,,,open_beauty_facts
 sodium c12-18 alkyl sulfate,sodium c12-18 alkyl sulfate,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-sodium c14-16 olefin sulfonate,Sodium C14-16 Olefin Sulfonate,candidate,,2,316,,,,U,,candidate,,,cosrx; formulator_sample_shop; open_beauty_facts; round_lab; windy_point
+sodium c14-16 olefin sulfonate,Sodium C14-16 Olefin Sulfonate,candidate,,2,319,,,,U,,candidate,,,cosrx; formulator_sample_shop; open_beauty_facts; round_lab; windy_point
 sodium c14-16 olefin sulfonate cellulose gum,Sodium C14-16 Olefin Sulfonate Cellulose Gum,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 sodium caprate,Sodium Caprate,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 sodium caproy lauroyl lactylate,Sodium Caproy/Lauroyl Lactylate,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
@@ -4000,7 +4003,7 @@ sodium cocoate sodium palm kernelate,sodium cocoate (or) sodium palm kernelate,c
 sodium cocoy glutamate,sodium cocoy! glutamate,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 sodium cocoyl amino acids,Sodium Cocoyl Amino Acids,candidate,,0,10,,,,U,,candidate,,,open_beauty_facts
 sodium cocoyl gluta - mate,Sodium Cocoyl Gluta - mate,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
-sodium cocoyl glutamate,Sodium Cocoyl Glutamate,candidate,,3,286,,,,U,,candidate,,,aromantic; formulator_sample_shop; lotioncrafter; open_beauty_facts
+sodium cocoyl glutamate,Sodium Cocoyl Glutamate,candidate,,3,287,,,,U,,candidate,,,aromantic; formulator_sample_shop; lotioncrafter; open_beauty_facts
 sodium cocoyl glutamate disodium cocoyl glutamate,Sodium Cocoyl Glutamate (and) Disodium Cocoyl Glutamate,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 sodium cocoyl glycinate,Sodium Cocoyl Glycinate,candidate,,0,64,,,,U,,candidate,,,cosrx; open_beauty_facts; round_lab
 sodium cocoyl hydrolyzed rice protein,Sodium Cocoyl Hydrolyzed Rice Protein,candidate,,1,0,,MILK-011:related,,U,,candidate,,,formulator_sample_shop
@@ -4014,7 +4017,7 @@ sodium dodecyl sulfate,Sodium Dodecyl Sulfate,candidate,,0,3,,,,U,,candidate,,,o
 sodium dodecylbenzene sulfonate,Sodium Dodecylbenzene Sulfonate,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 sodium dodecylbenzenesulfonate,Sodium Dodecylbenzenesulfonate,candidate,,0,16,,,,U,,candidate,,,open_beauty_facts
 sodium e,SODIUM E,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-sodium edta,Sodium EDTA,candidate,,0,11,,,,U,,candidate,,,open_beauty_facts
+sodium edta,Sodium EDTA,candidate,,0,12,,,,U,,candidate,,,open_beauty_facts
 sodium ethylhexylglycerin,SODIUM ETHYLHEXYLGLYCERIN,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 sodium ferrocyanide,Sodium Ferrocyanide,candidate,,0,6,,,,U,,candidate,,,open_beauty_facts
 sodium flouride 0.243,Sodium flouride 0.243%,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
@@ -4030,11 +4033,11 @@ sodium hempseedate,Sodium Hempseedate,candidate,,0,2,,,,U,,candidate,,,open_beau
 sodium hexametaphosphate,Sodium Hexametaphosphate,candidate,,0,42,,,,U,,candidate,,,open_beauty_facts
 sodium hy - droxide,Sodium Hy - droxide,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 sodium hyaluro - nate,SODIUM HYALURO - NATE,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
-sodium hyaluronate,Sodium Hyaluronate,candidate,,19,1447,,,,U,,candidate,,,aromantic; cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts; round_lab; windy_point
+sodium hyaluronate,Sodium Hyaluronate,candidate,,19,1451,,,,U,,candidate,,,aromantic; cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts; round_lab; windy_point
 sodium hyaluronate dimethylsilanol,Sodium Hyaluronate Dimethylsilanol,candidate,,0,7,,,,U,,candidate,,,cosrx; open_beauty_facts; round_lab
 sodium hydro - xide,SODIUM HYDRO - XIDE,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 sodium hydrolyzed potato starch dodecenylsuccinate,Sodium Hydrolyzed Potato Starch Dodecenylsuccinate,candidate,,0,15,,,,U,,candidate,,,open_beauty_facts
-sodium hydroxide,Sodium Hydroxide,candidate,,4,4347,EU: restricted (max (a) 5%),,,U,,candidate,,,aromantic; cosrx; lotioncrafter; open_beauty_facts; round_lab; windy_point
+sodium hydroxide,Sodium Hydroxide,candidate,,4,4358,EU: restricted (max (a) 5%),,,U,,candidate,,,aromantic; cosrx; lotioncrafter; open_beauty_facts; round_lab; windy_point
 sodium hydroxide polysorbate 80,Sodium Hydroxide Polysorbate 80,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 sodium hydroxide tetrasodium edta,SODIUM HYDROXIDE TETRASODIUM EDTA,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 sodium hydroxide water,sodium hydroxide water,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
@@ -4052,7 +4055,7 @@ sodium lau - ryl sulfoacetate,Sodium Lau - ryl Sulfoacetate,candidate,,0,2,,,,U,
 sodium laurelate,Sodium Laurelate,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 sodium laureth,SODIUM LAURETH,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 sodium laureth suifate,Sodium Laureth SuIfate,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-sodium laureth sulfate,Sodium Laureth Sulfate,candidate,,6,3183,,,,U,,candidate,,,open_beauty_facts; windy_point
+sodium laureth sulfate,Sodium Laureth Sulfate,candidate,,6,3188,,,,U,,candidate,,,open_beauty_facts; windy_point
 sodium laureth sulfate cocamidopropyl betaine,SODIUM LAURETH SULFATE COCAMIDOPROPYL BETAINE,candidate,,0,10,,,,U,,candidate,,,open_beauty_facts
 sodium laureth sulfate sodium c13-15 pareth-3 sulfate,Sodium Laureth Sulfate/Sodium C13-15 Pareth-3 Sulfate,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 sodium laureth sulfate. sodium chloride,Sodium Laureth Sulfate. Sodium Chloride,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
@@ -4060,8 +4063,8 @@ sodium laureth sulfosuccinate,Sodium Laureth Sulfosuccinate,candidate,,0,2,,,,U,
 sodium laureth sultate,Sodium Laureth Sultate,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 sodium laureth-12 sulfate,SODIUM LAURETH-12 SULFATE,candidate,,0,25,,,,U,,candidate,,,open_beauty_facts
 sodium laureth-2-sulfate,Sodium Laureth-2-Sulfate,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-sodium laurethsulfate,SODIUM LAURETHSULFATE,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
-sodium lauroamphoacetate,Sodium Lauroamphoacetate,candidate,,0,45,,,,U,,candidate,,,open_beauty_facts
+sodium laurethsulfate,SODIUM LAURETHSULFATE,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
+sodium lauroamphoacetate,Sodium Lauroamphoacetate,candidate,,0,46,,,,U,,candidate,,,open_beauty_facts
 sodium lauroyl,Sodium Lauroyl,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 sodium lauroyl aspartate,Sodium Lauroyl Aspartate,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 sodium lauroyl isethionate,Sodium Lauroyl Isethionate,candidate,,0,127,,,,U,,candidate,,,open_beauty_facts
@@ -4070,15 +4073,15 @@ sodium lauryi sulfate,Sodium Lauryi Sulfate,candidate,,0,2,,,,U,,candidate,,,ope
 sodium lauryl glycol carboxylate,Sodium Lauryl Glycol Carboxylate,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 sodium lauryl sulfate cocamidopropyl betaine,sodium lauryl sulfate cocamidopropyl betaine,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 sodium lauryl sulfate coco-betaine,SODIUM LAURYL SULFATE COCO-BETAINE,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-sodium lauryl sulfoacetate,Sodium Lauryl Sulfoacetate,candidate,,4,37,,,,U,,candidate,,,lotioncrafter; open_beauty_facts; windy_point
+sodium lauryl sulfoacetate,Sodium Lauryl Sulfoacetate,candidate,,4,39,,,,U,,candidate,,,lotioncrafter; open_beauty_facts; windy_point
 sodium laurylglucosides hydroxypropylsulfonate,Sodium Laurylglucosides Hydroxypropylsulfonate,candidate,,0,10,,,,U,,candidate,,,open_beauty_facts
 sodium luryl sulfate,Sodium luryl sulfate,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 sodium metabisulfite,Sodium Metabisulfite,candidate,,1,136,EU: restricted (max (a) 0.67% (as free SO2)); EU: permitted preservative (limits apply) (max 0.2% (as free SO2)),,,U,,candidate,,,cosrx; lotioncrafter; open_beauty_facts
 sodium metaphosphate,SODIUM METAPHOSPHATE,candidate,,0,15,,,,U,,candidate,,,cosrx; open_beauty_facts
 sodium metasilicate,Sodium Metasilicate,candidate,,0,19,,,,U,,candidate,,,open_beauty_facts
 sodium methy cocoyl taurate,sodium methy cocoyl taurate,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-sodium methyl 2-sulfolaurate,Sodium Methyl 2-Sulfolaurate,candidate,,0,27,,,,U,,candidate,,,open_beauty_facts
-sodium methyl cocoyl taurate,Sodium Methyl Cocoyl Taurate,candidate,,1,257,,,,U,,candidate,,,cosrx; open_beauty_facts; round_lab; windy_point
+sodium methyl 2-sulfolaurate,Sodium Methyl 2-Sulfolaurate,candidate,,0,28,,,,U,,candidate,,,open_beauty_facts
+sodium methyl cocoyl taurate,Sodium Methyl Cocoyl Taurate,candidate,,1,258,,,,U,,candidate,,,cosrx; open_beauty_facts; round_lab; windy_point
 sodium methyl isethionate,Sodium Methyl Isethionate,candidate,,0,9,,,,U,,candidate,,,open_beauty_facts
 sodium methyl lauroyl taurate,Sodium Methyl Lauroyl Taurate,candidate,,0,38,,,,U,,candidate,,,open_beauty_facts
 sodium methyl palmitate sulfonate,Sodium Methyl Palmitate Sulfonate,candidate,,0,14,,,,U,,candidate,,,open_beauty_facts
@@ -4108,7 +4111,7 @@ sodium phosphate monobasic,sodium phosphate monobasic,candidate,,0,2,,,,U,,candi
 sodium phosphate. permanent colour cream aqua water eau,Sodium Phosphate. PERMANENT COLOUR CREAM Aqua/Water/Eau,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 sodium phytate,Sodium Phytate,candidate,,2,281,,,,U,,candidate,,,cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts; round_lab
 sodium polyacrilate,Sodium Polyacrilate,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
-sodium polyacrylate,Sodium Polyacrylate,candidate,,1,285,,,,U,,candidate,,,cosrx; lotioncrafter; open_beauty_facts; round_lab
+sodium polyacrylate,Sodium Polyacrylate,candidate,,1,287,,,,U,,candidate,,,cosrx; lotioncrafter; open_beauty_facts; round_lab
 sodium polyacrylate starch,Sodium Polyacrylate Starch,candidate,,0,8,,,,U,,candidate,,,cosrx; open_beauty_facts
 sodium polyaspartate,Sodium Polyaspartate,candidate,,0,7,,,,U,,candidate,,,open_beauty_facts
 sodium polyitaconate,Sodium Polyitaconate,candidate,,0,6,,,,U,,candidate,,,open_beauty_facts
@@ -4141,7 +4144,7 @@ sodium tallowate,Sodium Tallowate,candidate,,0,74,,,,U,,candidate,,,open_beauty_
 sodium thiosulfate,Sodium Thiosulfate,candidate,,0,17,,,,U,,candidate,,,open_beauty_facts
 sodium tocopheryl phosphate,Sodium Tocopheryl Phosphate,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 sodium usnate,sodium usnate,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
-sodium xylenesulfonate,Sodium Xylenesulfonate,candidate,,0,336,,,,U,,candidate,,,open_beauty_facts
+sodium xylenesulfonate,Sodium Xylenesulfonate,candidate,,0,338,,,,U,,candidate,,,open_beauty_facts
 sodium xylenesulfonate cocamidopropyl betaine,SODIUM XYLENESULFONATE COCAMIDOPROPYL BETAINE,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 sodiumbenzoate,SodiumBenzoate,candidate,,0,10,,,,U,,candidate,,,open_beauty_facts
 sodiumchlorid,Sodiumchlorid,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
@@ -4205,7 +4208,7 @@ spirea ulmaria extract,Spirea ulmaria extract,candidate,,0,2,,,,U,,candidate,,,o
 spirulina maxima extract,Spirulina Maxima Extract,candidate,,0,6,,,,U,,candidate,,,open_beauty_facts
 spirulina maxima powder,Spirulina Maxima Powder,candidate,,1,1,,,,U,,candidate,,,aromantic; open_beauty_facts
 squalan,Squalan,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-squalane,Squalane,candidate,,8,418,,,,U,,candidate,,,aromantic; cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts; round_lab; windy_point
+squalane,Squalane,candidate,,8,419,,,,U,,candidate,,,aromantic; cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts; round_lab; windy_point
 squalene,Squalene,candidate,,0,77,,,,U,,candidate,,,open_beauty_facts
 starch acetate,STARCH ACETATE,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 starch hydroxypropyltrimonium chloride,Starch Hydroxypropyltrimonium Chloride,candidate,,0,30,,,,U,,candidate,,,open_beauty_facts
@@ -4230,7 +4233,7 @@ steareth-21,Steareth-21,candidate,,0,180,,,,U,,candidate,,,open_beauty_facts
 steareth-4,STEARETH-4,candidate,,0,7,,,,U,,candidate,,,open_beauty_facts
 steareth-6,STEARETH-6,candidate,,0,52,,,,U,,candidate,,,open_beauty_facts
 stearic,Stearic,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
-stearic acid,Stearic Acid,candidate,,4,1554,,,,U,,candidate,,,aromantic; cosrx; lotioncrafter; open_beauty_facts; round_lab; windy_point
+stearic acid,Stearic Acid,candidate,,4,1555,,,,U,,candidate,,,aromantic; cosrx; lotioncrafter; open_beauty_facts; round_lab; windy_point
 stearoxypropyl dimethylamine,STEAROXYPROPYL DIMETHYLAMINE,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 stearoxytrimethylsilane,stearoxytrimethylsilane,candidate,,0,6,,,,U,,candidate,,,open_beauty_facts
 stearoyl sarcosine,Stearoyl Sarcosine,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
@@ -4303,7 +4306,7 @@ tamarindus indica extract,TAMARINDUS INDICA EXTRACT,candidate,,0,4,,,,U,,candida
 tamarindus indica seed extract,Tamarindus Indica (Tamarind) Seed Extract,candidate,,1,1,,,,U,,candidate,,,formulator_sample_shop; open_beauty_facts
 tanacetum annuum flower oil,Tanacetum Annuum Flower Oil,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 tannic acid,Tannic Acid,candidate,,1,5,,,,U,,candidate,,,aromantic; open_beauty_facts
-tapioca starch,Tapioca Starch,candidate,,3,221,,,,U,,candidate,,,formulator_sample_shop; open_beauty_facts; windy_point
+tapioca starch,Tapioca Starch,candidate,,3,222,,,,U,,candidate,,,formulator_sample_shop; open_beauty_facts; windy_point
 taraxacum officinale rhizome root extract,Taraxacum Officinale (Dandelion) Rhizome/Root Extract,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
 tasmannia lanceolata fruit extract,Tasmannia lanceolata Fruit Extract,candidate,183815-52-3,1,1,,,,U,,candidate,,,native_extracts; open_beauty_facts
 tasmannia lanceolata fruit leaf extract,Tasmannia Lanceolata Fruit/Leaf Extract,candidate,,0,11,,,,U,,candidate,,,open_beauty_facts
@@ -4340,7 +4343,7 @@ tetramethyl acetyloctahydro naphthalenes,TETRAMETHYL ACETYLOCTAHYDRO NAPHTHALENE
 tetramethyl acetyloctahydro-naphthalenes,TETRAMETHYL ACETYLOCTAHYDRO-NAPHTHALENES,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 tetramethyl acetyloctahydronaphtalenes,Tetramethyl Acetyloctahydronaphtalenes,candidate,,0,7,,,,U,,candidate,,,open_beauty_facts
 tetramethyl acetyloctahydronaphtha - lenes,TETRAMETHYL ACETYLOCTAHYDRONAPHTHA - LENES,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-tetramethyl acetyloctahydronaphthalenes,Tetramethyl Acetyloctahydronaphthalenes,candidate,54464-57-2; 54464-59-4; 68155-66-8; 68155-67-9,0,531,EU: restricted,,,U,,candidate,,,open_beauty_facts
+tetramethyl acetyloctahydronaphthalenes,Tetramethyl Acetyloctahydronaphthalenes,candidate,54464-57-2; 54464-59-4; 68155-66-8; 68155-67-9,0,534,EU: restricted,,,U,,candidate,,,open_beauty_facts
 tetramethylacetyloctahydronaphthalenes,TETRAMETHYLACETYLOCTAHYDRONAPHTHALENES,candidate,,0,10,,,,U,,candidate,,,open_beauty_facts
 tetrametil acetilottaidronaftalene,tetrametil acetilottaidronaftalene,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 tetrapeptide-21,Tetrapeptide-21,candidate,,1,1,,,,U,,candidate,,,lotioncrafter; open_beauty_facts
@@ -4352,7 +4355,7 @@ tetrasodium,Tetrasodium,candidate,,0,6,,,,U,,candidate,,,open_beauty_facts
 tetrasodium edta citric acid,TETRASODIUM EDTA CITRIC ACID,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 tetrasodium etidronate,Tetrasodium Etidronate,candidate,,0,228,EU: restricted (max (a) 1.5% (as etidronic acid)),,,U,,candidate,,,open_beauty_facts
 tetrasodium glutamate,TETRASODIUM GLUTAMATE,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
-tetrasodium glutamate diacetate,Tetrasodium Glutamate Diacetate,candidate,,0,605,,,,U,,candidate,,,open_beauty_facts
+tetrasodium glutamate diacetate,Tetrasodium Glutamate Diacetate,candidate,,0,610,,,,U,,candidate,,,open_beauty_facts
 tetrasodium glutamate diacetate. plant derived,Tetrasodium Glutamate Diacetate. * Plant Derived,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 tetrasodium gutamate diacetate,Tetrasodium Gutamate Diacetate,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 tetrasodium pyrophosphate pirofosfato tetrasodio,TETRASODIUM PYROPHOSPHATE/ PIROFOSFATO TETRASODIO,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
@@ -4361,7 +4364,7 @@ tetrasodiumetidronate,TETRASODIUMETIDRONATE,candidate,,0,4,,,,U,,candidate,,,ope
 theobroma cacao,Theobroma Cacao,candidate,,0,7,,,,U,,candidate,,,open_beauty_facts
 theobroma cacao butter cocoa seed butter,THEOBROMA CACAO BUTTER / COCOA SEED BUTTER,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 theobroma cacao extract,Theobroma Cacao (Cocoa) Extract,candidate,84649-99-0,2,32,,,,U,,candidate,,,cosrx; formulator_sample_shop; native_extracts; open_beauty_facts
-theobroma cacao seed butter,Theobroma Cacao (Cocoa) Seed Butter,candidate,,10,347,,,,U,,candidate,,,aromantic; formulator_sample_shop; lotioncrafter; open_beauty_facts; windy_point
+theobroma cacao seed butter,Theobroma Cacao (Cocoa) Seed Butter,candidate,,10,348,,,,U,,candidate,,,aromantic; formulator_sample_shop; lotioncrafter; open_beauty_facts; windy_point
 theobroma cacao seed butter butyrospermum parkii butter,theobroma cacao (cocoa) seed butter butyrospermum parkii (shea) butter,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 theobroma cacao seed butter theobroma cacao seed butter,Theobroma Cacao Seed Butter/Theobroma Cacao (Cocoa) Seed Butter,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 theobroma cacao seed extract,Theobroma Cacao (Cocoa) Seed Extract,candidate,,0,15,,,,U,,candidate,,,cosrx; open_beauty_facts; round_lab
@@ -4393,11 +4396,11 @@ tocoferol,Tocoferol,candidate,,0,6,,,,U,,candidate,,,open_beauty_facts
 tocophenol,tocophenol,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 tocophenyl acetate,Tocophenyl Acetate,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 tocopheral,Tocopheral,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-tocopherol,Tocopherol,candidate,,38,4179,,,,U,,candidate,,,aromantic; cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts; round_lab; windy_point
+tocopherol,Tocopherol,candidate,,38,4189,,,,U,,candidate,,,aromantic; cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts; round_lab; windy_point
 tocopherol ascorbyl palmitate,TOCOPHEROL ASCORBYL PALMITATE,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 tocopherol. ingredients issus de l agriculture biologique,Tocopherol. * ingrédients issus de l'agriculture biologique,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 tocopherols,tocopherols,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
-tocopheryl acetate,Tocopheryl Acetate,candidate,,14,2790,,,,U,,candidate,,,aromantic; cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts; round_lab
+tocopheryl acetate,Tocopheryl Acetate,candidate,,14,2794,,,,U,,candidate,,,aromantic; cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts; round_lab
 "toluene-2,5-diamine","TOLUENE-2,5-DIAMINE",candidate,615-50-9; 95-70-5,0,49,EU: restricted,,,U,,candidate,,,open_beauty_facts
 "toluene-2,5-diamine sulfate","Toluene-2,5-Diamine Sulfate",candidate,,0,47,EU: restricted,,,U,,candidate,,,open_beauty_facts
 tomsofmaine,tomsofmaine,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
@@ -4418,18 +4421,18 @@ tribenzoin,Tribenzoin,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 triceteareth-4 phosphate,Triceteareth-4 Phosphate,candidate,,0,9,,,,U,,candidate,,,open_beauty_facts
 trichilia emetica seed butter,Trichilia Emetica (Mafura) Seed Butter,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 triclocarban,Triclocarban,candidate,101-20-2,0,3,"EU: restricted (max 1.5%); EU: permitted preservative (limits apply) (max 0,2 %)",,,U,,candidate,,,open_beauty_facts
-trideceth-10,Trideceth-10,candidate,,0,228,,,,U,,candidate,,,cosrx; open_beauty_facts
+trideceth-10,Trideceth-10,candidate,,0,229,,,,U,,candidate,,,cosrx; open_beauty_facts
 trideceth-12,Trideceth-12,candidate,,0,110,,,,U,,candidate,,,open_beauty_facts
 trideceth-2 carboxamide mea,TRIDECETH-2 CARBOXAMIDE MEA,candidate,,0,57,,,,U,,candidate,,,open_beauty_facts
 trideceth-5,Trideceth-5,candidate,,0,27,,,,U,,candidate,,,open_beauty_facts
-trideceth-6,TRIDECETH-6,candidate,,1,188,,,,U,,candidate,,,lotioncrafter; open_beauty_facts; round_lab
+trideceth-6,TRIDECETH-6,candidate,,1,189,,,,U,,candidate,,,lotioncrafter; open_beauty_facts; round_lab
 trideceth-7,Trideceth-7,candidate,,0,26,,,,U,,candidate,,,open_beauty_facts
 tridecyl salicylate,TRIDECYL SALICYLATE,candidate,,0,6,,,,U,,candidate,,,open_beauty_facts
 triethanolamine,Triethanolamine,candidate,,2,856,,,,U,,candidate,,,lotioncrafter; open_beauty_facts
 triethil citrate,TRIETHIL CITRATE,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 triethyl citrate,Triethyl Citrate,candidate,,2,431,,,,U,,candidate,,,aromantic; cosrx; formulator_sample_shop; open_beauty_facts
 triethyl citrate parfum,Triethyl citrate Parfum,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-triethylene glycol,Triethylene Glycol,candidate,,0,119,,,,U,,candidate,,,open_beauty_facts
+triethylene glycol,Triethylene Glycol,candidate,,0,121,,,,U,,candidate,,,open_beauty_facts
 trifolium pratense flower extract,Trifolium Pratense (Clover) Flower Extract,candidate,,0,12,,,,U,,candidate,,,open_beauty_facts
 trigliceride caprilico caprico,Trigliceride Caprilico/Caprico,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
 triglyceride,Triglyceride,candidate,,0,13,,,,U,,candidate,,,open_beauty_facts
@@ -4461,6 +4464,7 @@ tripotassium edta,tripotassium EDTA,candidate,,0,2,,,,U,,candidate,,,open_beauty
 tris citrate,Tris(Tetramethylhydroxypiperidinol) Citrate,candidate,,0,41,,,,U,,candidate,,,open_beauty_facts
 tris phosphite,TRIS(DI-T-BUTYL)PHOSPHITE,candidate,,0,16,,,,U,,candidate,,,open_beauty_facts
 tris-bht mesitylene,TRIS-BHT MESITYLENE,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
+trisodium,Trisodium,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 trisodium dicarboxymethyl alaninate,Trisodium Dicarboxymethyl Alaninate,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 trisodium phosphate,Trisodium Phosphate,candidate,,0,151,,,,U,,candidate,,,open_beauty_facts
 trisodium sulfosuccinate,trisodium sulfosuccinate,candidate,,0,8,,,,U,,candidate,,,open_beauty_facts
@@ -4484,7 +4488,7 @@ turmeric root extract,Turmeric Root Extract (Curcuma Longa Root),candidate,,0,2,
 tussilago farfara flower extract,Tussilago Farfara (Coltsfoot) Flower Extract,candidate,84625-50-3,1,4,,,,U,,candidate,,,native_extracts; open_beauty_facts
 typically bloom in early summer,typically bloom in early summer,candidate,,1,0,,,,U,,candidate,,,formulator_sample_shop
 tyrosine,tyrosine,candidate,,0,16,,,,U,,candidate,,,cosrx; open_beauty_facts
-ubiquinone,Ubiquinone,candidate,,5,127,,,,U,,candidate,,,aromantic; formulator_sample_shop; lotioncrafter; open_beauty_facts
+ubiquinone,Ubiquinone,candidate,,5,128,,,,U,,candidate,,,aromantic; formulator_sample_shop; lotioncrafter; open_beauty_facts
 uimonene,Uimonene,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 uk www,uk www,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 ulmus davidiana root extract,Ulmus Davidiana Root Extract,candidate,,0,12,,,,U,,candidate,,,cosrx; open_beauty_facts; round_lab
@@ -4500,7 +4504,7 @@ undecylenamidopropyl betaine,Undecylenamidopropyl Betaine,candidate,,0,9,,,,U,,c
 undecylenoyl phenylalanine,Undecylenoyl Phenylalanine,candidate,,1,4,,,,U,,candidate,,,lotioncrafter; open_beauty_facts
 urea,Urea,candidate,57-13-6,4,377,CA: restricted,,,U,,candidate,,,aromantic; formulator_sample_shop; lotioncrafter; open_beauty_facts
 urtica dioica extract,Urtica Dioica (Nettle) Extract,candidate,,0,56,,,,U,,candidate,,,open_beauty_facts
-urtica dioica leaf extract,Urtica Dioica (Nettle) Leaf Extract,candidate,84012-40-8,2,35,,,,U,,candidate,,,formulator_sample_shop; native_extracts; open_beauty_facts
+urtica dioica leaf extract,Urtica Dioica (Nettle) Leaf Extract,candidate,84012-40-8,2,36,,,,U,,candidate,,,formulator_sample_shop; native_extracts; open_beauty_facts
 urtica dioica root extract,URTICA DIOICA (NETTLE) ROOT EXTRACT (URTICA DIOICA ROOT EXTRACT),candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 urtica urens leaf extract,Urtica Urens Leaf Extract,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 usage regulier,usage régulier,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
@@ -4553,12 +4557,12 @@ vitamine c,+ Vitamine C,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 vitex agnus-castus fruit extract,Vitex Agnus-Castus Fruit Extract,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 vitis vinifera bud extract,Vitis Vinifera Bud Extract (Extrait de bourgeon de vigne),candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 vitis vinifera fruit cell extract,Vitis Vinifera (Grape) Fruit Cell Extract,candidate,,1,4,,,,U,,candidate,,,formulator_sample_shop; open_beauty_facts
-vitis vinifera fruit extract,Vitis Vinifera (Grape) Fruit Extract,candidate,84929-27-1 / 85594-37-2,1,20,,,,U,,candidate,,,native_extracts; open_beauty_facts
+vitis vinifera fruit extract,Vitis Vinifera (Grape) Fruit Extract,candidate,84929-27-1 / 85594-37-2,1,21,,,,U,,candidate,,,native_extracts; open_beauty_facts
 vitis vinifera fruit meristem cell culture,Vitis Vinifera Fruit Meristem Cell Culture,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 vitis vinifera fruit water,VITIS VINIFERA (GRAPE) FRUIT WATER,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 vitis vinifera fruit water grape fruit water,VITIS VINIFERA FRUIT WATER / GRAPE FRUIT WATER,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 vitis vinifera oil,Vitis Vinifera (Grape Seed) Oil,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
-vitis vinifera seed extract,Vitis Vinifera Seed Extract,candidate,84929-27-1 / 85594-37-2,2,22,,,,U,,candidate,,,formulator_sample_shop; native_extracts; open_beauty_facts
+vitis vinifera seed extract,Vitis Vinifera Seed Extract,candidate,84929-27-1 / 85594-37-2,2,23,,,,U,,candidate,,,formulator_sample_shop; native_extracts; open_beauty_facts
 vitis vinifera seed oil,Vitis Vinifera Seed Oil,candidate,85594-37-2 / 84929-27-1 / 8024-22-4,4,239,,,,U,,candidate,,,aromantic; cosrx; native_extracts; open_beauty_facts; round_lab
 vitis vinifera seed oil grape seed oil,VITIS VINIFERA SEED OIL / GRAPE SEED OIL,candidate,,0,13,,,,U,,candidate,,,open_beauty_facts
 vitis vinifera skin extract,Vitis Vinifera Skin Extract,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
@@ -4574,7 +4578,7 @@ vp va copolymer,VP/VA Copolymer,candidate,,0,100,,,,U,,candidate,,,open_beauty_f
 vpieicosene copolymer,VPIEicosene Copolymer,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 walnut shell,Walnut Shell,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 wasser,Wasser,candidate,,0,21,,,,U,,candidate,,,open_beauty_facts
-water,Aqua,candidate,,319,15540,,,,U,,candidate,,,aromantic; cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts; round_lab; windy_point
+water,Aqua,candidate,,318,15560,,,,U,,candidate,,,aromantic; cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts; round_lab; windy_point
 water . glycerin,Water (Aqua) (Eau). Glycerin,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 wateraquaeau,WATERAQUAEAU,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 watet aqua eau,Watet / Aqua / Eau,candidate,,0,2,,,,U,,candidate,,,cosrx
@@ -4596,7 +4600,7 @@ woodmead,woodmead,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 xantan gum,Xantan Gum,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 xanthaangom,xanthaangom,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 xantham gum,Xantham Gum,candidate,,0,26,,,,U,,candidate,,,open_beauty_facts
-xanthan gum,Xanthan Gum,candidate,,27,3300,,,,U,,candidate,,,aromantic; cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts; round_lab; windy_point
+xanthan gum,Xanthan Gum,candidate,,27,3303,,,,U,,candidate,,,aromantic; cosrx; formulator_sample_shop; lotioncrafter; open_beauty_facts; round_lab; windy_point
 xanthan gum parfum,Xanthan Gum Parfum,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 xanthan gum sodium benzoate,XANTHAN GUM SODIUM BENZOATE,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 xanthan gum sodium fluoride,XANTHAN GUM SODIUM FLUORIDE,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
@@ -4626,7 +4630,7 @@ zea mays,Zea Mays (Corn Starch),candidate,,0,3,,,,U,,candidate,,,open_beauty_fac
 zea mays germ oil,ZEA MAYS GERM OIL,candidate,,0,8,,,,U,,candidate,,,open_beauty_facts
 zea mays oil,Zea Mays Oil,candidate,,0,40,,,,U,,candidate,,,open_beauty_facts
 zea mays oil corn oil,zea mays oil/corn oil,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-zea mays starch,Zea Mays (Corn) Starch,candidate,,2,223,,,,U,,candidate,,,lotioncrafter; open_beauty_facts; round_lab; windy_point
+zea mays starch,Zea Mays (Corn) Starch,candidate,,2,224,,,,U,,candidate,,,lotioncrafter; open_beauty_facts; round_lab; windy_point
 zea mays starch quot,zea mays (corn) starch&quot,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 zinc,Zinc,candidate,,0,11,,,,U,,candidate,,,open_beauty_facts
 zinc acetate,Zinc Acetate,candidate,,0,4,EU: restricted (max 1% (as zinc)),,,U,,candidate,,,open_beauty_facts

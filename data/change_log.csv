@@ -22932,3 +22932,53 @@ date,run_id,source_id,table,record_id,name,change,fields,details
 2026-12-02,20261202T065627Z,cosrx,products,cosrx:cosrx-pdrn-exosome-skinplaning-glaze-mask,COSRX PDRN EXOSOME Skinplaning Glaze Mask,changed,in_stock,in_stock: true -> false
 2026-12-02,20261202T065627Z,cosrx,products,cosrx:balancium-comfort-ceramide-cream,Balancium Comfort Ceramide Cream,changed,in_stock,in_stock: true -> false
 2026-12-02,20261202T065627Z,cosrx,products,cosrx:low-ph-goodnight-soft-peeling-gel,Low pH Goodnight Soft Peeling Gel,changed,in_stock,in_stock: true -> false
+2026-12-03,20261203T113826Z,lotioncrafter,raw_materials,lotioncrafter:xylishine™c,Xylishine™ C,added,,
+2026-12-03,20261203T113826Z,lotioncrafter,raw_materials,lotioncrafter:ethoxydiglycol,Ethoxydiglycol,changed,in_stock,in_stock: true -> false
+2026-12-03,20261203T113826Z,lotioncrafter,raw_materials,lotioncrafter:cromollient-sce,Cromollient™ SCE,changed,in_stock,in_stock: true -> false
+2026-12-03,20261203T113826Z,lotioncrafter,raw_materials,lotioncrafter:sepimax-zen,Sepimax Zen™,changed,description,description: CAS# 111286-86-3 Sepimax™ Zen  is a pre-neutralized polymer that can create t... -> CAS# 111286-86-3 Sepimax™ Zen  is an anionic emulsifier and pre-neutralized p...
+2026-12-03,20261203T113826Z,lotioncrafter,raw_materials,lotioncrafter:lotionpro-165,Lotionpro™ 165,changed,description,"description: CAS No. 123-94-4; 11099-07-3; 31566-31-1; 85666-92-8, 9004-99-3 Lotionpro™ 16... -> CAS No. 123-94-4, 9004-99-3 Lotionpro™ 165  is a self-emulsifying, acid-stabl..."
+2026-12-03,20261203T113826Z,lotioncrafter,raw_materials,lotioncrafter:lcpeptide-hyaboost™,LCPeptide HyaBoost™,removed,,
+2026-12-03,20261203T113826Z,windy_point,raw_materials,windy_point:hydrolyzed-rice-protein,Hydrolyzed Rice Protein,changed,in_stock,in_stock: false -> true
+2026-12-03,20261203T113826Z,aromantic,raw_materials,aromantic:ecosilk-mb,EcoSilk MB,changed,in_stock,in_stock: false -> true
+2026-12-03,20261203T113826Z,aromantic,raw_materials,aromantic:beta-t,Beta T,changed,in_stock,in_stock: false -> true
+2026-12-03,20261203T113826Z,aromantic,raw_materials,aromantic:preservative-eco,Preservative Eco,changed,in_stock,in_stock: false -> true
+2026-12-03,20261203T113826Z,aromantic,raw_materials,aromantic:organic-virgin-coconut-oil,Organic Virgin Coconut Oil,changed,in_stock,in_stock: false -> true
+2026-12-03,20261203T113826Z,aromantic,raw_materials,aromantic:shea-butter-oil,Shea Butter Oil,changed,in_stock,in_stock: true -> false
+2026-12-03,20261203T113826Z,aromantic,raw_materials,aromantic:organic-jojoba-oil,Organic Jojoba Oil,changed,in_stock,in_stock: false -> true
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:0010181035210,Coconut Oil Formula Bonding Conditioning Masque,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:0074469512374,Joifull Volumizing Shampoo,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:0074469524001,Youth Lock Shampoo,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:0087327031993,Lait De Coco Fresh Body Mist,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:0196633797599,Ultra Soft Diapers,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:0605923730388,Exfoliating Face Wash Sandalwood,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:0646670547102,Epsom Salt Muscle Soak,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:0687735301505,Dream Big Lash Extending 7 in 1 Mascara,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:0697029996522,Healthy Gums Dentist Formulated Toothpaste,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:0711535513308,Coconut Lemongrass Body Wash,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:0810027432605,Organic Lip Balm,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:0814591012409,Advanced Climate Control Anti-Frizz Defrizzing Shampoo,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:0885418012544,Follicle Strengthening Shampoo,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:0955650000002,Curl Enhancing Conditioner,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:3450601046797,(unnamed),added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:3600524075743,Loreal Men Expert,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:3612624849292,Elseve Glcolic Gloss Shine Sealing Conditioner,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:3660005145334,Bretagne France e50 ml,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:4005808729982,Desodorante invisible Black & White Men antitranspirante,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:4005900386588,Black & White,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:4006000012773,BODY lotion DERMALOG OOTHING & MOISTURIZING DUAL SERUM,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:4006000086057,Loción Corporal Reafirmante,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:5710404914241,Conditioner Soft & Shine,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:6978634885963,Whitening and Stain-Removing Toothpaste,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:8002410011456,DermaZero,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:8480000469496,Bifasico waterproof facial clean,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:8700216208581,Citrus Fresh Shampoo,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:8700216900454,Aussome Volume Shampoo,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:8719325558425,Wasmiddel vanilla & cotton navulling,changed,"ingredient_count, ingredients, ingredients_text, name, size","ingredient_count: 6 -> 5; ingredients_text: , 5-15% niet anionogene oppervlakteactieve stoffen, &lt;5% anionogene oppervl... -> 5-15% niet ionogene oppervlakteactieve stoffen, 5-15% anionogene oppervlaktea...; name: Marcel's Green Soap Wasmiddel vanilla & cotton navulling -> Wasmiddel vanilla & cotton navulling"
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:8800241502347,Collagen Sheet Mask,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:8901088150095,Advanced Gold Coconut Hair Oil,changed,name,name: Parachute Advansed Gold Coconut Hair Oil -> Advanced Gold Coconut Hair Oil
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:8904386104920,Fantasy Face Palette,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:8904409755054,Oil Control Primer,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:8904409758369,Glaze Days Lip Tint,added,,
+2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:8936089078284,Chae Woo Dam Scalp Nourishing Shampoo,added,,
+2026-12-03,20261203T113826Z,cosrx,products,cosrx:advanced-snail-96-mucin-power-essence,Advanced Snail 96 Mucin Power Essence,changed,"price_max, sizes",price_max: 25 -> 14; sizes: 3.38 fl.oz / 100mL; 1.69 fl. oz / 50ml; 1.01 fl.oz / 30mL -> 1.69 fl. oz / 50ml; 1.01 fl.oz / 30mL
+2026-12-03,20261203T113826Z,cosrx,products,cosrx:cosrx-skin-barrier-moisturizing-body-cream,COSRX Skin Barrier Moisturizing Body Cream,changed,in_stock,in_stock: false -> true
