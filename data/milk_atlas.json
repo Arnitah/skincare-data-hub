@@ -1,7 +1,7 @@
 {
  "title": "Beauty Intelligence — Milk Ingredient Atlas",
  "imported_from": "beauty_intelligence_stage_8_52B_global_milk_inventory_v1_1.html (Nitah, research review 2026-10-20)",
- "generated": "2026-12-03",
+ "generated": "2026-12-04",
  "records": [
   {
    "atlas_id": "MILK-001",
@@ -855,7 +855,7 @@
     "products_related": 95,
     "raw_materials_exact": 1,
     "raw_materials_related": 4,
-    "new_matches_today": 1,
+    "new_matches_today": 0,
     "by_source": {
      "open_beauty_facts": 104
     },
@@ -1029,7 +1029,7 @@
     "products_related": 344,
     "raw_materials_exact": 0,
     "raw_materials_related": 10,
-    "new_matches_today": 2,
+    "new_matches_today": 0,
     "by_source": {
      "open_beauty_facts": 343,
      "round_lab": 3,
@@ -1181,7 +1181,7 @@
     "products_related": 146,
     "raw_materials_exact": 0,
     "raw_materials_related": 11,
-    "new_matches_today": 2,
+    "new_matches_today": 0,
     "by_source": {
      "open_beauty_facts": 143,
      "cosrx": 6
@@ -1322,7 +1322,7 @@
     "products_related": 287,
     "raw_materials_exact": 0,
     "raw_materials_related": 18,
-    "new_matches_today": 1,
+    "new_matches_today": 0,
     "by_source": {
      "open_beauty_facts": 286,
      "round_lab": 1
@@ -2461,17 +2461,17 @@
    "research_review_date": "2026-10-20",
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
-    "products_exact": 1432,
+    "products_exact": 1433,
     "products_related": 0,
     "raw_materials_exact": 7,
     "raw_materials_related": 0,
-    "new_matches_today": 5,
+    "new_matches_today": 1,
     "by_source": {
-     "open_beauty_facts": 1427,
+     "open_beauty_facts": 1428,
      "cosrx": 5
     },
     "by_category_group": {
-     "other": 500,
+     "other": 501,
      "hair": 359,
      "body": 293,
      "face": 143,
@@ -2483,7 +2483,7 @@
      "baby": 13
     },
     "top_countries_sold": {
-     "france": 373,
+     "france": 374,
      "germany": 316,
      "united states": 108,
      "spain": 86,

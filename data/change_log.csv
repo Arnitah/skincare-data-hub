@@ -22982,3 +22982,51 @@ date,run_id,source_id,table,record_id,name,change,fields,details
 2026-12-03,20261203T113826Z,open_beauty_facts,products,open_beauty_facts:8936089078284,Chae Woo Dam Scalp Nourishing Shampoo,added,,
 2026-12-03,20261203T113826Z,cosrx,products,cosrx:advanced-snail-96-mucin-power-essence,Advanced Snail 96 Mucin Power Essence,changed,"price_max, sizes",price_max: 25 -> 14; sizes: 3.38 fl.oz / 100mL; 1.69 fl. oz / 50ml; 1.01 fl.oz / 30mL -> 1.69 fl. oz / 50ml; 1.01 fl.oz / 30mL
 2026-12-03,20261203T113826Z,cosrx,products,cosrx:cosrx-skin-barrier-moisturizing-body-cream,COSRX Skin Barrier Moisturizing Body Cream,changed,in_stock,in_stock: false -> true
+2026-12-04,20261204T180008Z,lotioncrafter,raw_materials,lotioncrafter:xylishine™c,Xylishine™ C,changed,"price_max, sizes",price_max: 420.75 -> 445.75; sizes: 2 oz - $10.95; 4 oz - $17.55; 8 oz - $31.45; 1 lb - $56.95; 8 lbs - $420.75 -> 2 oz - $10.95; 5 oz - $19.65; 10 oz - $34.45; 20 oz - $63.95; 10 lbs - $445.75
+2026-12-04,20261204T180008Z,lotioncrafter,raw_materials,lotioncrafter:sodium-benzoate,Sodium Benzoate,changed,"description, price_max, price_min",description: CAS No.:  532-32-1 Sodium Benzoate is the inactive salt of benzoic acid. It i... -> Our current lot of Sodium Benzoate has a retest date of 05/22/2027. Price has...; price_max: 38.95 -> 35.05; price_min: 4.85 -> 4.36
+2026-12-04,20261204T180008Z,lotioncrafter,raw_materials,lotioncrafter:emulthix,EmulThix™,changed,"price_max, price_min, sizes",price_max: 499.5 -> 586.75; price_min: 20.65 -> 23; sizes: 4.5 oz - $20.65; 9 oz -$36.35; 18 oz - $68.75; 9 lb - $499.50 -> 4.5 oz - $23.00; 9 oz -$40.90; 18 oz - $76.42; 9 lb - $586.75
+2026-12-04,20261204T180008Z,lotioncrafter,raw_materials,lotioncrafter:fision-activebright,Fision® ActiveBright,changed,"price_max, price_min, sizes",price_max: 136.95 -> 142.95; price_min: 7.85 -> 8.85; sizes: 15g (0.52 oz) - $7.85; 30g (1.05 oz) - $13.95; 60g (2.11 oz) - $23.85; 120g (... -> 15g (0.52 oz) - $8.85; 30g (1.05 oz) - $13.95; 60g (2.11 oz) - $23.85; 120g (...
+2026-12-04,20261204T180008Z,formulator_sample_shop,raw_materials,formulator_sample_shop:fss-hydrolyzed-wheat-protein-pps-drk,FSS Hydrolyzed Wheat Protein PPS DRK,added,,
+2026-12-04,20261204T180008Z,formulator_sample_shop,raw_materials,formulator_sample_shop:fss-bamboo-charcoal-powder,FSS BAMBOO CHARCOAL POWDER,changed,in_stock,in_stock: true -> false
+2026-12-04,20261204T180008Z,formulator_sample_shop,raw_materials,formulator_sample_shop:lip-balm-base-for-sticks,Lip Balm Base for Sticks,changed,"category, price_max, price_min",category:  -> Raw Material; price_max: 331.94 -> 422; price_min: 6.94 -> 8.75
+2026-12-04,20261204T180008Z,windy_point,raw_materials,windy_point:fision-hydratress,Fision® HydraTress,changed,in_stock,in_stock: false -> true
+2026-12-04,20261204T180008Z,windy_point,raw_materials,windy_point:sodium-coco-sulfate-powder,Sodium Coco Sulfate Powder,changed,description,"description: Description Details Documents  Sodium Coco Sulfate is a non-irritating, gentl... -> Description Details Documents Sodium Coco Sulfate is a non-irritating, gentle..."
+2026-12-04,20261204T180008Z,windy_point,raw_materials,windy_point:kokum-butter-1,Kokum Butter,changed,"price_max, price_min",price_max: 77.25 -> 99.5; price_min: 6.95 -> 9.25
+2026-12-04,20261204T180008Z,aromantic,raw_materials,aromantic:evening-primrose-seed-co2-extract,Evening Primrose Seed CO2 Extract,changed,in_stock,in_stock: false -> true
+2026-12-04,20261204T180008Z,aromantic,raw_materials,aromantic:saccharide-isomerate-plus,Saccharide Isomerate Plus,changed,in_stock,in_stock: true -> false
+2026-12-04,20261204T180008Z,aromantic,raw_materials,aromantic:emulsifier-m,Montanov™ 202 (Emulsifier M),changed,in_stock,in_stock: true -> false
+2026-12-04,20261204T180008Z,aromantic,raw_materials,aromantic:carrot-co2-extract-organic,Organic Carrot CO2 Extract,changed,in_stock,in_stock: false -> true
+2026-12-04,20261204T180008Z,aromantic,raw_materials,aromantic:organic-camellia-seed-oil,Organic Camellia Seed Oil,changed,in_stock,in_stock: false -> true
+2026-12-04,20261204T180008Z,aromantic,raw_materials,aromantic:calendula-co2-extract-organic,Organic Calendula CO2 Extract,changed,in_stock,in_stock: true -> false
+2026-12-04,20261204T180008Z,aromantic,raw_materials,aromantic:organic-apricot-kernel-oil,Organic Apricot Kernel Oil,changed,in_stock,in_stock: true -> false
+2026-12-04,20261204T180008Z,aromantic,raw_materials,aromantic:vegetal,Montanov™ 68 MB (Vegetal),changed,in_stock,in_stock: true -> false
+2026-12-04,20261204T180008Z,aromantic,raw_materials,aromantic:enzymatic-peeling-face-mask,Enzymatic Peeling Face Mask,changed,in_stock,in_stock: true -> false
+2026-12-04,20261204T180008Z,aromantic,raw_materials,aromantic:organic-rose-hydrolat,Organic Rose Hydrolat,changed,in_stock,in_stock: true -> false
+2026-12-04,20261204T180008Z,aromantic,raw_materials,aromantic:emulsifying-wax-btms-25,Emulsifying Wax (BTMS 25),changed,in_stock,in_stock: false -> true
+2026-12-04,20261204T180008Z,aromantic,raw_materials,aromantic:rosehip-seed-co2-extract-organic,Organic Rosehip Seed CO2 Extract,changed,in_stock,in_stock: false -> true
+2026-12-04,20261204T180008Z,aromantic,raw_materials,aromantic:organic-rice-bran-oil-co2-extract,Organic Rice Bran Oil CO2 Extract,changed,in_stock,in_stock: true -> false
+2026-12-04,20261204T180008Z,aromantic,raw_materials,aromantic:organic-bulgarian-lavender-essential-oil,Organic Bulgarian Lavender Essential Oil,changed,in_stock,in_stock: false -> true
+2026-12-04,20261204T180008Z,aromantic,raw_materials,aromantic:organic-jojoba-oil,Organic Jojoba Oil,changed,in_stock,in_stock: true -> false
+2026-12-04,20261204T180008Z,open_beauty_facts,products,open_beauty_facts:0010181048180,Cocoa Butter Formula Tahitian Vanilla Daily Body Lotion,added,,
+2026-12-04,20261204T180008Z,open_beauty_facts,products,open_beauty_facts:0030772286166,Peppermint Patty Body Wash,added,,
+2026-12-04,20261204T180008Z,open_beauty_facts,products,open_beauty_facts:0035000764416,Watermelon Burst Toothpaste,changed,"ingredients, ingredients_text, name","ingredients_text: sorbitol, water, glycerin, hydrated silica, peg-12, sodium lauryl sulfate, te... -> Sorbitol, Water, Glycerin, Hydrated Silica, PEG-12, Sodium Lauryl Sulfate, Te...; name: toothpaste -> Watermelon Burst Toothpaste"
+2026-12-04,20261204T180008Z,open_beauty_facts,products,open_beauty_facts:0075610834901,Hair Food,added,,
+2026-12-04,20261204T180008Z,open_beauty_facts,products,open_beauty_facts:0840472900626,Color Balancing Purple Shampoo,added,,
+2026-12-04,20261204T180008Z,open_beauty_facts,products,open_beauty_facts:0854323007402,(unnamed),added,,
+2026-12-04,20261204T180008Z,open_beauty_facts,products,open_beauty_facts:20829100,Sensitive Flushable Moist Toilet Tissues,added,,
+2026-12-04,20261204T180008Z,open_beauty_facts,products,open_beauty_facts:3474637363796,Metal Detox,added,,
+2026-12-04,20261204T180008Z,open_beauty_facts,products,open_beauty_facts:3574661867991,Baby Honey Soap,added,,
+2026-12-04,20261204T180008Z,open_beauty_facts,products,open_beauty_facts:4005900925046,Radiant and Beauty Even Glow,added,,
+2026-12-04,20261204T180008Z,open_beauty_facts,products,open_beauty_facts:4987176234391,Hair Science Silky Smooth Shampoo,added,,
+2026-12-04,20261204T180008Z,open_beauty_facts,products,open_beauty_facts:5055193551230,sunset whip Tropical Hand Cream,added,,
+2026-12-04,20261204T180008Z,open_beauty_facts,products,open_beauty_facts:6154000107017,Air Freshener Tangerine,added,,
+2026-12-04,20261204T180008Z,open_beauty_facts,products,open_beauty_facts:8000903826518,Detergente Intimo Lenitivo,added,,
+2026-12-04,20261204T180008Z,open_beauty_facts,products,open_beauty_facts:8006540882351,3D White Advanced,changed,"ingredient_count, ingredients, ingredients_text, name","ingredient_count: 26 -> 23; ingredients_text: Glycerin, Hydrated Silica, Sodium Hexametaphosphate, Aqua, PEG-6, Aroma, Tris... -> Glycerin, Hydrated Silica, Sodium Hexametaphosphate, Aqua, PEG-6, Aroma, Tris...; name: Oral-B 3D White luxe perfection tandpasta -> 3D White Advanced"
+2026-12-04,20261204T180008Z,open_beauty_facts,products,open_beauty_facts:8470002082786,Skinprotect Gel Crema Corporal y Facial,added,,
+2026-12-04,20261204T180008Z,open_beauty_facts,products,open_beauty_facts:8691190115043,Silky Touch Compact Powder,added,,
+2026-12-04,20261204T180008Z,open_beauty_facts,products,open_beauty_facts:8720181810930,Cocoa Radiant Body Gel Oil,added,,
+2026-12-04,20261204T180008Z,open_beauty_facts,products,open_beauty_facts:8720181866012,Advanced Care Anti-Stress,added,,
+2026-12-04,20261204T180008Z,open_beauty_facts,products,open_beauty_facts:8721008228860,Universeel wasmiddel 0% parfum,added,,
+2026-12-04,20261204T180008Z,open_beauty_facts,products,open_beauty_facts:8901030545313,Healthy Bright Sun Protect Lotion,added,,
+2026-12-04,20261204T180008Z,open_beauty_facts,products,open_beauty_facts:8901287100013,Sandal Soap,changed,"category, ingredients_text, name, tags","category: Bar soaps -> Soaps; ingredients_text: Sodium Palmate, Sodium Palm Kernelate, Aqua, Titanium Dioxide, Tetrasodium ED... -> Sodium Palmate, Sodium Palm Kernelate, Aqua, Titanium Dioxide, Tetrasodium ED...; name: Mysore Sandal Soap -> Sandal Soap; tags: hygiene; soaps; bar soaps -> bar soaps; soaps"
+2026-12-04,20261204T180008Z,open_beauty_facts,products,open_beauty_facts:8906090492904,Ace of Face Foundation Stick,added,,
