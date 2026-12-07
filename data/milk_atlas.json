@@ -1,7 +1,7 @@
 {
  "title": "Beauty Intelligence — Milk Ingredient Atlas",
  "imported_from": "beauty_intelligence_stage_8_52B_global_milk_inventory_v1_1.html (Nitah, research review 2026-10-20)",
- "generated": "2026-12-06",
+ "generated": "2026-12-07",
  "records": [
   {
    "atlas_id": "MILK-001",
@@ -199,7 +199,7 @@
     "products_related": 0,
     "raw_materials_exact": 4,
     "raw_materials_related": 0,
-    "new_matches_today": 1,
+    "new_matches_today": 0,
     "by_source": {
      "open_beauty_facts": 34
     },
@@ -851,24 +851,33 @@
    "research_review_date": "2026-10-20",
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
-    "products_exact": 9,
+    "products_exact": 10,
     "products_related": 97,
     "raw_materials_exact": 1,
     "raw_materials_related": 4,
     "new_matches_today": 1,
     "by_source": {
-     "open_beauty_facts": 106
+     "open_beauty_facts": 107
     },
     "by_category_group": {
      "hair": 6,
-     "body": 3
+     "body": 4
     },
     "top_countries_sold": {
-     "india": 7,
+     "india": 8,
      "united states": 1,
      "germany": 1
     },
     "example_products": [
+     {
+      "brand": "",
+      "name": "Body Milk",
+      "source_id": "open_beauty_facts",
+      "matched_ingredient": "Coconut Milk",
+      "ingredient_position": 3,
+      "ingredient_count": 21,
+      "url": "https://world.openbeautyfacts.org/product/6161104340127"
+     },
      {
       "brand": "",
       "name": "Dr. Squatch Fresh Falls",
@@ -1025,25 +1034,25 @@
    "research_review_date": "2026-10-20",
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
-    "products_exact": 4,
-    "products_related": 345,
+    "products_exact": 5,
+    "products_related": 347,
     "raw_materials_exact": 0,
     "raw_materials_related": 10,
-    "new_matches_today": 1,
+    "new_matches_today": 2,
     "by_source": {
-     "open_beauty_facts": 344,
+     "open_beauty_facts": 347,
      "round_lab": 3,
      "cosrx": 2
     },
     "by_category_group": {
-     "body": 3,
+     "body": 4,
      "other": 1
     },
     "top_countries_sold": {
+     "india": 2,
      "united states": 1,
      "france": 1,
-     "spain": 1,
-     "india": 1
+     "spain": 1
     },
     "example_products": [
      {
@@ -1054,6 +1063,15 @@
       "ingredient_position": 4,
       "ingredient_count": 15,
       "url": "https://world.openbeautyfacts.org/product/3770013052101"
+     },
+     {
+      "brand": "",
+      "name": "Body Milk",
+      "source_id": "open_beauty_facts",
+      "matched_ingredient": "Oat Milk",
+      "ingredient_position": 4,
+      "ingredient_count": 21,
+      "url": "https://world.openbeautyfacts.org/product/6161104340127"
      },
      {
       "brand": "",
@@ -1178,12 +1196,12 @@
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
     "products_exact": 3,
-    "products_related": 148,
+    "products_related": 149,
     "raw_materials_exact": 0,
     "raw_materials_related": 11,
     "new_matches_today": 1,
     "by_source": {
-     "open_beauty_facts": 145,
+     "open_beauty_facts": 146,
      "cosrx": 6
     },
     "by_category_group": {
@@ -1319,12 +1337,12 @@
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
     "products_exact": 0,
-    "products_related": 289,
+    "products_related": 293,
     "raw_materials_exact": 0,
     "raw_materials_related": 18,
-    "new_matches_today": 1,
+    "new_matches_today": 4,
     "by_source": {
-     "open_beauty_facts": 288,
+     "open_beauty_facts": 292,
      "round_lab": 1
     },
     "by_category_group": {},
@@ -1564,7 +1582,7 @@
     "products_related": 56,
     "raw_materials_exact": 0,
     "raw_materials_related": 7,
-    "new_matches_today": 1,
+    "new_matches_today": 0,
     "by_source": {
      "open_beauty_facts": 56
     },
@@ -2461,20 +2479,20 @@
    "research_review_date": "2026-10-20",
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
-    "products_exact": 1444,
+    "products_exact": 1453,
     "products_related": 0,
     "raw_materials_exact": 7,
     "raw_materials_related": 0,
-    "new_matches_today": 8,
+    "new_matches_today": 9,
     "by_source": {
-     "open_beauty_facts": 1439,
+     "open_beauty_facts": 1448,
      "cosrx": 5
     },
     "by_category_group": {
-     "other": 503,
-     "hair": 363,
-     "body": 296,
-     "face": 143,
+     "other": 508,
+     "hair": 364,
+     "body": 298,
+     "face": 144,
      "deodorant": 35,
      "oral_care": 25,
      "fragrance": 24,
@@ -2483,9 +2501,9 @@
      "baby": 13
     },
     "top_countries_sold": {
-     "france": 375,
+     "france": 377,
      "germany": 320,
-     "united states": 109,
+     "united states": 111,
      "spain": 86,
      "australia": 61,
      "italy": 56,
@@ -3813,25 +3831,25 @@
    "research_review_date": "2026-10-20",
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
-    "products_exact": 59,
+    "products_exact": 61,
     "products_related": 0,
     "raw_materials_exact": 0,
     "raw_materials_related": 0,
-    "new_matches_today": 0,
+    "new_matches_today": 2,
     "by_source": {
-     "open_beauty_facts": 59
+     "open_beauty_facts": 61
     },
     "by_category_group": {
-     "other": 23,
+     "other": 24,
      "body": 16,
-     "face": 13,
+     "face": 14,
      "makeup": 2,
      "oral_care": 2,
      "hair": 2,
      "deodorant": 1
     },
     "top_countries_sold": {
-     "united states": 10,
+     "united states": 12,
      "spain": 8,
      "france": 7,
      "germany": 6,
@@ -3841,6 +3859,15 @@
      "united kingdom": 3
     },
     "example_products": [
+     {
+      "brand": "",
+      "name": "3 in 1 Age-Defying Eye Cream",
+      "source_id": "open_beauty_facts",
+      "matched_ingredient": "Lactose",
+      "ingredient_position": 2,
+      "ingredient_count": 20,
+      "url": "https://world.openbeautyfacts.org/product/0840103217703"
+     },
      {
       "brand": "",
       "name": "pure collagène marin",
@@ -3858,6 +3885,15 @@
       "ingredient_position": 3,
       "ingredient_count": 6,
       "url": "https://world.openbeautyfacts.org/product/0066424021106"
+     },
+     {
+      "brand": "",
+      "name": "Pure Wonder Anti-Bacterial Hand Gel",
+      "source_id": "open_beauty_facts",
+      "matched_ingredient": "Lactose",
+      "ingredient_position": 3,
+      "ingredient_count": 15,
+      "url": "https://world.openbeautyfacts.org/product/0667555499392"
      },
      {
       "brand": "",
@@ -3930,24 +3966,6 @@
       "ingredient_position": 9,
       "ingredient_count": 12,
       "url": "https://world.openbeautyfacts.org/product/4001638098069"
-     },
-     {
-      "brand": "",
-      "name": "Sanitizador de Manos Neutro",
-      "source_id": "open_beauty_facts",
-      "matched_ingredient": "Lactose",
-      "ingredient_position": 9,
-      "ingredient_count": 11,
-      "url": "https://world.openbeautyfacts.org/product/7775000000949"
-     },
-     {
-      "brand": "",
-      "name": "Shea & Cocoa Butters Moisturizing Hand Soap",
-      "source_id": "open_beauty_facts",
-      "matched_ingredient": "Lactose",
-      "ingredient_position": 10,
-      "ingredient_count": 27,
-      "url": "https://world.openbeautyfacts.org/product/0057800201526"
      }
     ],
     "example_raw_materials": [],
