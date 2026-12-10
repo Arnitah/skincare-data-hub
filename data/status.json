@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-08T21:23:30+00:00",
- "run_id": "20261208T212330Z",
- "date": "2026-12-08",
+ "generated_at": "2026-12-10T00:07:32+00:00",
+ "run_id": "20261210T000732Z",
+ "date": "2026-12-10",
  "totals": {
   "raw_materials": 1904,
-  "products": 22022,
+  "products": 22129,
   "regulatory": 3032,
-  "ingredients": 9274,
-  "products_with_regulated_ingredients": 19216,
+  "ingredients": 9308,
+  "products_with_regulated_ingredients": 19312,
   "atlas_entries_with_product_matches": 21,
-  "atlas_product_matches_exact": 1941,
+  "atlas_product_matches_exact": 1952,
   "excluded_non_cosmetic": 143,
   "review_status": {
-   "candidate": 28346
+   "candidate": 28453
   }
  },
  "sources": [
@@ -27,15 +27,15 @@
    "base_url": "https://www.nativeextracts.com",
    "active": true,
    "last_run_status": "partial",
-   "last_run_at": "2026-12-08T21:23:30+00:00",
-   "last_success_at": "2026-12-08T21:23:30+00:00",
+   "last_run_at": "2026-12-10T00:07:32+00:00",
+   "last_success_at": "2026-12-10T00:07:32+00:00",
    "consecutive_failures": 0,
    "records_active": 252,
    "records_added": 0,
    "records_changed": 0,
    "records_removed": 0,
-   "duration_seconds": 224.1,
-   "message": "4 product page(s) failed to load; kept previous data for those"
+   "duration_seconds": 239.4,
+   "message": "10 product page(s) failed to load; kept previous data for those"
   },
   {
    "source_id": "lotioncrafter",
@@ -48,12 +48,12 @@
    "base_url": "https://lotioncrafter.com",
    "active": true,
    "last_run_status": "passed",
-   "last_run_at": "2026-12-08T21:23:30+00:00",
-   "last_success_at": "2026-12-08T21:23:30+00:00",
+   "last_run_at": "2026-12-10T00:07:32+00:00",
+   "last_success_at": "2026-12-10T00:07:32+00:00",
    "consecutive_failures": 0,
    "records_active": 349,
    "records_added": 0,
-   "records_changed": 1,
+   "records_changed": 2,
    "records_removed": 0,
    "duration_seconds": 3.7,
    "message": ""
@@ -69,14 +69,14 @@
    "base_url": "https://formulatorsampleshop.com",
    "active": true,
    "last_run_status": "passed",
-   "last_run_at": "2026-12-08T21:23:30+00:00",
-   "last_success_at": "2026-12-08T21:23:30+00:00",
+   "last_run_at": "2026-12-10T00:07:32+00:00",
+   "last_success_at": "2026-12-10T00:07:32+00:00",
    "consecutive_failures": 0,
    "records_active": 703,
    "records_added": 0,
-   "records_changed": 2,
+   "records_changed": 0,
    "records_removed": 0,
-   "duration_seconds": 1086.1,
+   "duration_seconds": 1086.0,
    "message": ""
   },
   {
@@ -90,12 +90,12 @@
    "base_url": "https://windypointsoap.com",
    "active": true,
    "last_run_status": "passed",
-   "last_run_at": "2026-12-08T21:23:30+00:00",
-   "last_success_at": "2026-12-08T21:23:30+00:00",
+   "last_run_at": "2026-12-10T00:07:32+00:00",
+   "last_success_at": "2026-12-10T00:07:32+00:00",
    "consecutive_failures": 0,
    "records_active": 266,
    "records_added": 0,
-   "records_changed": 1,
+   "records_changed": 0,
    "records_removed": 0,
    "duration_seconds": 8.5,
    "message": ""
@@ -111,14 +111,14 @@
    "base_url": "https://aromantic.co.uk",
    "active": true,
    "last_run_status": "passed",
-   "last_run_at": "2026-12-08T21:23:30+00:00",
-   "last_success_at": "2026-12-08T21:23:30+00:00",
+   "last_run_at": "2026-12-10T00:07:32+00:00",
+   "last_success_at": "2026-12-10T00:07:32+00:00",
    "consecutive_failures": 0,
    "records_active": 334,
    "records_added": 0,
-   "records_changed": 2,
+   "records_changed": 7,
    "records_removed": 0,
-   "duration_seconds": 3.8,
+   "duration_seconds": 3.9,
    "message": ""
   },
   {
@@ -132,14 +132,14 @@
    "base_url": "https://world.openbeautyfacts.org",
    "active": true,
    "last_run_status": "passed",
-   "last_run_at": "2026-12-08T21:23:30+00:00",
-   "last_success_at": "2026-12-08T21:23:30+00:00",
+   "last_run_at": "2026-12-10T00:07:32+00:00",
+   "last_success_at": "2026-12-10T00:07:32+00:00",
    "consecutive_failures": 0,
-   "records_active": 21863,
-   "records_added": 114,
+   "records_active": 21970,
+   "records_added": 107,
    "records_changed": 7,
    "records_removed": 0,
-   "duration_seconds": 10.2,
+   "duration_seconds": 10.3,
    "message": ""
   },
   {
@@ -153,14 +153,14 @@
    "base_url": "https://roundlab.com",
    "active": true,
    "last_run_status": "passed",
-   "last_run_at": "2026-12-08T21:23:30+00:00",
-   "last_success_at": "2026-12-08T21:23:30+00:00",
+   "last_run_at": "2026-12-10T00:07:32+00:00",
+   "last_success_at": "2026-12-10T00:07:32+00:00",
    "consecutive_failures": 0,
    "records_active": 62,
    "records_added": 0,
    "records_changed": 0,
    "records_removed": 0,
-   "duration_seconds": 1.4,
+   "duration_seconds": 1.3,
    "message": ""
   },
   {
@@ -174,12 +174,12 @@
    "base_url": "https://www.cosrx.com",
    "active": true,
    "last_run_status": "passed",
-   "last_run_at": "2026-12-08T21:23:30+00:00",
-   "last_success_at": "2026-12-08T21:23:30+00:00",
+   "last_run_at": "2026-12-10T00:07:32+00:00",
+   "last_success_at": "2026-12-10T00:07:32+00:00",
    "consecutive_failures": 0,
    "records_active": 97,
    "records_added": 0,
-   "records_changed": 2,
+   "records_changed": 0,
    "records_removed": 0,
    "duration_seconds": 210.1,
    "message": ""
@@ -195,14 +195,14 @@
    "base_url": "eu",
    "active": true,
    "last_run_status": "passed",
-   "last_run_at": "2026-12-08T21:23:30+00:00",
-   "last_success_at": "2026-12-08T21:23:30+00:00",
+   "last_run_at": "2026-12-10T00:07:32+00:00",
+   "last_success_at": "2026-12-10T00:07:32+00:00",
    "consecutive_failures": 0,
    "records_active": 2353,
    "records_added": 0,
    "records_changed": 0,
    "records_removed": 0,
-   "duration_seconds": 18.5,
+   "duration_seconds": 14.8,
    "message": ""
   },
   {
@@ -216,14 +216,14 @@
    "base_url": "ca",
    "active": true,
    "last_run_status": "passed",
-   "last_run_at": "2026-12-08T21:23:30+00:00",
-   "last_success_at": "2026-12-08T21:23:30+00:00",
+   "last_run_at": "2026-12-10T00:07:32+00:00",
+   "last_success_at": "2026-12-10T00:07:32+00:00",
    "consecutive_failures": 0,
    "records_active": 580,
    "records_added": 0,
    "records_changed": 0,
    "records_removed": 0,
-   "duration_seconds": 3.9,
+   "duration_seconds": 5.6,
    "message": ""
   },
   {
@@ -237,14 +237,14 @@
    "base_url": "us",
    "active": true,
    "last_run_status": "passed",
-   "last_run_at": "2026-12-08T21:23:30+00:00",
-   "last_success_at": "2026-12-08T21:23:30+00:00",
+   "last_run_at": "2026-12-10T00:07:32+00:00",
+   "last_success_at": "2026-12-10T00:07:32+00:00",
    "consecutive_failures": 0,
    "records_active": 99,
    "records_added": 0,
    "records_changed": 0,
    "records_removed": 0,
-   "duration_seconds": 2.0,
+   "duration_seconds": 1.2,
    "message": ""
   },
   {
@@ -461,10 +461,6 @@
  "history": {
   "native_extracts": [
    {
-    "run_id": "20261108T155904Z",
-    "status": "partial"
-   },
-   {
     "run_id": "20261109T195012Z",
     "status": "partial"
    },
@@ -578,15 +574,15 @@
    },
    {
     "run_id": "20261208T212330Z",
+    "status": "partial"
+   },
+   {
+    "run_id": "20261210T000732Z",
     "status": "partial"
    }
   ],
   "lotioncrafter": [
    {
-    "run_id": "20261108T155904Z",
-    "status": "passed"
-   },
-   {
     "run_id": "20261109T195012Z",
     "status": "passed"
    },
@@ -701,13 +697,13 @@
    {
     "run_id": "20261208T212330Z",
     "status": "passed"
+   },
+   {
+    "run_id": "20261210T000732Z",
+    "status": "passed"
    }
   ],
   "formulator_sample_shop": [
-   {
-    "run_id": "20261108T155904Z",
-    "status": "passed"
-   },
    {
     "run_id": "20261109T195012Z",
     "status": "passed"
@@ -823,13 +819,13 @@
    {
     "run_id": "20261208T212330Z",
     "status": "passed"
+   },
+   {
+    "run_id": "20261210T000732Z",
+    "status": "passed"
    }
   ],
   "windy_point": [
-   {
-    "run_id": "20261108T155904Z",
-    "status": "passed"
-   },
    {
     "run_id": "20261109T195012Z",
     "status": "passed"
@@ -944,15 +940,15 @@
    },
    {
     "run_id": "20261208T212330Z",
+    "status": "passed"
+   },
+   {
+    "run_id": "20261210T000732Z",
     "status": "passed"
    }
   ],
   "aromantic": [
    {
-    "run_id": "20261108T155904Z",
-    "status": "passed"
-   },
-   {
     "run_id": "20261109T195012Z",
     "status": "passed"
    },
@@ -1066,15 +1062,15 @@
    },
    {
     "run_id": "20261208T212330Z",
+    "status": "passed"
+   },
+   {
+    "run_id": "20261210T000732Z",
     "status": "passed"
    }
   ],
   "open_beauty_facts": [
    {
-    "run_id": "20261108T155904Z",
-    "status": "passed"
-   },
-   {
     "run_id": "20261109T195012Z",
     "status": "passed"
    },
@@ -1188,15 +1184,15 @@
    },
    {
     "run_id": "20261208T212330Z",
+    "status": "passed"
+   },
+   {
+    "run_id": "20261210T000732Z",
     "status": "passed"
    }
   ],
   "round_lab": [
    {
-    "run_id": "20261108T155904Z",
-    "status": "passed"
-   },
-   {
     "run_id": "20261109T195012Z",
     "status": "passed"
    },
@@ -1310,15 +1306,15 @@
    },
    {
     "run_id": "20261208T212330Z",
+    "status": "passed"
+   },
+   {
+    "run_id": "20261210T000732Z",
     "status": "passed"
    }
   ],
   "cosrx": [
    {
-    "run_id": "20261108T155904Z",
-    "status": "passed"
-   },
-   {
     "run_id": "20261109T195012Z",
     "status": "passed"
    },
@@ -1432,15 +1428,15 @@
    },
    {
     "run_id": "20261208T212330Z",
+    "status": "passed"
+   },
+   {
+    "run_id": "20261210T000732Z",
     "status": "passed"
    }
   ],
   "reg_eu": [
    {
-    "run_id": "20261108T155904Z",
-    "status": "passed"
-   },
-   {
     "run_id": "20261109T195012Z",
     "status": "passed"
    },
@@ -1554,15 +1550,15 @@
    },
    {
     "run_id": "20261208T212330Z",
+    "status": "passed"
+   },
+   {
+    "run_id": "20261210T000732Z",
     "status": "passed"
    }
   ],
   "reg_ca": [
    {
-    "run_id": "20261108T155904Z",
-    "status": "passed"
-   },
-   {
     "run_id": "20261109T195012Z",
     "status": "passed"
    },
@@ -1676,15 +1672,15 @@
    },
    {
     "run_id": "20261208T212330Z",
+    "status": "passed"
+   },
+   {
+    "run_id": "20261210T000732Z",
     "status": "passed"
    }
   ],
   "reg_us": [
    {
-    "run_id": "20261108T155904Z",
-    "status": "passed"
-   },
-   {
     "run_id": "20261109T195012Z",
     "status": "passed"
    },
@@ -1799,10 +1795,1367 @@
    {
     "run_id": "20261208T212330Z",
     "status": "passed"
+   },
+   {
+    "run_id": "20261210T000732Z",
+    "status": "passed"
    }
   ]
  },
  "recent_changes": [
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:9556589010875",
+   "name": "Bio-Cleanse Vitamin C Cloud Foam Cleanser",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:9000101765540",
+   "name": "Nettle Freshness Shampoo",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:8999999045579",
+   "name": "Intensive Care Advanced Strength",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:8993137697019",
+   "name": "Light Niacinamide Low Molecular Hyaluronic Gentle Facial Wash",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:8906157900540",
+   "name": "Curl Enhancing Mask",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:8906031315408",
+   "name": "Charcoal Peel-Off Mask",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:8904355915342",
+   "name": "Instant Tan & Dead Skin Removal Exfoliating Gel",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:8904320702380",
+   "name": "Nothing Else Matter Longwear Lipstick",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:8901765090911",
+   "name": "Foot Cream",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:8901531300305",
+   "name": "Antiseptic Cream",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:8901399028540",
+   "name": "Handwash",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:8857087001121",
+   "name": "Hokkaido Milk Whitening Lotion",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:8809732914584",
+   "name": "Bean Sun Serum",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:8806164179727",
+   "name": "Pure Natural Snail Brightening Mask Sheet",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:8803348048688",
+   "name": "Strawberry Milk Vitalizing Mask",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:8720181291791",
+   "name": "Advanced Care Go Fresh",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:8719324667128",
+   "name": "Happy Earth 100% Natural Geurloze Deodorant Spray",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:8719238041984",
+   "name": "Hydrating Algae Face Mask",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:8719134120738",
+   "name": "The Ritual of Sakura Flourishing Hair & Body Mist",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:8700216533096",
+   "name": "Scalp Moisturiser",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:8684225892330",
+   "name": "Vanilla Sour Soothing Shower Gel",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:8445033639308",
+   "name": "CBD & Cannabis",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:8411061085295",
+   "name": "The Icon",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:8053732206716",
+   "name": "Delizie sotto l'albero",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:8024101783053",
+   "name": "Beauty Salon Liss Hair Repair Gold Caviar Hair Mask",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:8017596014481",
+   "name": "Talco Profumato",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:8001841480565",
+   "name": "Cleanse Make-Up Melting Cleansing Milk",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:7908981509778",
+   "name": "Desodorante Colônia Body Splash Heaven V Extraordinary Collection",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:7908981506647",
+   "name": "Desodorante Colônia Body Splash Eternal Cherish",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:7908981505374",
+   "name": "Desodorante Colônia Body Splash Heaven Blue",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:7898126402258",
+   "name": "Condicionador Antiqueda Jaborandi, Alecrim, Quilaia, Vitaminas A, B e E",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:7898126402241",
+   "name": "Shampoo Antiqueda Jaborandi, Alecrim, Quilaia, Vitaminas A, B e E",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:7350001707723",
+   "name": "Curl Creator Cream",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:7340011492863",
+   "name": "Toothpaste",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:7340011429234",
+   "name": "Sunlotion",
+   "change": "changed",
+   "fields": "ingredients, ingredients_text, name",
+   "details": "ingredients_text: Aqua, C12-15 Alkyl Benzoate, Ethylhexyl Triazone, Diethylamino Hydroxybenzoyl... -> Aqua, C12-15 Alkyl Benzoate, Ethylhexyl Triazone, Diethylamino Hydroxybenzoyl...; name: Änglamark Sun Lotion, SPF15 -> Sunlotion"
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:7319866010157",
+   "name": "Sun Spray",
+   "change": "changed",
+   "fields": "ingredient_count, ingredients, ingredients_text",
+   "details": "ingredient_count: 24 -> 23; ingredients_text: Aqua, C12-15 Alkyl Benzoate, Methylene Bis-Benzotriazolyl Tetramethylbutylphe... -> Aqua, C12-15 alkyl benzoate, Methylheptyl isostearate, Diethylamino Hydroxybe..."
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:7319860679329",
+   "name": "Canoderm 5% Cream",
+   "change": "changed",
+   "fields": "ingredients, ingredients_text, name",
+   "details": "ingredients_text: 1g: Ureum (karbamid/carbamid) 50 mg, triglycerid. saturat. media, alcohol cet... -> Urea (karbamid/carbamid) 50 mg, triglycerid, cetylalkohol, makrogolcetosteara...; name: Canoderm 5% krem/creme -> Canoderm 5% Cream"
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:7310617313114",
+   "name": "DUSJGELÉ Vitamin C",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:7310617312384",
+   "name": "Clean & Healthy Balsam",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:7310610023058",
+   "name": "Vitamin C Glow Toner",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:7290120306257",
+   "name": "Rosemary & Castor Oil Hair Moisturizer",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:7090018028915",
+   "name": "Unirens Spray",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:7071134125412",
+   "name": "Vitamin C 5%",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:7046110075562",
+   "name": "Jordan Tandpasta Milde Fruitsmaak 6-12 Jaar 50 ml",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:6941553057636",
+   "name": "Professional Buttermelt Blush",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:6933495813029",
+   "name": "Rose Addict",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:6932559622898",
+   "name": "Portable Mouthwash White Peach & Oolong",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:6901299831532",
+   "name": "Coffee Hand Cream",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:6901299831389",
+   "name": "Relaxing Lavender",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:6686656735417",
+   "name": "Eau de Parfum",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:6417964578232",
+   "name": "Hoitava Shampoo",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:6417037670412",
+   "name": "Lacto Line",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:6294007505314",
+   "name": "Body Lotion",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:6291109752509",
+   "name": "Pour Homme",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:6291107018454",
+   "name": "Musk Collection Tropical Fruits Body Mist",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:6009880813124",
+   "name": "Styling Foam Mousse",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:5905481570200",
+   "name": "SLEEPY",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:5900117603499",
+   "name": "Herbal Care Birch Tar Shampoo",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:5709455023125",
+   "name": "Body Scrub",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:5410076651900",
+   "name": "Pro-V Anti Chute",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:5060917730884",
+   "name": "Growth Hair Oil",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:5060591036722",
+   "name": "Hydrogel Under Eye Patches",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:5060356734320",
+   "name": "Neat Protect Spray",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:5056333723999",
+   "name": "Instant Hand Sanitizer",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:5015833332339",
+   "name": "Shea butter",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:5013692279598",
+   "name": "Smoothing Shampoo",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:5000101505737",
+   "name": "Carex Fun Edition Love Hearts",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:4806500143034",
+   "name": "Baby Oil",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:4800888196477",
+   "name": "Original Moisturising Cream",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:4690302650773",
+   "name": "Expert Deeply Repair Shampoo",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:42247005",
+   "name": "Fresh Energy Antibacterial",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:4070765021752",
+   "name": "Glow & Shine Perfect Shine Coat",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:4066447944648",
+   "name": "Soft Flower Deodorant",
+   "change": "changed",
+   "fields": "ingredient_count, ingredients, ingredients_text, name",
+   "details": "ingredient_count: 18 -> 21; ingredients_text: Aqua, Alcohol Denat., Triethyl Citrate, Parfum, Hydroxyethylcellulose, Polygl... -> Aqua, Alcohol Denat., Triethyl Citrate, Parfum, Glycerin, Hydroxyethylcellulo...; name: Deo Roll-on Soft Flower -> Soft Flower Deodorant"
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:4059729432612",
+   "name": "Winnie the Pooh Highlighter Beads",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:4059729373441",
+   "name": "Eyeshadow Palette",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:4056489845331",
+   "name": "Family Shampoo Apple",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:4047196051184",
+   "name": "Kids Med SPF 50",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:4006000132242",
+   "name": "Sun Kids Sensitive Protect 5 in 1 Sensitive Skin Protection",
+   "change": "changed",
+   "fields": "ingredient_count, ingredients, ingredients_text, name",
+   "details": "ingredient_count: 30 -> 33; ingredients_text: Aqua, Alcohol Denat., Butyl Methoxydibenzoylmethane, Ethylhexyl Tria - zone, ... -> Aqua, Alcohol Denat., Butyl Methoxydibenzoylmethane, Ethylhexyl Salicylate, B...; name: Kids Sensitive Protect Spray, SPF50 -> Sun Kids Sensitive Protect 5 in 1 Sensitive Skin Protection"
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:4006000104850",
+   "name": "Pearl & Beauty",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:4005900554611",
+   "name": "Men Silver Protect",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:4005900100115",
+   "name": "Eye Make-Up Remover",
+   "change": "changed",
+   "fields": "category, ingredient_count, ingredients, ingredients_text, name, tags",
+   "details": "category: open-beauty-facts -> ; ingredient_count: 13 -> 20; ingredients_text: Aqua, Isododecane, Isopropyl Palmitate, Dimethicone, Helianthus Annuus Seed O... -> Aqua, Isopropyl Palmitate, Ethylhexyl Cocoate, Glycerin, Dimethicone, Panthen..."
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:4005808713196",
+   "name": "Body Lotion Rich Nourishing",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:3666057296680",
+   "name": "Total Eye Lift",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:3616305712059",
+   "name": "Facefinity Lasting Blur Skin-Smoothing Foundation",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:3610340687945",
+   "name": "Elseve Glycolic Gloss Extra Gloss Shampoo",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:3610340653858",
+   "name": "Elvive Dream Long Restoring Conditioner",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:3600542431699",
+   "name": "SkinActive Hyaluronic Aloe Replumping Serum Mask",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:3600524135775",
+   "name": "Elseve Huile Extraordinaire Sérum Midnight",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:3600524075644",
+   "name": "Elvital Bond Repair Leave-In Serum",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:3600524033071",
+   "name": "Elvital Hydra Hyaluronic Moisture Plump Serum",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:3574661626321",
+   "name": "Biotin & Collagen Shampoo",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:3574660600124",
+   "name": "Hand Cream Unscented",
+   "change": "changed",
+   "fields": "category, ingredient_count, ingredients, ingredients_text, name, tags",
+   "details": "category: sv:handkräm -> sv:Handkräm; ingredient_count: 10 -> 9; ingredients_text: Aqua, Glycerin, Cetearyl Alcohol, Ethylhexylglycerin, Palmitic Acid, Stearin ... -> Aqua, Glycerin, Cetyl Alcohol, Ethylhexylglycerin, Palmitic Acid, Stearic Aci..."
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:3574660533552",
+   "name": "Balsamo Comfort Multiuso",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:3282770152791",
+   "name": "Gentle Scrub Body",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:3282770152371",
+   "name": "Cleansing Foam",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:0878639002326",
+   "name": "Hydrating Body Wash Sandalwood",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:0850034669311",
+   "name": "Zesty Vanilla Glow Lip Balm",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:0850019199130",
+   "name": "Creator Shampoo Berry Rose",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:0827854019893",
+   "name": "Wild Lavender Deodorant",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:0800897818432",
+   "name": "Born To Glow! Liquid Illuminator",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:0788115428758",
+   "name": "Probiotic Shampoo Bar",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:0745314829885",
+   "name": "Velvet Rose Intimate Gel",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:0745314805070",
+   "name": "Wonder White Brightening Cream",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:0663350055375",
+   "name": "Cool Cologne",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:0661430004558",
+   "name": "Eczema+ Pre-Biotic Foaming Oil Cleanser",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:0615908433319",
+   "name": "Recovery Moisture Rush Shampoo",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:0606110412742",
+   "name": "Oil-Milk Facial Cleanser",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:0605923628050",
+   "name": "Superfood Body Butter",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:0192608250151",
+   "name": "Lightform Extended Hydration Foundation",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:0064323299152",
+   "name": "Bye Bye Germs Antibacterial Hand Wash",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:0059709373519",
+   "name": "Cheek Palette",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:0058951395157",
+   "name": "Hand Soap Liquid Refill",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:0049696561648",
+   "name": "Split End Fixer",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "open_beauty_facts",
+   "table": "products",
+   "record_id": "open_beauty_facts:0041260019609",
+   "name": "Foaming Facial Cleanser",
+   "change": "added",
+   "fields": "",
+   "details": ""
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "aromantic",
+   "table": "raw_materials",
+   "record_id": "aromantic:organic-jojoba-oil",
+   "name": "Organic Jojoba Oil",
+   "change": "changed",
+   "fields": "in_stock",
+   "details": "in_stock: false -> true"
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "aromantic",
+   "table": "raw_materials",
+   "record_id": "aromantic:organic-bulgarian-lavender-essential-oil",
+   "name": "Organic Bulgarian Lavender Essential Oil",
+   "change": "changed",
+   "fields": "in_stock",
+   "details": "in_stock: true -> false"
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "aromantic",
+   "table": "raw_materials",
+   "record_id": "aromantic:rose-otto-essential-oil",
+   "name": "Rose Otto Fragrance & Essential Oil Blend",
+   "change": "changed",
+   "fields": "in_stock",
+   "details": "in_stock: true -> false"
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "aromantic",
+   "table": "raw_materials",
+   "record_id": "aromantic:sea-buckthorn-pulp-co2-extract-organic",
+   "name": "Organic Sea Buckthorn Pulp CO2 Extract",
+   "change": "changed",
+   "fields": "in_stock",
+   "details": "in_stock: false -> true"
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "aromantic",
+   "table": "raw_materials",
+   "record_id": "aromantic:lumorol-k-5229",
+   "name": "Lumorol K 5229",
+   "change": "changed",
+   "fields": "in_stock",
+   "details": "in_stock: true -> false"
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "aromantic",
+   "table": "raw_materials",
+   "record_id": "aromantic:cupuacu-butter",
+   "name": "Cupuacu Butter Refined",
+   "change": "changed",
+   "fields": "in_stock",
+   "details": "in_stock: true -> false"
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "aromantic",
+   "table": "raw_materials",
+   "record_id": "aromantic:base-cream-sensitive-skin",
+   "name": "Base Cream for Sensitive Skin",
+   "change": "changed",
+   "fields": "in_stock",
+   "details": "in_stock: true -> false"
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "lotioncrafter",
+   "table": "raw_materials",
+   "record_id": "lotioncrafter:decorinyl",
+   "name": "Decorinyl® functional ingredient",
+   "change": "changed",
+   "fields": "in_stock",
+   "details": "in_stock: false -> true"
+  },
+  {
+   "date": "2026-12-10",
+   "run_id": "20261210T000732Z",
+   "source_id": "lotioncrafter",
+   "table": "raw_materials",
+   "record_id": "lotioncrafter:cromollient-sce",
+   "name": "Cromollient™ SCE",
+   "change": "changed",
+   "fields": "in_stock",
+   "details": "in_stock: false -> true"
+  },
   {
    "date": "2026-12-08",
    "run_id": "20261208T212330Z",
@@ -2099,1359 +3452,6 @@
    "change": "added",
    "fields": "",
    "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:7891150198760",
-   "name": "Desodorante Aerosol Thermocool Mentol & Eucalipto",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:7791293051208",
-   "name": "Original Beauty Bar",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:7310610023782",
-   "name": "Frisk Pust",
-   "change": "changed",
-   "fields": "ingredient_count, ingredients, ingredients_text, name, tags",
-   "details": "ingredient_count: 17 -> 13; ingredients_text: Aqua, Sorbitol, Hydrated Silica, PEG-32, Zinc Citrate, Sodium Lauryl Sulfate,... -> Aqua, Sorbitol, Hydrated Silica, PEG-32, Cellulose Gum, Aroma, Sodium Lauryl ...; name: (unnamed) -> Frisk Pust"
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:7066307908657",
-   "name": "Deo Roll-On Sensitiv",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:6942349709609",
-   "name": "Gardenia Hand Cream",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:6933495822250",
-   "name": "Sweet Memory Eyeshadow & Highlighter & Blusher",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:6281031270141",
-   "name": "Freshly Free Melon & Cucumber Scent Deodorant Roll-On",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:6221155114983",
-   "name": "Leather & Cookies Deodorant Body Spray",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:6161101661713",
-   "name": "Baking Powder",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:6009827790457",
-   "name": "Body Butter",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:6009680940945",
-   "name": "Sparkle Forever",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:6009559703237",
-   "name": "White Oud Parfum",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:6009233937149",
-   "name": "Hydrate Gel Face Mask",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:6006433000291",
-   "name": "Shampoo",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:6006340003033",
-   "name": "Original Cream",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:6006323843700",
-   "name": "Aqueous Body Cream",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:60029881",
-   "name": "Advanced Benefit Even Tone Anti-Perspirant",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:6001224690026",
-   "name": "Bamboo charcoal Mouthwash",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:6001106773588",
-   "name": "Instant Cool Antibacterial Bodywash",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:6001087406802",
-   "name": "Shield Dry Confidence",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:6001087395106",
-   "name": "Intense Care Body Cream",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:59097884",
-   "name": "Nonstop Protection Cotton Dry",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:5903351781398",
-   "name": "Green Tea Mineral Deodorant",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:5903351781039",
-   "name": "Oud Mineral Deodorant",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:5902305001810",
-   "name": "Naturalne Szare Mydło",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:59002192",
-   "name": "Cherry Fizz",
-   "change": "changed",
-   "fields": "ingredient_count, ingredients, ingredients_text, name, tags",
-   "details": "ingredient_count: 18 -> 16; ingredients_text: Dipropylene Glycol, Aqua, Propylene Glycol, Sodium Stearate, C12-15 Alkyl Ben... -> Dipropylene Glycol, Aqua, Propylene Glycol, Sodium Stearate, Glyceryl Stearat...; name: Cherry Fizz Premium Deodorant Stick -> Cherry Fizz"
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:5900017089423",
-   "name": "Fresh Rose Touch",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:5281019056850",
-   "name": "CURE PROFESSIONAL Leave In Cream Nutri-Strength",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:5281018093061",
-   "name": "Active Fresh Roll-On Deodorant",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:5201314170907",
-   "name": "Extra Whitening Toothpaste",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:5060565104815",
-   "name": "Fix and Dewy Makeup Setting Spray",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:5060120167101",
-   "name": "Argan Oil Shampoo",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:5028197426026",
-   "name": "Hair Mask Shea",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:5025135119224",
-   "name": "Bronzing Tanning Oil with Argan Oil",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:4895175201255",
-   "name": "Natural Glow Sheet Mask",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:4809010508904",
-   "name": "Roll-On Deodorant Unscented",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:4800047865749",
-   "name": "gentle PROTECT",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:4335619250703",
-   "name": "Toothpaste",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:4335619174795",
-   "name": "Men Antiperspirant Extra Dry",
-   "change": "changed",
-   "fields": "ingredients, ingredients_text, name, tags",
-   "details": "ingredients_text: Aqua, Aluminum Chlorohydrate, Helianthus Annuus Seed Oil, Glycerin, Polyglyce... -> Aqua, Aluminum Chlorohydrate, Helianthus Annuus Hybrid Oil, Glycerin, Polygly...; name: Anti-transpirant Extra Dry -> Men Antiperspirant Extra Dry; tags: incorrect product type; non food products; open beauty facts; anti perspirant... -> anti perspirants; deodorants"
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:4335619174788",
-   "name": "Men Deodorant Aqua",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:4103040895677",
-   "name": "Anti-Dandruff Shampoo",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:4084500944077",
-   "name": "Anti-Dandruff Shampoo Menthol Fresh",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:4084500807600",
-   "name": "Pro-V Sheer Volume Shampoo",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:4070765002348",
-   "name": "Professional Traum Locken Styling Cream",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:4070765002089",
-   "name": "Professional Traum Locken Haaröl",
-   "change": "changed",
-   "fields": "ingredient_count, ingredients, ingredients_text, name",
-   "details": "ingredient_count: 20 -> 15; ingredients_text: Helianthus Annuus Hybrid Oil, Argania Spinosa Kernel Oil, Cocos Nucifera Oil,... -> Cyclopentasiloxane, Dimethiconol, Parfum, Prunus Amygdalus Dulcis Oil, Argani...; name: Haaröl Traumlocken -> Professional Traum Locken Haaröl"
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:4068134100030",
-   "name": "Feuchtigkeit Spülung",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:4067796114409",
-   "name": "Pink Blossom Haarparfum",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:4066447986402",
-   "name": "Pflegendes Gesichtswasser",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:4066447952957",
-   "name": "Q10 Anti-Falten Konzentrate",
-   "change": "changed",
-   "fields": "ingredient_count, ingredients, ingredients_text, name",
-   "details": "ingredient_count: 19 -> 14; ingredients_text: DIMETHICONE, DICAPRYLYL ETHER, DICAPRYLYL CARBONATE, SQUALANE, DIMETHICONE CR... -> DIMETHICONE, CYCLOPENTASILOXANE, TRITICUM VULGARE GERM OIL, ISOPROPYL PALMITA...; name: Konzentrat Kapseln Anti-Falten Q10 -> Q10 Anti-Falten Konzentrate"
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:4066447909081",
-   "name": "Deo Spray Sports Nature",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:4061458223812",
-   "name": "Body Deodorant Feeling Fresh",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:4036221797760",
-   "name": "MEN Energy 2 in 1 Shower Gel",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:4006000259000",
-   "name": "Black & White Invisible Clear Dual Shield",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:3800038935322",
-   "name": "Кря Кря Protective Cream",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:3701129807279",
-   "name": "Photoderm Spray Invisible",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:3616304008368",
-   "name": "Loose Face Powder",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:3600551184197",
-   "name": "Anti-Imperfections Concentrated Paste",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:3600551146065",
-   "name": "Homme InvisiMax",
-   "change": "changed",
-   "fields": "ingredients, ingredients_text, name",
-   "details": "ingredients_text: AQUA/WATER, PROPYLENE GLYCOL, PARFUM/FRAGRANCE, CAPRYLOYL SALICYLIC ACID, HYD... -> Aqua/Water, Propylene Glycol, Parfum/Fragrance, Caprylyl Salicylic Acid, Hydr...; name: Déodorant invisimax -> Homme InvisiMax"
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:3600542511612",
-   "name": "Fructis Hair Mask",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:3600531662394",
-   "name": "Express Brow",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:3600524246815",
-   "name": "Elvive Glycolic Gloss Shine Activating Mask",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:3574661761909",
-   "name": "Organic Soin Express",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:3499320012447",
-   "name": "Gentle Skin Cleanser",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:3349668584420",
-   "name": "1 Million",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:3337875867917",
-   "name": "Advanced Repair Balm",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:3286010022042",
-   "name": "Shampooing Extra Doux",
-   "change": "changed",
-   "fields": "category, ingredient_count, ingredients, ingredients_text, name, tags",
-   "details": "category: open-beauty-facts -> Shampoos; ingredient_count: 23 -> 14; ingredients_text: AQUA, DISODIUM LAURYL SULFOSUCCINATE, COCAMIDOPROPYL BETAINE, DECYL GLUCOSIDE... -> COCAMIDOPROPYL BETAINE, SODIUM COCOYL ISETHIONATE, GLYCERIN, COCO-GLUCOSIDE, ..."
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:3014260228743",
-   "name": "Shave Foam",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:0860001940770",
-   "name": "Chlorine-Free Baby Diapers",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:0840472902033",
-   "name": "Desert Bloom Body Wash",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:0840315303485",
-   "name": "Green Tea Aloe Soother Body Wash",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:0810210625555",
-   "name": "Moisturizing Lip Balm Original",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:0810137685960",
-   "name": "Recovery Facial Mist",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:0795847043456",
-   "name": "No Sweat! Fresh Booster & Energy",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:0792850405394",
-   "name": "Hive Favorites Cinnamon Apple Crisp",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:0757226937114",
-   "name": "Zinc Paste with Sage",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:0746747243132",
-   "name": "Tallow Sunscreen",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:0742271477258",
-   "name": "Collagen Face Cream",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:0737052347691",
-   "name": "Boss Deodorant Stick",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:0681131108058",
-   "name": "Men Aluminum Free Deodorant Icy Tundra",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:0667659322848",
-   "name": "Into The Night Moisturizing Body Wash",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:0655439091909",
-   "name": "Ultra-Gentle Cleanser",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:0655383292919",
-   "name": "Chromatic SkapP Spray",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:0628110639097",
-   "name": "Firm Believer Smoothing Neck + Face Cream",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:0381519190520",
-   "name": "Miracle Repairer Conditioner",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:0381371027682",
-   "name": "Baby Daily Moisture",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:0195207135522",
-   "name": "Watermelon Shine Fresh Squeezed Moisturizer",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:0080878885015",
-   "name": "Curl Perfection Conditioner",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:0072140044206",
-   "name": "Lip Repair Stick",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:0063935023698",
-   "name": "Clear Gel Cool Wave",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:0053100749386",
-   "name": "Active Gum Repair",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:0047400674301",
-   "name": "Skin Face Wash",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:0047400097872",
-   "name": "ClearShield Power Rush",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:0036000503944",
-   "name": "(unnamed)",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:0011111064478",
-   "name": "MEN+CARE All Star Comfort",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:0009194000094",
-   "name": "Tea Tree Tingle Conditioner",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:0009194000070",
-   "name": "Tea Tree Tingle Shampoo",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "aromantic",
-   "table": "raw_materials",
-   "record_id": "aromantic:vegetal",
-   "name": "Montanov™ 68 MB (Vegetal)",
-   "change": "changed",
-   "fields": "in_stock",
-   "details": "in_stock: false -> true"
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "aromantic",
-   "table": "raw_materials",
-   "record_id": "aromantic:base-cream-sensitive-skin",
-   "name": "Base Cream for Sensitive Skin",
-   "change": "changed",
-   "fields": "in_stock",
-   "details": "in_stock: false -> true"
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "windy_point",
-   "table": "raw_materials",
-   "record_id": "windy_point:detergent-free-shea-butter-mp-soap-2lb-tray",
-   "name": "Detergent Free Shea Butter MP Soap",
-   "change": "changed",
-   "fields": "in_stock",
-   "details": "in_stock: true -> false"
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "formulator_sample_shop",
-   "table": "raw_materials",
-   "record_id": "formulator_sample_shop:fss-silderm-acrylate",
-   "name": "FSS Silderm® Acrylate",
-   "change": "changed",
-   "fields": "category",
-   "details": "category:  -> Raw Material"
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "formulator_sample_shop",
-   "table": "raw_materials",
-   "record_id": "formulator_sample_shop:fss-daikon-seed-extract",
-   "name": "FSS Daikon Seed Extract",
-   "change": "changed",
-   "fields": "category",
-   "details": "category:  -> Raw Material"
-  },
-  {
-   "date": "2026-12-08",
-   "run_id": "20261208T212330Z",
-   "source_id": "lotioncrafter",
-   "table": "raw_materials",
-   "record_id": "lotioncrafter:ethoxydiglycol",
-   "name": "Ethoxydiglycol",
-   "change": "changed",
-   "fields": "in_stock",
-   "details": "in_stock: true -> false"
-  },
-  {
-   "date": "2026-12-07",
-   "run_id": "20261207T225332Z",
-   "source_id": "cosrx",
-   "table": "products",
-   "record_id": "cosrx:cosrx-advanced-snail-mucin-power-sheet-mask-10-sheets",
-   "name": "Advanced Snail Mucin Power Sheet Mask 10 Sheets",
-   "change": "changed",
-   "fields": "in_stock",
-   "details": "in_stock: true -> false"
-  },
-  {
-   "date": "2026-12-07",
-   "run_id": "20261207T225332Z",
-   "source_id": "cosrx",
-   "table": "products",
-   "record_id": "cosrx:cosrx-the-blue-peptide-bakuchiol-hydra-plump-boosting-mist",
-   "name": "COSRX The Blue Peptide Bakuchiol Hydra Plump Boosting Mist",
-   "change": "changed",
-   "fields": "price_max, price_min",
-   "details": "price_max: 27 -> 24; price_min: 27 -> 24"
-  },
-  {
-   "date": "2026-12-07",
-   "run_id": "20261207T225332Z",
-   "source_id": "round_lab",
-   "table": "products",
-   "record_id": "round_lab:pine-calming-cica-shampoo",
-   "name": "Pine Calming Cica Shampoo",
-   "change": "changed",
-   "fields": "in_stock",
-   "details": "in_stock: true -> false"
-  },
-  {
-   "date": "2026-12-07",
-   "run_id": "20261207T225332Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:9555018709656",
-   "name": "Niacinamide Salicylic Acid Calming Toning Water",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-07",
-   "run_id": "20261207T225332Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:9421907016344",
-   "name": "Zesty Forest Deodorant",
-   "change": "changed",
-   "fields": "ingredients, ingredients_text",
-   "details": "ingredients_text: Caprylic/Capric Triglyceride, Tapioca Starch, Ozokerite, Sodium Bicarbonate, ... -> Caprylic/Capric Triglyceride, Tapioca Starch, Ozokerite, Sodium Bicarbonate, ..."
-  },
-  {
-   "date": "2026-12-07",
-   "run_id": "20261207T225332Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:9421027313378",
-   "name": "Thick & Full Shampoo Collagen",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-07",
-   "run_id": "20261207T225332Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:9355909003784",
-   "name": "Sheen Screen Hydrating Lip Balm SPF 50",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-07",
-   "run_id": "20261207T225332Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:9310692831570",
-   "name": "Smooth Shampoo",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-07",
-   "run_id": "20261207T225332Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:9300607761139",
-   "name": "Daily Moisturising Body Wash",
-   "change": "changed",
-   "fields": "ingredient_count, ingredients, ingredients_text, name",
-   "details": "ingredient_count: 18 -> 20; ingredients_text: Water, Glycerin, Sodium Laureth Sulfate, Cocamidopropyl Betaine, Sodium Chlor... -> Water, Glycerin, Sodium Laureth Sulfate, Cocamidopropyl Betaine, Sodium Chlor...; name: Aveeno Daily Moisturising Body Wash Light Fragrance Sensitive Skin 532mL -> Daily Moisturising Body Wash"
-  },
-  {
-   "date": "2026-12-07",
-   "run_id": "20261207T225332Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:9005800362991",
-   "name": "Hydro Care",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-07",
-   "run_id": "20261207T225332Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:9005800357768",
-   "name": "Men Derma Dry Control Maximum",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-07",
-   "run_id": "20261207T225332Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:8906147702116",
-   "name": "Mango Detan Clay Mask",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-07",
-   "run_id": "20261207T225332Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:8906147701492",
-   "name": "Watermelon Cooling Sunscreen",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-07",
-   "run_id": "20261207T225332Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:8904417316063",
-   "name": "Vitamin C Face Serum",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-07",
-   "run_id": "20261207T225332Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:8904213800032",
-   "name": "Zulfi Hair Cleanser",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-07",
-   "run_id": "20261207T225332Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:8901012116944",
-   "name": "Baby Shampoo with Aloe & Vitamin B5",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-07",
-   "run_id": "20261207T225332Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:8886467057403",
-   "name": "Body Love Restoring Care",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-07",
-   "run_id": "20261207T225332Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:8800366244511",
-   "name": "Zero Pore Pad",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-07",
-   "run_id": "20261207T225332Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:8720618678362",
-   "name": "AHA & BHA 10% Charcoal Complex Serum",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-07",
-   "run_id": "20261207T225332Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:8720387426195",
-   "name": "Salicylic Acid 2% Serum",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-07",
-   "run_id": "20261207T225332Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:8720181689086",
-   "name": "Fresh Cucumber Scent",
-   "change": "added",
-   "fields": "",
-   "details": ""
   }
  ],
  "imports": [
@@ -3719,10 +3719,10 @@
    "name": "Oat milk",
    "group": "Plant milk",
    "products_exact": 5,
-   "products_related": 351,
+   "products_related": 354,
    "raw_materials_exact": 0,
    "raw_materials_related": 10,
-   "new_matches_today": 4,
+   "new_matches_today": 3,
    "example_products": "Douceur d'hiver | Body Milk | Lavender Fields Forever",
    "atlas_commercial_examples": "AVEENO Daily Moisturizing Body Wash; official ingredient list includes Avena Sativa (Oat) Kernel Flour/Oil/Extract, not oat milk beverage.",
    "atlas_verification_status": "Official product example verifies oat-derived ingredients, not oat milk itself.",
@@ -3749,10 +3749,10 @@
    "name": "Soy milk",
    "group": "Plant milk",
    "products_exact": 0,
-   "products_related": 296,
+   "products_related": 297,
    "raw_materials_exact": 0,
    "raw_materials_related": 18,
-   "new_matches_today": 3,
+   "new_matches_today": 1,
    "example_products": "",
    "atlas_commercial_examples": "No soy-milk beverage product verified; search cosmetics by Glycine Soja (Soybean) Oil/Protein/Extract separately.",
    "atlas_verification_status": "Food history is not topical-use evidence.",
@@ -3809,10 +3809,10 @@
    "name": "Pea milk / pea protein beverage",
    "group": "Plant milk",
    "products_exact": 0,
-   "products_related": 56,
+   "products_related": 57,
    "raw_materials_exact": 0,
    "raw_materials_related": 7,
-   "new_matches_today": 0,
+   "new_matches_today": 1,
    "example_products": "",
    "atlas_commercial_examples": "No pea-milk beverage cosmetic verified; track Hydrolyzed Pea Protein as a separate INCI candidate.",
    "atlas_verification_status": "Ingredient and beverage evidence differ.",
@@ -3958,11 +3958,11 @@
    "atlas_id": "MILK-026",
    "name": "Lactic acid",
    "group": "Purified/derived cosmetic ingredient",
-   "products_exact": 1461,
+   "products_exact": 1472,
    "products_related": 0,
    "raw_materials_exact": 7,
    "raw_materials_related": 0,
-   "new_matches_today": 8,
+   "new_matches_today": 11,
    "example_products": "COSRX The AHA BHA PHA LHA 35 Peel | COSRX COSRX PEPTIDE-132 Ultra Perfect Hair Bonding Treatment | COSRX 5 Peptide B5 Sensitive Repair Salve Lip Balm",
    "atlas_commercial_examples": "Common in formulated exfoliating products; a product-specific example should be added only after INCI, concentration/pH claims and market are verified.",
    "atlas_verification_status": "Function depends on concentration, pH and formulation; avoid DIY acid mixing.",
