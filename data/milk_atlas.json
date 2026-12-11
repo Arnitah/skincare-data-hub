@@ -1,7 +1,7 @@
 {
  "title": "Beauty Intelligence — Milk Ingredient Atlas",
  "imported_from": "beauty_intelligence_stage_8_52B_global_milk_inventory_v1_1.html (Nitah, research review 2026-10-20)",
- "generated": "2026-12-10",
+ "generated": "2026-12-11",
  "records": [
   {
    "atlas_id": "MILK-001",
@@ -852,12 +852,12 @@
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
     "products_exact": 10,
-    "products_related": 97,
+    "products_related": 98,
     "raw_materials_exact": 1,
     "raw_materials_related": 4,
-    "new_matches_today": 0,
+    "new_matches_today": 1,
     "by_source": {
-     "open_beauty_facts": 107
+     "open_beauty_facts": 108
     },
     "by_category_group": {
      "hair": 6,
@@ -1035,12 +1035,12 @@
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
     "products_exact": 5,
-    "products_related": 354,
+    "products_related": 360,
     "raw_materials_exact": 0,
     "raw_materials_related": 10,
-    "new_matches_today": 3,
+    "new_matches_today": 6,
     "by_source": {
-     "open_beauty_facts": 354,
+     "open_beauty_facts": 360,
      "round_lab": 3,
      "cosrx": 2
     },
@@ -1196,12 +1196,12 @@
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
     "products_exact": 3,
-    "products_related": 149,
+    "products_related": 150,
     "raw_materials_exact": 0,
     "raw_materials_related": 11,
-    "new_matches_today": 0,
+    "new_matches_today": 1,
     "by_source": {
-     "open_beauty_facts": 146,
+     "open_beauty_facts": 147,
      "cosrx": 6
     },
     "by_category_group": {
@@ -1337,12 +1337,12 @@
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
     "products_exact": 0,
-    "products_related": 297,
+    "products_related": 300,
     "raw_materials_exact": 0,
     "raw_materials_related": 18,
-    "new_matches_today": 1,
+    "new_matches_today": 3,
     "by_source": {
-     "open_beauty_facts": 296,
+     "open_beauty_facts": 299,
      "round_lab": 1
     },
     "by_category_group": {},
@@ -1579,12 +1579,12 @@
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
     "products_exact": 0,
-    "products_related": 57,
+    "products_related": 58,
     "raw_materials_exact": 0,
     "raw_materials_related": 7,
     "new_matches_today": 1,
     "by_source": {
-     "open_beauty_facts": 57
+     "open_beauty_facts": 58
     },
     "by_category_group": {},
     "top_countries_sold": {},
@@ -1672,12 +1672,12 @@
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
     "products_exact": 0,
-    "products_related": 67,
+    "products_related": 68,
     "raw_materials_exact": 0,
     "raw_materials_related": 10,
-    "new_matches_today": 0,
+    "new_matches_today": 1,
     "by_source": {
-     "open_beauty_facts": 67
+     "open_beauty_facts": 68
     },
     "by_category_group": {},
     "top_countries_sold": {},
@@ -1979,16 +1979,16 @@
    "research_review_date": "2026-10-20",
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
-    "products_exact": 23,
+    "products_exact": 24,
     "products_related": 0,
     "raw_materials_exact": 2,
     "raw_materials_related": 0,
-    "new_matches_today": 0,
+    "new_matches_today": 1,
     "by_source": {
-     "open_beauty_facts": 23
+     "open_beauty_facts": 24
     },
     "by_category_group": {
-     "body": 7,
+     "body": 8,
      "hair": 6,
      "face": 5,
      "other": 4,
@@ -1996,7 +1996,7 @@
     },
     "top_countries_sold": {
      "united states": 8,
-     "france": 4,
+     "france": 5,
      "singapore": 3,
      "india": 2,
      "greece": 2,
@@ -2479,21 +2479,21 @@
    "research_review_date": "2026-10-20",
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
-    "products_exact": 1472,
+    "products_exact": 1480,
     "products_related": 0,
     "raw_materials_exact": 7,
     "raw_materials_related": 0,
-    "new_matches_today": 11,
+    "new_matches_today": 8,
     "by_source": {
-     "open_beauty_facts": 1467,
+     "open_beauty_facts": 1475,
      "cosrx": 5
     },
     "by_category_group": {
-     "other": 520,
-     "hair": 366,
-     "body": 300,
-     "face": 147,
-     "deodorant": 35,
+     "other": 521,
+     "hair": 369,
+     "body": 301,
+     "face": 149,
+     "deodorant": 36,
      "oral_care": 25,
      "fragrance": 24,
      "sun_care": 23,
@@ -2502,13 +2502,13 @@
     },
     "top_countries_sold": {
      "france": 378,
-     "germany": 327,
+     "germany": 328,
      "united states": 111,
      "spain": 87,
-     "australia": 61,
+     "australia": 62,
      "italy": 57,
-     "switzerland": 56,
-     "india": 55
+     "switzerland": 57,
+     "india": 56
     },
     "example_products": [
      {
@@ -2874,23 +2874,23 @@
    "research_review_date": "2026-10-20",
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
-    "products_exact": 76,
+    "products_exact": 77,
     "products_related": 0,
     "raw_materials_exact": 2,
     "raw_materials_related": 0,
-    "new_matches_today": 0,
+    "new_matches_today": 1,
     "by_source": {
-     "open_beauty_facts": 76
+     "open_beauty_facts": 77
     },
     "by_category_group": {
      "deodorant": 21,
      "hair": 19,
      "other": 19,
-     "body": 14,
+     "body": 15,
      "face": 3
     },
     "top_countries_sold": {
-     "france": 31,
+     "france": 32,
      "spain": 10,
      "united states": 8,
      "india": 6,
@@ -3831,17 +3831,17 @@
    "research_review_date": "2026-10-20",
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
-    "products_exact": 61,
+    "products_exact": 62,
     "products_related": 0,
     "raw_materials_exact": 0,
     "raw_materials_related": 0,
-    "new_matches_today": 0,
+    "new_matches_today": 1,
     "by_source": {
-     "open_beauty_facts": 61
+     "open_beauty_facts": 62
     },
     "by_category_group": {
      "other": 24,
-     "body": 16,
+     "body": 17,
      "face": 14,
      "makeup": 2,
      "oral_care": 2,
@@ -3850,8 +3850,8 @@
     },
     "top_countries_sold": {
      "united states": 12,
+     "france": 8,
      "spain": 8,
-     "france": 7,
      "germany": 6,
      "australia": 5,
      "netherlands": 5,
