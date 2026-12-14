@@ -24101,3 +24101,6 @@ date,run_id,source_id,table,record_id,name,change,fields,details
 2026-12-13,20261213T011127Z,open_beauty_facts,products,open_beauty_facts:9555828604684,Hair Shampoo 2 in 1 Nourishing Sunflower Scent + Australia Tea Tree,added,,
 2026-12-13,20261213T011127Z,open_beauty_facts,products,open_beauty_facts:9556006060353,Baby Milk + Rice Lotion,added,,
 2026-12-13,20261213T011127Z,open_beauty_facts,products,open_beauty_facts:9556126667852,Aloe Soothing Jelly,added,,
+2026-12-14,20261214T005548Z,windy_point,raw_materials,windy_point:olivem-300,Olivem® 300,changed,in_stock,in_stock: true -> false
+2026-12-14,20261214T005548Z,aromantic,raw_materials,aromantic:arctic-blackcurrant-seed-co2-extract,Arctic Blackcurrant Seed CO2 Extract,changed,in_stock,in_stock: true -> false
+2026-12-14,20261214T005548Z,aromantic,raw_materials,aromantic:glycerine-glycerol,"Glycerine, Glycerol",changed,in_stock,in_stock: true -> false

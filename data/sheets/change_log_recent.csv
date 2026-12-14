@@ -1,4 +1,7 @@
 date,run_id,source_id,table,record_id,name,change,fields,details
+2026-12-14,20261214T005548Z,aromantic,raw_materials,aromantic:glycerine-glycerol,"Glycerine, Glycerol",changed,in_stock,in_stock: true -> false
+2026-12-14,20261214T005548Z,aromantic,raw_materials,aromantic:arctic-blackcurrant-seed-co2-extract,Arctic Blackcurrant Seed CO2 Extract,changed,in_stock,in_stock: true -> false
+2026-12-14,20261214T005548Z,windy_point,raw_materials,windy_point:olivem-300,Olivem® 300,changed,in_stock,in_stock: true -> false
 2026-12-13,20261213T011127Z,open_beauty_facts,products,open_beauty_facts:9556126667852,Aloe Soothing Jelly,added,,
 2026-12-13,20261213T011127Z,open_beauty_facts,products,open_beauty_facts:9556006060353,Baby Milk + Rice Lotion,added,,
 2026-12-13,20261213T011127Z,open_beauty_facts,products,open_beauty_facts:9555828604684,Hair Shampoo 2 in 1 Nourishing Sunflower Scent + Australia Tea Tree,added,,
@@ -1996,6 +1999,3 @@ date,run_id,source_id,table,record_id,name,change,fields,details
 2026-11-20,20261120T174944Z,windy_point,raw_materials,windy_point:himalayan-pink-salt-bulk,Himalayan Pink Salt - Bulk,removed,,
 2026-11-20,20261120T174944Z,windy_point,raw_materials,windy_point:himalayan-pink-salt,Himalayan Pink Salt,changed,description,"description: Description Details Documents Found deep inside the Himalayan Mountains, this... -> Description Details Documents Found deep inside the Himalayan Mountains, this..."
 2026-11-20,20261120T174944Z,formulator_sample_shop,raw_materials,formulator_sample_shop:fss-ectoin,FSS ECTOIN,changed,"listing_status, tags",listing_status: removed -> active; tags: All Products; Anti-Aging; Anti-Inflammatory; Barrier Repair; Created from Sag... -> All Products; Anti-Aging; Anti-Inflammatory; Barrier Repair; Created from Sag...
-2026-11-19,20261119T181808Z,round_lab,products,round_lab:birch-juice-cleansing-pad,Birch Juice Cleansing Pad,changed,in_stock,in_stock: true -> false
-2026-11-19,20261119T181808Z,open_beauty_facts,products,open_beauty_facts:8904256023375,Aloe Hydration Body Lotion,changed,"ingredient_count, ingredients, ingredients_text, name","ingredient_count: 15 -> 16; ingredients_text: Aqua, Alcohol Denat.(7.93% V/V) Glycerin, Isopropyl Palmitate, Glyceryl Stear... -> Aqua, Alcohol Denat., Glycerin, Isopropyl Palmitate, Glyceryl Stearate SE, Ce...; name: Body Lotion Aloe Hydration -> Aloe Hydration Body Lotion"
-2026-11-19,20261119T181808Z,open_beauty_facts,products,open_beauty_facts:8901138834937,Lip Balm Mini,added,,

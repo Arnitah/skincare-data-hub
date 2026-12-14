@@ -568,7 +568,7 @@ bht. aqua water,BHT. AQUA /WATER,candidate,,0,2,,,,U,,candidate,,,open_beauty_fa
 bifida ferment filtrate,Bifida Ferment Filtrate,candidate,,0,9,,,,U,,candidate,,,open_beauty_facts
 bilberry extract,Bilberry Extract,candidate,,1,1,,,,U,,candidate,,,lotioncrafter; open_beauty_facts
 bioflavonoids,Bioflavonoids,candidate,,0,7,,,,U,,candidate,,,open_beauty_facts
-biolage,BIOLAGE,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
+biolage,biolage,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 biosaccharide gum - 1,Biosaccharide Gum - 1,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 biosaccharide gum-4,Biosaccharide Gum-4,candidate,,0,14,,,,U,,candidate,,,open_beauty_facts
 bis - ethylhexyloxyphenol methoxyphenyl triazine,BIS - ETHYLHEXYLOXYPHENOL METHOXYPHENYL TRIAZINE,candidate,,0,12,,,,U,,candidate,,,open_beauty_facts
@@ -1129,7 +1129,7 @@ citrus aurantium bergamia peel water,Citrus Aurantium Bergamia Peel Water,candid
 citrus aurantium dulcis,citrus aurantium dulcis (orange fruit oil/huile de fruit d'orange),candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 citrus aurantium dulcis flower extract,Citrus Aurantium Dulcis Flower Extract,candidate,,0,25,,,,U,,candidate,,,open_beauty_facts
 citrus aurantium dulcis flower oil,Citrus Aurantium Dulcis (Orange) Flower Oil,candidate,,0,3,EU: restricted,,,U,,candidate,,,open_beauty_facts
-citrus aurantium dulcis fruit extract orange fruit extract,citrus aurantium dulcis fruit extract/orange fruit extract,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
+citrus aurantium dulcis fruit extract orange fruit extract,CITRUS AURANTIUM DULCIS FRUIT EXTRACT / ORANGE FRUIT EXTRACT,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 citrus aurantium dulcis fruit water. organically produced ingredients. from 94 organic ingredients,Citrus aurantium dulcis (Orange) fruit water*. *Organically produced ingredients. From 94% organic ingredients,candidate,,1,0,,,,U,,candidate,,,aromantic
 citrus aurantium dulcis oil,Citrus Aurantium Dulcis (Orange) Oil,candidate,,0,30,,,,U,,candidate,,,open_beauty_facts
 citrus aurantium dulcis oil orange peel oil,Citrus Aurantium Dulcis Oil / Orange Peel Oil,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
@@ -2375,7 +2375,7 @@ konjac glucomannan powder,Konjac Glucomannan Powder,candidate,,1,0,,,,U,,candida
 konservierungsmittel,Konservierungsmittel (Lactic Acid),candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 kt13 oxp,KT13 oxp,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 kunzea pomifera fruit extract,Kunzea pomifera Fruit Extract,candidate,1174757-73-3,1,0,,,,U,,candidate,,,native_extracts
-l-ascorbic acid,L-Ascorbic Acid,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
+l-ascorbic acid,L-Ascorbic Acid (Vitamin-C),candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 l-limonene,L-Limonene,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 l-menthol,L-Menthol,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts; round_lab
 la lucia,La Lucia,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
@@ -2825,7 +2825,7 @@ natural and artificial flavors,natural and artificial flavors,candidate,,0,4,,,,
 natural annatto ci75120,Natural Annatto CI75120,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 natural fennel flavor,Natural Fennel Flavor,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 natural fragrance,Natural Fragrance,candidate,,0,25,,,,U,,candidate,,,open_beauty_facts
-natural oils,Natural oils,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
+natural oils,Natural Oils,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 natural soap,Natural soap,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 natural spearmint flavor,Natural Spearmint Flavor,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 naturally derived flavor,Naturally Derived Flavor,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
@@ -3133,7 +3133,7 @@ peg-150 decyl alcohol smdi copolymer,PEG-150/DECYL ALCOHOL/SMDI COPOLYMER,candid
 peg-150 distearate,PEG-150 Distearate,candidate,,1,170,,,,U,,candidate,,,open_beauty_facts; windy_point
 peg-16 soy sterol,PEG-16 Soy Sterol,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 peg-18 glyceryl oleate cocoate,PEG-18 Glyceryl Oleate/Cocoate,candidate,,0,23,,,,U,,candidate,,,open_beauty_facts
-peg-2 laurate,PEG-2 Laurate,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
+peg-2 laurate,PEG-2 LAURATE,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 peg-2 oleamine,PEG-2 OLEAMINE,candidate,,0,9,,,,U,,candidate,,,open_beauty_facts
 peg-20 castor oil,PEG-20 Castor Oil,candidate,,0,6,,,,U,,candidate,,,open_beauty_facts
 peg-20 glyceryl triisostearate,PEG-20 Glyceryl Triisostearate,candidate,,0,20,,,,U,,candidate,,,open_beauty_facts
@@ -3439,7 +3439,7 @@ polyhydroxybutyrate,polyhydroxybutyrate,candidate,,0,2,,,,U,,candidate,,,open_be
 polyhydroxystearate,polyhydroxystearate,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 polyhydroxystearic acid,Polyhydroxystearic Acid,candidate,,1,181,,,,U,,candidate,,,formulator_sample_shop; open_beauty_facts
 polyimide-1,Polyimide-1,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
-polymer,Polymer,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
+polymer,POLYMER,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 polymethyl,Polymethyl,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 polymnia sonchifolia root juice,Polymnia Sonchifolia Root Juice,candidate,,0,19,,,,U,,candidate,,,open_beauty_facts
 polyouaternium-7,POLYOUATERNIUM-7,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
