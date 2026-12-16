@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T04:20:22+00:00",
- "run_id": "20261216T042022Z",
+ "generated_at": "2026-12-16T19:28:09+00:00",
+ "run_id": "20261216T192809Z",
  "date": "2026-12-16",
  "totals": {
   "raw_materials": 1905,
@@ -27,15 +27,15 @@
    "base_url": "https://www.nativeextracts.com",
    "active": true,
    "last_run_status": "partial",
-   "last_run_at": "2026-12-16T04:20:22+00:00",
-   "last_success_at": "2026-12-16T04:20:22+00:00",
+   "last_run_at": "2026-12-16T19:28:09+00:00",
+   "last_success_at": "2026-12-16T19:28:09+00:00",
    "consecutive_failures": 0,
    "records_active": 252,
    "records_added": 0,
    "records_changed": 0,
    "records_removed": 0,
-   "duration_seconds": 238.3,
-   "message": "7 product page(s) failed to load; kept previous data for those"
+   "duration_seconds": 239.7,
+   "message": "8 product page(s) failed to load; kept previous data for those"
   },
   {
    "source_id": "lotioncrafter",
@@ -48,14 +48,14 @@
    "base_url": "https://lotioncrafter.com",
    "active": true,
    "last_run_status": "passed",
-   "last_run_at": "2026-12-16T04:20:22+00:00",
-   "last_success_at": "2026-12-16T04:20:22+00:00",
+   "last_run_at": "2026-12-16T19:28:09+00:00",
+   "last_success_at": "2026-12-16T19:28:09+00:00",
    "consecutive_failures": 0,
    "records_active": 349,
    "records_added": 0,
-   "records_changed": 3,
+   "records_changed": 0,
    "records_removed": 0,
-   "duration_seconds": 3.7,
+   "duration_seconds": 3.6,
    "message": ""
   },
   {
@@ -69,14 +69,14 @@
    "base_url": "https://formulatorsampleshop.com",
    "active": true,
    "last_run_status": "passed",
-   "last_run_at": "2026-12-16T04:20:22+00:00",
-   "last_success_at": "2026-12-16T04:20:22+00:00",
+   "last_run_at": "2026-12-16T19:28:09+00:00",
+   "last_success_at": "2026-12-16T19:28:09+00:00",
    "consecutive_failures": 0,
    "records_active": 704,
-   "records_added": 1,
+   "records_added": 0,
    "records_changed": 0,
    "records_removed": 0,
-   "duration_seconds": 1087.9,
+   "duration_seconds": 1143.9,
    "message": ""
   },
   {
@@ -90,14 +90,14 @@
    "base_url": "https://windypointsoap.com",
    "active": true,
    "last_run_status": "passed",
-   "last_run_at": "2026-12-16T04:20:22+00:00",
-   "last_success_at": "2026-12-16T04:20:22+00:00",
+   "last_run_at": "2026-12-16T19:28:09+00:00",
+   "last_success_at": "2026-12-16T19:28:09+00:00",
    "consecutive_failures": 0,
    "records_active": 266,
    "records_added": 0,
-   "records_changed": 2,
+   "records_changed": 0,
    "records_removed": 0,
-   "duration_seconds": 8.9,
+   "duration_seconds": 8.5,
    "message": ""
   },
   {
@@ -111,14 +111,14 @@
    "base_url": "https://aromantic.co.uk",
    "active": true,
    "last_run_status": "passed",
-   "last_run_at": "2026-12-16T04:20:22+00:00",
-   "last_success_at": "2026-12-16T04:20:22+00:00",
+   "last_run_at": "2026-12-16T19:28:09+00:00",
+   "last_success_at": "2026-12-16T19:28:09+00:00",
    "consecutive_failures": 0,
    "records_active": 334,
    "records_added": 0,
-   "records_changed": 3,
+   "records_changed": 1,
    "records_removed": 0,
-   "duration_seconds": 4.2,
+   "duration_seconds": 3.8,
    "message": ""
   },
   {
@@ -132,14 +132,14 @@
    "base_url": "https://world.openbeautyfacts.org",
    "active": true,
    "last_run_status": "passed",
-   "last_run_at": "2026-12-16T04:20:22+00:00",
-   "last_success_at": "2026-12-16T04:20:22+00:00",
+   "last_run_at": "2026-12-16T19:28:09+00:00",
+   "last_success_at": "2026-12-16T19:28:09+00:00",
    "consecutive_failures": 0,
    "records_active": 22727,
-   "records_added": 90,
-   "records_changed": 7,
+   "records_added": 0,
+   "records_changed": 0,
    "records_removed": 0,
-   "duration_seconds": 12.0,
+   "duration_seconds": 12.1,
    "message": ""
   },
   {
@@ -153,12 +153,12 @@
    "base_url": "https://roundlab.com",
    "active": true,
    "last_run_status": "passed",
-   "last_run_at": "2026-12-16T04:20:22+00:00",
-   "last_success_at": "2026-12-16T04:20:22+00:00",
+   "last_run_at": "2026-12-16T19:28:09+00:00",
+   "last_success_at": "2026-12-16T19:28:09+00:00",
    "consecutive_failures": 0,
    "records_active": 62,
    "records_added": 0,
-   "records_changed": 1,
+   "records_changed": 0,
    "records_removed": 0,
    "duration_seconds": 1.2,
    "message": ""
@@ -174,14 +174,14 @@
    "base_url": "https://www.cosrx.com",
    "active": true,
    "last_run_status": "passed",
-   "last_run_at": "2026-12-16T04:20:22+00:00",
-   "last_success_at": "2026-12-16T04:20:22+00:00",
+   "last_run_at": "2026-12-16T19:28:09+00:00",
+   "last_success_at": "2026-12-16T19:28:09+00:00",
    "consecutive_failures": 0,
    "records_active": 98,
-   "records_added": 1,
-   "records_changed": 0,
-   "records_removed": 1,
-   "duration_seconds": 214.7,
+   "records_added": 0,
+   "records_changed": 1,
+   "records_removed": 0,
+   "duration_seconds": 214.5,
    "message": ""
   },
   {
@@ -195,14 +195,14 @@
    "base_url": "eu",
    "active": true,
    "last_run_status": "passed",
-   "last_run_at": "2026-12-16T04:20:22+00:00",
-   "last_success_at": "2026-12-16T04:20:22+00:00",
+   "last_run_at": "2026-12-16T19:28:09+00:00",
+   "last_success_at": "2026-12-16T19:28:09+00:00",
    "consecutive_failures": 0,
    "records_active": 2353,
    "records_added": 0,
    "records_changed": 0,
    "records_removed": 0,
-   "duration_seconds": 23.8,
+   "duration_seconds": 67.7,
    "message": ""
   },
   {
@@ -216,14 +216,14 @@
    "base_url": "ca",
    "active": true,
    "last_run_status": "passed",
-   "last_run_at": "2026-12-16T04:20:22+00:00",
-   "last_success_at": "2026-12-16T04:20:22+00:00",
+   "last_run_at": "2026-12-16T19:28:09+00:00",
+   "last_success_at": "2026-12-16T19:28:09+00:00",
    "consecutive_failures": 0,
    "records_active": 580,
    "records_added": 0,
    "records_changed": 0,
    "records_removed": 0,
-   "duration_seconds": 8.3,
+   "duration_seconds": 21.7,
    "message": ""
   },
   {
@@ -237,14 +237,14 @@
    "base_url": "us",
    "active": true,
    "last_run_status": "passed",
-   "last_run_at": "2026-12-16T04:20:22+00:00",
-   "last_success_at": "2026-12-16T04:20:22+00:00",
+   "last_run_at": "2026-12-16T19:28:09+00:00",
+   "last_success_at": "2026-12-16T19:28:09+00:00",
    "consecutive_failures": 0,
    "records_active": 99,
    "records_added": 0,
    "records_changed": 0,
    "records_removed": 0,
-   "duration_seconds": 1.1,
+   "duration_seconds": 5.1,
    "message": ""
   },
   {
@@ -461,10 +461,6 @@
  "history": {
   "native_extracts": [
    {
-    "run_id": "20261115T162250Z",
-    "status": "partial"
-   },
-   {
     "run_id": "20261116T193724Z",
     "status": "passed"
    },
@@ -578,15 +574,15 @@
    },
    {
     "run_id": "20261216T042022Z",
+    "status": "partial"
+   },
+   {
+    "run_id": "20261216T192809Z",
     "status": "partial"
    }
   ],
   "lotioncrafter": [
    {
-    "run_id": "20261115T162250Z",
-    "status": "passed"
-   },
-   {
     "run_id": "20261116T193724Z",
     "status": "passed"
    },
@@ -700,15 +696,15 @@
    },
    {
     "run_id": "20261216T042022Z",
+    "status": "passed"
+   },
+   {
+    "run_id": "20261216T192809Z",
     "status": "passed"
    }
   ],
   "formulator_sample_shop": [
    {
-    "run_id": "20261115T162250Z",
-    "status": "passed"
-   },
-   {
     "run_id": "20261116T193724Z",
     "status": "passed"
    },
@@ -822,15 +818,15 @@
    },
    {
     "run_id": "20261216T042022Z",
+    "status": "passed"
+   },
+   {
+    "run_id": "20261216T192809Z",
     "status": "passed"
    }
   ],
   "windy_point": [
    {
-    "run_id": "20261115T162250Z",
-    "status": "passed"
-   },
-   {
     "run_id": "20261116T193724Z",
     "status": "passed"
    },
@@ -944,15 +940,15 @@
    },
    {
     "run_id": "20261216T042022Z",
+    "status": "passed"
+   },
+   {
+    "run_id": "20261216T192809Z",
     "status": "passed"
    }
   ],
   "aromantic": [
    {
-    "run_id": "20261115T162250Z",
-    "status": "passed"
-   },
-   {
     "run_id": "20261116T193724Z",
     "status": "passed"
    },
@@ -1066,15 +1062,15 @@
    },
    {
     "run_id": "20261216T042022Z",
+    "status": "passed"
+   },
+   {
+    "run_id": "20261216T192809Z",
     "status": "passed"
    }
   ],
   "open_beauty_facts": [
    {
-    "run_id": "20261115T162250Z",
-    "status": "passed"
-   },
-   {
     "run_id": "20261116T193724Z",
     "status": "passed"
    },
@@ -1188,15 +1184,15 @@
    },
    {
     "run_id": "20261216T042022Z",
+    "status": "passed"
+   },
+   {
+    "run_id": "20261216T192809Z",
     "status": "passed"
    }
   ],
   "round_lab": [
    {
-    "run_id": "20261115T162250Z",
-    "status": "passed"
-   },
-   {
     "run_id": "20261116T193724Z",
     "status": "passed"
    },
@@ -1310,15 +1306,15 @@
    },
    {
     "run_id": "20261216T042022Z",
+    "status": "passed"
+   },
+   {
+    "run_id": "20261216T192809Z",
     "status": "passed"
    }
   ],
   "cosrx": [
    {
-    "run_id": "20261115T162250Z",
-    "status": "passed"
-   },
-   {
     "run_id": "20261116T193724Z",
     "status": "passed"
    },
@@ -1432,15 +1428,15 @@
    },
    {
     "run_id": "20261216T042022Z",
+    "status": "passed"
+   },
+   {
+    "run_id": "20261216T192809Z",
     "status": "passed"
    }
   ],
   "reg_eu": [
    {
-    "run_id": "20261115T162250Z",
-    "status": "passed"
-   },
-   {
     "run_id": "20261116T193724Z",
     "status": "passed"
    },
@@ -1554,15 +1550,15 @@
    },
    {
     "run_id": "20261216T042022Z",
+    "status": "passed"
+   },
+   {
+    "run_id": "20261216T192809Z",
     "status": "passed"
    }
   ],
   "reg_ca": [
    {
-    "run_id": "20261115T162250Z",
-    "status": "passed"
-   },
-   {
     "run_id": "20261116T193724Z",
     "status": "passed"
    },
@@ -1676,15 +1672,15 @@
    },
    {
     "run_id": "20261216T042022Z",
+    "status": "passed"
+   },
+   {
+    "run_id": "20261216T192809Z",
     "status": "passed"
    }
   ],
   "reg_us": [
    {
-    "run_id": "20261115T162250Z",
-    "status": "passed"
-   },
-   {
     "run_id": "20261116T193724Z",
     "status": "passed"
    },
@@ -1799,10 +1795,36 @@
    {
     "run_id": "20261216T042022Z",
     "status": "passed"
+   },
+   {
+    "run_id": "20261216T192809Z",
+    "status": "passed"
    }
   ]
  },
  "recent_changes": [
+  {
+   "date": "2026-12-16",
+   "run_id": "20261216T192809Z",
+   "source_id": "cosrx",
+   "table": "products",
+   "record_id": "cosrx:full-fit-propolis-light-cream",
+   "name": "Full Fit Propolis Light Cream",
+   "change": "changed",
+   "fields": "in_stock",
+   "details": "in_stock: true -> false"
+  },
+  {
+   "date": "2026-12-16",
+   "run_id": "20261216T192809Z",
+   "source_id": "aromantic",
+   "table": "raw_materials",
+   "record_id": "aromantic:organic-camellia-seed-oil",
+   "name": "Organic Camellia Seed Oil",
+   "change": "changed",
+   "fields": "in_stock",
+   "details": "in_stock: false -> true"
+  },
   {
    "date": "2026-12-16",
    "run_id": "20261216T042022Z",
@@ -3430,28 +3452,6 @@
    "change": "added",
    "fields": "",
    "details": ""
-  },
-  {
-   "date": "2026-12-15",
-   "run_id": "20261215T064034Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:8720181785634",
-   "name": "Sunset Fresh XXL Deodorant Bodyspray",
-   "change": "added",
-   "fields": "",
-   "details": ""
-  },
-  {
-   "date": "2026-12-15",
-   "run_id": "20261215T064034Z",
-   "source_id": "open_beauty_facts",
-   "table": "products",
-   "record_id": "open_beauty_facts:8720181594809",
-   "name": "Whole Body Deo Lavender & Chamomile Scent",
-   "change": "changed",
-   "fields": "ingredients_text, name",
-   "details": "ingredients_text: Aqua, Glycerin, Propylene Glycol, Dipropylene Glycol, Sodium Stearate, Poloxa... -> Aqua, Glycerin, Propylene Glycol, Dipropylene Glycol, Sodium Stearate, Poloxa...; name: (unnamed) -> Whole Body Deo Lavender & Chamomile Scent"
   }
  ],
  "imports": [

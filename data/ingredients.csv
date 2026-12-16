@@ -2849,7 +2849,7 @@ cymbopogon martini oil,Cymbopogon Martini Oil,candidate,,3,32,,,,U,,candidate,,,
 cymbopogon nardus,"CYMBOPOGON NARDUS (3,00%)",candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 cymbopogon nardus oil,Cymbopogon Nardus (Citronella) Oil,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 cymbopogon schoenanthus extract,Cymbopogon Schoenanthus Extract,candidate,,0,7,,,,U,,candidate,,,open_beauty_facts
-cymbopogon schoenanthus leaf extract,Cymbopogon Schoenanthus Leaf Extract,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
+cymbopogon schoenanthus leaf extract,CYMBOPOGON SCHOENANTHUS (LEMONGRASS) LEAF EXTRACT,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 cymbopogon schoenanthus oil,Cymbopogon Schoenanthus Oil,candidate,,0,9,EU: restricted,,,U,,candidate,,,open_beauty_facts
 cymbopogon winterianus herb oil,Cymbopogon Winterianus Herb Oil,candidate,,0,8,,,,U,,candidate,,,open_beauty_facts
 cymidium grandiflorum flower extract,Cymidium Grandiflorum Flower Extract,candidate,,1,0,,,,U,,candidate,,,formulator_sample_shop
@@ -4390,7 +4390,7 @@ hydrogenated microcrystalline wax,hydrogenated microcrystalline wax,candidate,,0
 hydrogenated mineral oil,HYDROGENATED MINERAL OIL,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 hydrogenated olive oil,Hydrogenated Olive Oil,candidate,,1,25,,,,U,,candidate,,,lotioncrafter; open_beauty_facts
 hydrogenated olive oil decyl esters,Hydrogenated Olive Oil Decyl Esters,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-hydrogenated olive oil stearyl esters,Hydrogenated Olive Oil Stearyl Esters,candidate,,0,6,,,,U,,candidate,,,open_beauty_facts
+hydrogenated olive oil stearyl esters,HYDROGENATED OLIVE OIL STEARYL ESTERS,candidate,,0,6,,,,U,,candidate,,,open_beauty_facts
 hydrogenated olive oil unsaponifiables,HYDROGENATED OLIVE OIL UNSAPONIFIABLES,candidate,,1,46,,,,U,,candidate,,,lotioncrafter; open_beauty_facts
 hydrogenated palm,HYDROGENATED PALM,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 hydrogenated palm acid,Hydrogenated Palm Acid,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts; round_lab
@@ -4690,7 +4690,7 @@ inuline,inuline,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 iodopropinil butilcarbamato,Iodopropinil butilcarbamato,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 iodopropynyl,Iodopropynyl,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 iodopropynyl butylcarbamate,Iodopropynyl Butylcarbamate,candidate,55406-53-6,2,152,EU: permitted preservative (limits apply) (max a) 0.02%),,,U,,candidate,,,formulator_sample_shop; open_beauty_facts; windy_point
-ionone,ionone,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
+ionone,IONONE,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
 ipomoea batatas extract,Ipomoea Batatas (sweet potatoes) extract,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 ipomoea batatas root extract,Ipomoea Batatas Root Extract,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 ipomoea batatas tuber extract,Ipomoea Batatas Tuber Extract,candidate,,1,0,,,,U,,candidate,,,formulator_sample_shop
@@ -6052,7 +6052,7 @@ oleth-5 phosphate,oleth-5 phosphate,candidate,,0,5,,,,U,,candidate,,,open_beauty
 oleyl acetate,Oleyl Acetate,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 oleyl alcohol,Oleyl Alcohol,candidate,,0,41,,,,U,,candidate,,,open_beauty_facts
 oleyl erucate,OLEYL ERUCATE,candidate,,0,39,,,,U,,candidate,,,open_beauty_facts
-oligopeptide-1,OLIGOPEPTIDE-1,candidate,,0,6,,,,U,,candidate,,,open_beauty_facts
+oligopeptide-1,Oligopeptide-1,candidate,,0,6,,,,U,,candidate,,,open_beauty_facts
 oligopeptide-10,Oligopeptide-10,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 oligopeptide-2,Oligopeptide-2,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 oligopeptide-68,Oligopeptide-68,candidate,,0,2,,,,U,,candidate,,,cosrx
@@ -7675,7 +7675,7 @@ rosmarinus officinalis extract,ROSMARINUS OFFICINALIS (ROSEMARY) EXTRACT,candida
 rosmarinus officinalis extract rosemary extract,ROSMARINUS OFFICINALIS EXTRACT / ROSEMARY EXTRACT,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 rosmarinus officinalis flower extract,Rosmarinus Officinalis (Rosemary) Flower Extract,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 rosmarinus officinalis flower leaf stem oil,Rosmarinus Officinalis (Rosemary) Flower/Leaf/Stem Oil,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-rosmarinus officinalis flower leaf stem water,Rosmarinus Officinalis Flower/Leaf/Stem Water,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
+rosmarinus officinalis flower leaf stem water,rosmarinus officinalis (rosemary) flower/leaf/stem water,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 rosmarinus officinalis flower oil,Rosmarinus Officinalis Flower Oil,candidate,,0,5,,,,U,,candidate,,,open_beauty_facts
 rosmarinus officinalis leaf,Rosmarinus Officinalis Leaf,candidate,,1,4,,,,U,,candidate,,,aromantic; open_beauty_facts
 rosmarinus officinalis leaf extract,Rosmarinus Officinalis (Rosemary) Leaf Extract,candidate,84604-14-8,20,318,,,,U,,candidate,,,aromantic; formulator_sample_shop; lotioncrafter; native_extracts; open_beauty_facts
@@ -8742,7 +8742,7 @@ tanacetum annuum flower oil,tanacetum annuum flower oil,candidate,,0,5,,,,U,,can
 tannic acid,Tannic Acid,candidate,,1,5,,,,U,,candidate,,,aromantic; open_beauty_facts
 tapioca maltodextrin,tapioca maltodextrin,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 tapioca starch,Tapioca Starch,candidate,,3,237,,,,U,,candidate,,,formulator_sample_shop; open_beauty_facts; windy_point
-taraxacum officinale extract,Taraxacum Officinale Extract (Organic Dandelion),candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
+taraxacum officinale extract,TARAXACUM OFFICINALE (DANDELION) EXTRACT,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 taraxacum officinale extract taraxacum officinale rhizone root extract,Taraxacum officinale Extract Taraxacum officinale (Dandelion) Rhizone/Root Extract,candidate,68990-74-9 / 84775-55-3,1,0,,,,U,,candidate,,,native_extracts
 taraxacum officinale leaf extract,Taraxacum Officinale (Dandelion) Leaf Extract,candidate,,0,4,,,,U,,candidate,,,open_beauty_facts
 taraxacum officinale rhizome root extract,Taraxacum Officinale (Dandelion) Rhizome/Root Extract,candidate,,0,7,,,,U,,candidate,,,open_beauty_facts
@@ -9199,7 +9199,7 @@ vanilla,Vanilla,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 vanilla flavor,Vanilla Flavor,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 vanilla fragrance,VANILLA FRAGRANCE,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
 vanilla planifolia,vanilla planifolia,candidate,,0,2,,,,U,,candidate,,,open_beauty_facts
-vanilla planifolia bean extract,Vanilla Planifolia Bean Extract,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
+vanilla planifolia bean extract,VANILLA PLANIFOLIA (VANILLA) BEAN EXTRACT,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 vanilla planifolia extract,Vanilla Planifolia Extract,candidate,,0,9,,,,U,,candidate,,,open_beauty_facts
 vanilla planifolia extract vanilla planifolia fruit extract,VANILLA PLANIFOLIA EXTRACT / VANILLA PLANIFOLIA FRUIT EXTRACT,candidate,,0,3,,,,U,,candidate,,,open_beauty_facts
 vanilla planifolia fruit,VANILLA PLANIFOLIA FRUIT,candidate,,1,2,,,,U,,candidate,,,lotioncrafter; open_beauty_facts

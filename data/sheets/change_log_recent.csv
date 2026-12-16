@@ -1,4 +1,6 @@
 date,run_id,source_id,table,record_id,name,change,fields,details
+2026-12-16,20261216T192809Z,cosrx,products,cosrx:full-fit-propolis-light-cream,Full Fit Propolis Light Cream,changed,in_stock,in_stock: true -> false
+2026-12-16,20261216T192809Z,aromantic,raw_materials,aromantic:organic-camellia-seed-oil,Organic Camellia Seed Oil,changed,in_stock,in_stock: false -> true
 2026-12-16,20261216T042022Z,cosrx,products,cosrx:the-vitamin-c-13-serum-번들,The Vitamin C 13 Serum,removed,,
 2026-12-16,20261216T042022Z,cosrx,products,cosrx:the-vitamin-c-13-serum-bundle,The Vitamin C 13 Serum,added,,
 2026-12-16,20261216T042022Z,round_lab,products,round_lab:pine-calming-cica-primer-sunscreen-50ml,Pine Calming Cica Primer Sunscreen 50ml,changed,in_stock,in_stock: true -> false
@@ -1997,5 +1999,3 @@ date,run_id,source_id,table,record_id,name,change,fields,details
 2026-11-26,20261126T190138Z,open_beauty_facts,products,open_beauty_facts:9348918004880,Manuka Honey + Vanilla Bean,added,,
 2026-11-26,20261126T190138Z,open_beauty_facts,products,open_beauty_facts:9309003885005,NOURISH HAIR OIL PROTECT • NOURISH HAIR MST,added,,
 2026-11-26,20261126T190138Z,open_beauty_facts,products,open_beauty_facts:9000101656695,Silky Shine Shampoo,added,,
-2026-11-26,20261126T190138Z,open_beauty_facts,products,open_beauty_facts:8800307377391,Eternal Honmoon Brightening Collagen Mask,added,,
-2026-11-26,20261126T190138Z,open_beauty_facts,products,open_beauty_facts:8006540768877,Satin Care Avocado Twist,added,,
