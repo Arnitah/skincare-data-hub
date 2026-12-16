@@ -1,7 +1,7 @@
 {
  "title": "Beauty Intelligence — Milk Ingredient Atlas",
  "imported_from": "beauty_intelligence_stage_8_52B_global_milk_inventory_v1_1.html (Nitah, research review 2026-10-20)",
- "generated": "2026-12-15",
+ "generated": "2026-12-16",
  "records": [
   {
    "atlas_id": "MILK-001",
@@ -30,7 +30,7 @@
     "products_related": 0,
     "raw_materials_exact": 0,
     "raw_materials_related": 0,
-    "new_matches_today": 1,
+    "new_matches_today": 0,
     "by_source": {
      "open_beauty_facts": 103
     },
@@ -560,7 +560,7 @@
     "products_related": 0,
     "raw_materials_exact": 1,
     "raw_materials_related": 0,
-    "new_matches_today": 1,
+    "new_matches_today": 0,
     "by_source": {
      "open_beauty_facts": 27
     },
@@ -855,7 +855,7 @@
     "products_related": 98,
     "raw_materials_exact": 1,
     "raw_materials_related": 4,
-    "new_matches_today": 1,
+    "new_matches_today": 0,
     "by_source": {
      "open_beauty_facts": 109
     },
@@ -881,6 +881,15 @@
      },
      {
       "brand": "",
+      "name": "Sticky Dates Dusting Powder",
+      "source_id": "open_beauty_facts",
+      "matched_ingredient": "Coconut Milk Powder (Cocos Nucifera; Maltodextrin)",
+      "ingredient_position": 5,
+      "ingredient_count": 17,
+      "url": "https://world.openbeautyfacts.org/product/0684742641198"
+     },
+     {
+      "brand": "",
       "name": "Dr. Squatch Fresh Falls",
       "source_id": "open_beauty_facts",
       "matched_ingredient": "Coconut Milk",
@@ -896,15 +905,6 @@
       "ingredient_position": 5,
       "ingredient_count": 20,
       "url": "https://world.openbeautyfacts.org/product/8904430205979"
-     },
-     {
-      "brand": "",
-      "name": "Sticky Dates Dusting Powder",
-      "source_id": "open_beauty_facts",
-      "matched_ingredient": "Coconut Milk Powder (Cocos Nucifera; Maltodextrin)",
-      "ingredient_position": 5,
-      "ingredient_count": 17,
-      "url": "https://world.openbeautyfacts.org/product/0684742641198"
      },
      {
       "brand": "",
@@ -1045,12 +1045,12 @@
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
     "products_exact": 5,
-    "products_related": 371,
+    "products_related": 373,
     "raw_materials_exact": 0,
     "raw_materials_related": 10,
-    "new_matches_today": 5,
+    "new_matches_today": 2,
     "by_source": {
-     "open_beauty_facts": 371,
+     "open_beauty_facts": 373,
      "round_lab": 3,
      "cosrx": 2
     },
@@ -1206,12 +1206,12 @@
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
     "products_exact": 3,
-    "products_related": 159,
+    "products_related": 161,
     "raw_materials_exact": 0,
     "raw_materials_related": 11,
-    "new_matches_today": 7,
+    "new_matches_today": 2,
     "by_source": {
-     "open_beauty_facts": 156,
+     "open_beauty_facts": 158,
      "cosrx": 6
     },
     "by_category_group": {
@@ -1347,12 +1347,12 @@
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
     "products_exact": 0,
-    "products_related": 316,
+    "products_related": 317,
     "raw_materials_exact": 0,
     "raw_materials_related": 18,
-    "new_matches_today": 3,
+    "new_matches_today": 1,
     "by_source": {
-     "open_beauty_facts": 315,
+     "open_beauty_facts": 316,
      "round_lab": 1
     },
     "by_category_group": {},
@@ -1682,12 +1682,12 @@
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
     "products_exact": 0,
-    "products_related": 71,
+    "products_related": 74,
     "raw_materials_exact": 0,
     "raw_materials_related": 10,
     "new_matches_today": 3,
     "by_source": {
-     "open_beauty_facts": 71
+     "open_beauty_facts": 74
     },
     "by_category_group": {},
     "top_countries_sold": {},
@@ -2303,7 +2303,7 @@
     "products_related": 0,
     "raw_materials_exact": 2,
     "raw_materials_related": 0,
-    "new_matches_today": 1,
+    "new_matches_today": 0,
     "by_source": {
      "open_beauty_facts": 28,
      "cosrx": 2
@@ -2489,33 +2489,33 @@
    "research_review_date": "2026-10-20",
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
-    "products_exact": 1528,
+    "products_exact": 1533,
     "products_related": 0,
     "raw_materials_exact": 7,
     "raw_materials_related": 0,
-    "new_matches_today": 23,
+    "new_matches_today": 5,
     "by_source": {
-     "open_beauty_facts": 1523,
+     "open_beauty_facts": 1528,
      "cosrx": 5
     },
     "by_category_group": {
-     "other": 533,
+     "other": 535,
      "hair": 385,
      "body": 309,
-     "face": 154,
-     "deodorant": 40,
+     "face": 155,
+     "deodorant": 41,
      "oral_care": 27,
      "fragrance": 25,
-     "sun_care": 23,
+     "sun_care": 24,
      "makeup": 19,
      "baby": 13
     },
     "top_countries_sold": {
      "france": 381,
-     "germany": 341,
-     "united states": 118,
+     "germany": 342,
+     "united states": 120,
      "spain": 87,
-     "india": 65,
+     "india": 67,
      "switzerland": 63,
      "australia": 62,
      "italy": 57
@@ -2613,12 +2613,12 @@
      },
      {
       "brand": "",
-      "name": "Lingettes à l'eau",
+      "name": "Lactic Acid 5% + HA",
       "source_id": "open_beauty_facts",
       "matched_ingredient": "LACTIC ACID",
       "ingredient_position": 2,
-      "ingredient_count": 6,
-      "url": "https://world.openbeautyfacts.org/product/3596710520565"
+      "ingredient_count": 15,
+      "url": "https://world.openbeautyfacts.org/product/0769915195842"
      },
      {
       "brand": "",
@@ -2627,7 +2627,7 @@
       "matched_ingredient": "LACTIC ACID",
       "ingredient_position": 2,
       "ingredient_count": 6,
-      "url": "https://world.openbeautyfacts.org/product/3596710532933"
+      "url": "https://world.openbeautyfacts.org/product/3596710520565"
      }
     ],
     "example_raw_materials": [
@@ -2888,7 +2888,7 @@
     "products_related": 0,
     "raw_materials_exact": 2,
     "raw_materials_related": 0,
-    "new_matches_today": 1,
+    "new_matches_today": 0,
     "by_source": {
      "open_beauty_facts": 78
     },
@@ -3841,28 +3841,28 @@
    "research_review_date": "2026-10-20",
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
-    "products_exact": 65,
+    "products_exact": 66,
     "products_related": 0,
     "raw_materials_exact": 0,
     "raw_materials_related": 0,
     "new_matches_today": 1,
     "by_source": {
-     "open_beauty_facts": 65
+     "open_beauty_facts": 66
     },
     "by_category_group": {
      "other": 25,
      "body": 18,
      "face": 14,
+     "deodorant": 3,
      "makeup": 2,
      "oral_care": 2,
-     "deodorant": 2,
      "hair": 2
     },
     "top_countries_sold": {
      "united states": 12,
      "france": 8,
+     "germany": 8,
      "spain": 8,
-     "germany": 7,
      "australia": 5,
      "netherlands": 5,
      "norway": 5,
