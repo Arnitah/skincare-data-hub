@@ -1,4 +1,196 @@
 date,run_id,source_id,table,record_id,name,change,fields,details
+2026-12-17,20261217T154943Z,cosrx,products,cosrx:cosrx-the-blue-peptide-bakuchiol-hydra-plump-boosting-mist,COSRX The Blue Peptide Bakuchiol Hydra Plump Boosting Mist,removed,,
+2026-12-17,20261217T154943Z,cosrx,products,cosrx:low-ph-good-morning-gel-cleanser,Low pH Good Morning Gel Cleanser,changed,price_min,price_min: 9.99 -> 9
+2026-12-17,20261217T154943Z,cosrx,products,cosrx:acne-pimple-master-patch,Acne Pimple Master Patch,changed,"price_max, price_min",price_max: 6.99 -> 6; price_min: 6.99 -> 6
+2026-12-17,20261217T154943Z,cosrx,products,cosrx:ac-collection-acne-patch,AC Collection Acne Patch,changed,"price_max, price_min",price_max: 8.99 -> 8; price_min: 8.99 -> 8
+2026-12-17,20261217T154943Z,cosrx,products,cosrx:propolis-nourishing-magnet-sheet-mask,Full Fit Propolis Nourishing Magnet Sheet Mask,changed,"price_max, price_min",price_max: 6.99 -> 6; price_min: 6.99 -> 6
+2026-12-17,20261217T154943Z,cosrx,products,cosrx:triple-hyaluronic-water-wave-sheet-mask,Hydrium Triple Hyaluronic Water Wave Sheet Mask,changed,"price_max, price_min",price_max: 6.99 -> 6; price_min: 6.99 -> 6
+2026-12-17,20261217T154943Z,cosrx,products,cosrx:ac-collection-blemish-care-sheet-mask,AC Collection Blemish Care Sheet Mask,changed,"price_max, price_min",price_max: 6.99 -> 6; price_min: 6.99 -> 6
+2026-12-17,20261217T154943Z,cosrx,products,cosrx:ac-collection-calming-foam-cleanser,AC Collection Calming Foam Cleanser,changed,price_min,price_min: 9.99 -> 9
+2026-12-17,20261217T154943Z,cosrx,products,cosrx:refresh-abc-daily-toner-aha-bha-vitamin-c,Refresh ABC Daily Toner (AHA BHA Vitamin C),changed,price_min,price_min: 9.99 -> 9
+2026-12-17,20261217T154943Z,cosrx,products,cosrx:aloe-54-2-aqua-tone-up-sunscreen-spf-50-pa,Aloe 54.2 Aqua Tone-up Sunscreen SPF 50+ PA++++,changed,"price_max, price_min",price_max: 7.99 -> 7.9; price_min: 7.99 -> 7.9
+2026-12-17,20261217T154943Z,cosrx,products,cosrx:comfort-ceramide-soft-cream-sheet-mask,Balancium Comfort Ceramide Soft Cream Sheet Mask,changed,"price_max, price_min",price_max: 6.99 -> 6; price_min: 6.99 -> 6
+2026-12-17,20261217T154943Z,cosrx,products,cosrx:cosrx-the-peptide-collagen-lifting-glow-hydrogel-mask,COSRX The Peptide Collagen Lifting Glow Hydrogel Mask,changed,price_min,price_min: 6.99 -> 6
+2026-12-17,20261217T154943Z,cosrx,products,cosrx:cosrx-the-alpha-arbutin-discoloration-care-hydrogel-mask,COSRX The Alpha-Arbutin Discoloration Care Hydrogel Mask,changed,price_min,price_min: 6.99 -> 6
+2026-12-17,20261217T154943Z,cosrx,products,cosrx:cosrx-5-pdrn-hyaluronic-acid-vital-hydrating-hydrogel-mask,COSRX 5 PDRN Hyaluronic Acid Vital Hydrating Hydrogel Mask,changed,price_min,price_min: 6.99 -> 6
+2026-12-17,20261217T154943Z,cosrx,products,cosrx:advanced-snail-mucin-gel-cleanser,Advanced Snail Mucin Gel Cleanser,changed,price_min,price_min: 6.99 -> 6
+2026-12-17,20261217T154943Z,cosrx,products,cosrx:low-ph-niacinamide-micellar-cleansing-water,Low pH Niacinamide Micellar Cleansing Water,changed,price_min,price_min: 9.99 -> 9
+2026-12-17,20261217T154943Z,cosrx,products,cosrx:azelaic-acid-5-redness-soothing-toner-mist-bundle,Azelaic Acid 5 Redness Soothing Toner Mist,added,,
+2026-12-17,20261217T154943Z,cosrx,products,cosrx:cosrx-the-blue-peptide-bakuchiol-hydra-plump-boosting-mist-bundle,COSRX The Blue Peptide Bakuchiol Hydra Plump Boosting Mist,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:9347108052151,Sleep On It Sweet Dreams Body Wash,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:9346627007093,Keep My Curl Moisture Shampoo,changed,"ingredient_count, ingredients, ingredients_text, tags","ingredient_count: 32 -> 34; ingredients_text: Water (Aqua) (Eau), Sodium C14-16 Olefin Sulfonate, Cocamidopropyl Betaine, G... -> Water (Aqua) (Eau), Sodium C14-16 Olefin Sulfonate, Cocamidopropyl Betaine, G...; tags: shampoo -> hair; shampoos"
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:9329134005585,SO Repairing Colour Care Conditioner,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:9314057017685,Ultra Light Day Lotion SPF 50+,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:9005800363066,Blackberry Blush Lip Balm,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:8999999612085,Glossy Black Shampoo,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:8999999003074,Intensive Care Aloe Soothe Body Lotion,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:8941153913125,Shower Gel Trick or Treat,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:8909106056299,Intensive Care Deep Moisture Non-Sticky Lotion,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:8908028623022,BaRE Gentle Deep Cleansing Face Wash for Oily & Dry Skin,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:8906033132829,Hair Revitalizing Shampoo,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:8904256023405,Nourishing Lotion Body Milk,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:8901396388760,Foaming Hand Wash Strawberry,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:8809535807069,Cicapair Facial Calming Mist,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:8800350600293,Hyaluronic Daily Hydration Formula Moisture Cream,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:8800283673548,Cream Skin Milky Hydration Sheet Mask,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:8720181446085,Flawless Waves + Coconut Oil Shampoo,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:8720181153983,Excite 3in1 Body Face Hair Wash,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:8700216688062,Captain Deodorant Body Spray,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:8690973030412,Perfumed Deodorant Spray for Men,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:8681608225822,Keratin Protein Conditioner Argan Oil Sulfate Free,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:8585001922084,Čajovníkový šampón,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:8402001027994,Pistacho Cream Hair & Body Fragrance Mist,changed,"ingredients, ingredients_text, name","ingredients_text: Alcohol Denat., Aqua, Parfum, Tetramethyl Acetyloctahydronaphthalenes, Vanill... -> ALCOHOL DENAT., AQUA, PARFUM, TETRAMETHYL ACETYLOCTAHYDRONAPHTHALENES, VANILL...; name: Mgiełka pistacjowa do ciała i włosów Deliplus Pistacho Cream -> Pistacho Cream Hair & Body Fragrance Mist"
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:81414925,Lavender Bergamot Liquid Hand Soap with Aloe Vera + Squalane,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:8055519862962,Golden Caramel Exfoliating Shower Gel,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:8053288573577,Be Curl Shampoo,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:8030976032776,Biotin & Collagen Strengthening Formula Shampoo,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:8008970060699,Ikigai Aromatic Shower Cream Cherry Blossom and Rice Water,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:8006530155816,Gentle Man's Coconut + Vanilla Deodorant Stick,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:7896090403127,Sabonete Vegetal Bambu e Musgo,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:7627535625725,Ultra Sensitive Reinigungsschaum,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:7613379153012,Deo Roll-on 0% Aluminium,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:7506306213906,Ice Chill 48h Fragrance Deodorant Body Spray,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:7340074775217,Moisture Shampoo,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:6975050624244,Shimmer Fragrance Mist,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:6920354835902,Plaque Release Toothpaste Total Reviving Cool Mint,changed,"ingredient_count, ingredients, ingredients_text","ingredient_count: 20 -> 19; ingredients_text: Glycerin, Water, HydratedSilica, Sodium Methyl Cocoyl Taurate, Arginine, Flav... -> Glycerin, Water, Hydrated Silica, Sodium Methyl Cocoyl Taurate, Flavour, Argi..."
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:6430016320603,Clay-Vax Clay-Vaha,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:6429811202870,Strawberry Boost Wrapping Mask,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:6427616717889,Argan Oil Haircare Treatment,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:6416952414811,Sensitive Night Cream Shea,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:6295199813454,Super Foods for Skin Oil Control Face Wash,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:6294015173369,Moroccan Argan Oil Sheen Spray,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:6294015170764,Miss Beauty Brightening Glow Body Scrub,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:6281006629493,Defined Curls Conditioner,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:6281006423480,5 Oils Nourishing Care Damage Expert Shampoo,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:6192465802528,Crème de Soin Sans Rinçage,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:6192017345091,Professional Crème Coiffante Définition Boucles,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:6009900590738,Hair Care Therapy Styling Gel Clear Firm Hold Non Flaky Shine,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:6009802260128,Facial Wash,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:6009707744419,Moisture Miracle Naturally Nourishing Radiance Boosting Body Lotion,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:6009707743412,Glam Goddess Perfumed Body Mist,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:6009706881511,Spot Control with Salicylic Acid & Tea Tree,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:6009679832534,Barrier Cream Skin and Baby Care Cream,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:6009539512125,Water & Sun Lotion Spray SPF 50,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:6009242005266,Sun Cream SPF 50,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:6002926157718,Shea & Coco Collection Curl Enhancing Activator,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:60017512,Advanced Care Go Fresh Grapefruit & Lemongrass Antiperspirant,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:6001567188341,English Blazer Black Anti-Perspirant,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:6001087384797,Intensive Care Nourishing Argan Oil Body Cream,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:6001012111603,Body Care Aqueous Body Cream with Vitamin E,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:5902399889820,Goat Milk Creamy Body Milk with Hyaluronic Acid and Aloe Extract,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:5901887045120,Jeju Młoda Skóra Pasta w czarne kropki przeciw zaskórnikom,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:5900017107912,Men Black & White Invisible Deodorant,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:5709556014046,Specialpleje Archiv Creme,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:5607047027561,Água Perfumada,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:5410091775421,Intense Keratin Deep Caring Shampoo,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:5407008640750,Baume grande consoude,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:5285003146336,Fash Kool Hot Oil Cream Avocado Extract,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:5202568510143,Kiss Spell Fragrance Lotion,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:5201314125570,Talc Pampering,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:5033102912037,Tea Tree Oil Shampoo,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:5028197482268,Shea Hand Balm,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:5000174003413,Whitewater Deodorant Stick,changed,"ingredient_count, ingredients, ingredients_text, name","ingredient_count: 16 -> 39; ingredients_text: dipropylene glycol, aqua propylene glycol, sodium stearate, parfum, ppg-3 myr... -> Dipropylene Glycol, Aqua, Propylene Glycol, Sodium Stearate, Poloxamine 1307,...; name: Old Spice White Water -> Whitewater Deodorant Stick"
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:4987176362124,Pro-Vitamin B5 Daily Moisture Renewal,changed,name,name: Pantene Pro-v Conditioner Daily Moisture Renewal 290mL -> Pro-Vitamin B5 Daily Moisture Renewal
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:4894532985852,Love My Hair Rescue & Repair Keratin Booster Shampoo,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:4710094111143,Go Fresh Softening Hydration Body Wash,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:4630049640903,Double Beauty Body Scrub with Fig and Rose,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:4573626222324,Deep Moist Shampoo,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:4573626220139,Melty Moist Repair Treatment,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:4550516711878,Body Care Soap Cherry Blossom,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:4335619327962,Sun Protection Spray SPF 50 High,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:42299806,Black & White Invisible Original Anti-Perspirant Roll-On,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:4103040912350,Liquid Face & Body Wash,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:4070765074482,Velvet Berries Verwöhndusche,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:4070765013016,Babypuder Sensitive,changed,"ingredients, ingredients_text, name","ingredients_text: Zea Mays Starch, Magnesium Carbonate Hydroxide, Simmondsia Chinensis Seed Oil... -> ZEA MAYS STARCH, MAGNESIUM CARBONATE HYDROXIDE, SIMMONDSIA CHINENSIS SEED OIL...; name: Babypuder sensitive -> Babypuder Sensitive"
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:4066447942705,Soft Roses Verwöhndusche,changed,"ingredients, ingredients_text, name","ingredients_text: AQUA, SODIUM LAURETH SULFATE, SODIUM CHLORIDE, COCAMIDOPROPYL BETAINE, PEG_7 ... -> AQUA, SODIUM LAURETH SULFATE, SODIUM CHLORIDE, COCAMIDOPROPYL BETAINE, PEG-7 ...; name: Duschgel Soft Roses -> Soft Roses Verwöhndusche"
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:4066447870237,Leichte Bodylotion,changed,"ingredients, ingredients_text, name","ingredients_text: Aqua, Canola Oil, Glycerin, Cetearyl Stearate, Glyceryl Stearate, Tocopherol ... -> AQUA, CANOLA OIL, GLYCERIN, CETEARYL ALCOHOL, GLYCERYL STEARATE, TOCOPHERYL A...; name: Bodylotion leicht -> Leichte Bodylotion"
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:4005900370983,Black & White Invisible Fresh Anti-Perspirant Deodorant Spray,changed,name,name: Nivea Black & White Invisible Fresh Antiperspirant Deodorant 250mL -> Black & White Invisible Fresh Anti-Perspirant Deodorant Spray
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:4005900036162,nivea roll on,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:3858892696453,Bockshornklee Shampoo,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:3701129803400,Atoderm Shower Gel,changed,"ingredients_text, name","ingredients_text: AQUA/WATER/EAU, CAPRYLYL/CAPRYL GLUCOSIDE, PROPANEDIOL, GLYCERIN, ZINC GLUCON... -> AQUA/WATER/EAU, CAPRYLYL/CAPRYL GLUCOSIDE, PROPANEDIOL, GLYCERIN, ZINC GLUCON...; name: BIODERMA Sébium active foaming gel 200 ml e 6.7 FL.0Z. -> Atoderm Shower Gel"
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:3660005597133,Mangue & Coriandre Perfumed Mist Body & Hair,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:3616305824912,UEFA Champions League Goal Deo Body Spray,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:3610340673825,Colour Vive Conditioner,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:3610340646980,Ultra Doux Honey Treasures Reconstructing Shampoo,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:3606000559912,Hydrating Cream-to-Foam Cleanser,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:3600551187846,Gel Lavant Corps et Cheveux Hypoallergénique,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:3600542663311,Salicylic Fresh & Matte Hydrating Sorbet Cream,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:3600542656658,Wahre Schätze Traube Hydraboost Regenerierendes Feuchtigkeitsspendendes Shampoo,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:3600542656603,Ultra Doux Shampoo,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:3600542135993,Fructis Nourishing Banana Hair Food Multi-Use Mask Dry Hair,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:3600524229993,Elvital Glycolic Gloss Shine Sealing Conditioner,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:3600524128449,Elvital Glycolic Gloss 5 Minute Lamination Rinse-Off,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:3600523583348,Elvital Dream Length Restoring Shampoo,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:3574669907262,Johnson skint drops kids shampoo,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:3574661925240,Ionic Frizz Repair Shampoo,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:3574661558912,Micellar Wipes Moisturising,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:3560071418045,Science Shine Max,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:3474637208943,Acidic Bonding Curls Silicone-Free Shampoo,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:3337875609593,Effaclar A.I. Targeted Imperfection Corrector,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:3337872410338,Micellar Water Ultra Sensitive Skin,changed,"ingredient_count, ingredients, ingredients_text, name","ingredient_count: 13 -> 11; ingredients_text: Aqua/water, hexylene glycol, poloxamer 184, glycerin 1 %, disodium cocoamphod... -> AQUA / WATER, PEG-7 CAPRYLIC / CAPRIC GLYCERIDES, GLYCERIN, POLOXAMER 124, PO...; name: Eau micellaire -> Micellar Water Ultra Sensitive Skin"
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:3327520008079,Actiforce Crème Soufflé Puff Cream,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0860012666393,All-Natural Tallow Face Cream,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0856068007556,Royal Jelly Body Butter Rosemary Lavender,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0852947006375,Beeswax Heel Balm Tangerine Spearmint,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0850083675318,Snow Berry Lip Butter Balm,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0850078378026,Everyday Endurance Deodorant Cedar Peak,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0850072716640,Huile de massage à l'arnica,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0850030360311,Whole Body Deodorant Smooth Solid Unscented,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0850001641333,"Vitamin C Facial Serum with Vitamin E, Hyaluronic Acid + Aloe",added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0840193100893,Unscented Flushable Wipes,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0840191602641,Volume + Collagen Shampoo for Thin and Fine Hair,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0840044715504,Sorbetto Berries Swirled Whipped Lip Balm Blueberry Lavender,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0827854027263,Antiplaque + Whitening Fluoride Free Toothpaste Natural Peppermint,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0822142994777,Frizz Shampoo,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0812729004227,Curly-Q Hydrating Conditioner,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0811068019282,"Body Lotion 24 Hour Moisture Sleep Blend with Melatonin, Lavender & Chamomile",added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0810912032903,Cheirosa 62 Aluminum-Free Soothing Deodorant,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0810146461722,Feminine Wipes Lavender Scent,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0810106616339,Aluminum-Free Deodorant Rose & Milk,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0810057564031,Deodorant Cypress Neroli,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0808829119954,Daily Lubricating Moisturizing Lotion,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0808829106855,Cocoa Butter Scented Lotion Moisturizer,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0777648057368,Holiday Pear Foaming Hand Wash,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0700371452759,BOING Curl Leave In,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0676979550565,Daily Lubricating Moisturizing Lotion,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0667888118359,Baby Wipes with Aloe Unscented,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0667557966564,Coconut Sandalwood Gentle & Clean Foaming Hand Soap,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0626232608250,Baby Oatmeal Sensitive Natural Unscented Diaper Cream Zinc,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:04114222,Beauty Pure Castile Soap Lavender,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0305212415049,Cold Cream Make-Up Remover Deep Cleanser,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0198715708967,Nature's Elixir Conditioner Rosemary,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0099482492786,Maximum Moisture Lotion Lavender,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0094474000062,x Cow Cleansing Melt,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0080603306280,Para Mi Bebe Baby Cologne,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0079531003408,12-in-One Amazing Serum,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0071164341438,"Curls Shampoo with Coconut Oil, Argan Oil & Vitamin E",added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0060815030807,ProEmail Multi-Action Toothpaste,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0059338135120,Anti-Dandruff Shampoo & Conditioner 2 in 1,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0059338134451,Hand Cream Olive,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0055400000228,Original Plus Antiperspirant,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0054402400012,Tattle Tail Untamed Natural Bronzer Golden Mineral Glow Soothing Banana Infusion,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0041520170897,Beauty Shea Butter Hand Wash Refreshing Grapefruit Bergamot,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0041520140494,Berry Calming Lavender Chamomile Triple Milled Soap,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0041520113467,Beauty Pure Castile Soap Lavender,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0041167093634,Kids Anticavity Fluoride Rinse Groovy Grape,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0033200880202,Essentials with Natural Deodorizers Rosemary Lavender Deodorant,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0030772271322,Berry Bright Invisible Solid Antiperspirant Deodorant,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0018787778081,18-in-1 Rose Pure-Castile Soap,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0017000118680,Ultimate Clean 3 in 1 Body + Hair + Face Wash Amber Wood,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0012044057490,Comfort Antiperspirant Deodorant Clean Cotton Scent,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0011169714806,Original The Natural Looking Hair Groom Conditioner,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0011111053953,Holiday Treats Limited Edition Cinnamon Pumpkin Body Wash,added,,
+2026-12-17,20261217T154943Z,open_beauty_facts,products,open_beauty_facts:0010181048029,Cocoa Butter Formula Conditioner,added,,
+2026-12-17,20261217T154943Z,aromantic,raw_materials,aromantic:organic-macadamia-nut-oil,Organic Macadamia Nut Oil,changed,in_stock,in_stock: false -> true
+2026-12-17,20261217T154943Z,aromantic,raw_materials,aromantic:jasmine-absolute,Jasmine Absolute,changed,in_stock,in_stock: true -> false
+2026-12-17,20261217T154943Z,aromantic,raw_materials,aromantic:siberian-ginseng-extract,Siberian Ginseng Extract,changed,in_stock,in_stock: false -> true
+2026-12-17,20261217T154943Z,aromantic,raw_materials,aromantic:sea-buckthorn-pulp-co2-extract-organic,Organic Sea Buckthorn Pulp CO2 Extract,changed,in_stock,in_stock: false -> true
+2026-12-17,20261217T154943Z,aromantic,raw_materials,aromantic:d-panthenol,D Panthenol,changed,in_stock,in_stock: false -> true
+2026-12-17,20261217T154943Z,aromantic,raw_materials,aromantic:organic-apricot-kernel-oil,Organic Apricot Kernel Oil,changed,in_stock,in_stock: false -> true
+2026-12-17,20261217T154943Z,aromantic,raw_materials,aromantic:organic-argan-oil,Organic Argan Oil,changed,in_stock,in_stock: true -> false
+2026-12-17,20261217T154943Z,aromantic,raw_materials,aromantic:saccharide-isomerate-plus,Saccharide Isomerate Plus,changed,in_stock,in_stock: false -> true
+2026-12-17,20261217T154943Z,windy_point,raw_materials,windy_point:cera-bellina,Cera Bellina,changed,in_stock,in_stock: true -> false
+2026-12-17,20261217T154943Z,lotioncrafter,raw_materials,lotioncrafter:lcpeptide-egf,LCPeptide™ EGF,changed,"ph_max, ph_min",ph_max:  -> 7; ph_min:  -> 5.5
 2026-12-16,20261216T192809Z,cosrx,products,cosrx:full-fit-propolis-light-cream,Full Fit Propolis Light Cream,changed,in_stock,in_stock: true -> false
 2026-12-16,20261216T192809Z,aromantic,raw_materials,aromantic:organic-camellia-seed-oil,Organic Camellia Seed Oil,changed,in_stock,in_stock: false -> true
 2026-12-16,20261216T042022Z,cosrx,products,cosrx:the-vitamin-c-13-serum-번들,The Vitamin C 13 Serum,removed,,
@@ -1807,195 +1999,3 @@ date,run_id,source_id,table,record_id,name,change,fields,details
 2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:4070765014952,Feuchttücher sensitive Box,added,,
 2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:4070765014938,"Feuchttücher sensitive, Reisegröße",added,,
 2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:4070765014914,"Feuchttücher mit 99 % Wasser, Reisegröße",added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:4070765014877,Feuchttücher mit 99 % Wasser (4x80 St),added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:4070765014839,Feuchttũcher,added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:4070765014648,"Feuchttücher mit 99 % Wasser, Reisegröße",added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:4070765013016,Babypuder sensitive,added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:4070765011296,Baby Mandelöl sensitive,added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:4070765007336,"Gesicht- und Handreinigungstücher mit 99 % Wasser, Reisegröße",added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:4067796258059,"Sonnencreme Baby sensitiv, LSF 50+",added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:4067796258042,"Sonnencreme Baby & Kind ultra sensitiv, LSF 50+, Reisegröße",added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:4067796256925,"Sonnenstick Bab & Kind sensitiv, LSF 50+",added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:4067796249873,Sonnenspray Baby ultra sensitive LSF 50+,added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:4066447987751,Mizellen Reinigungswasser,changed,"ingredient_count, ingredients, ingredients_text, name","ingredient_count: 15 -> 11; ingredients_text: Aqua, Methylpropanediol, Glycerin, Propylene Glycol, Sodium Cocoamphoacetate,... -> Aqua, Glycerin, Poloxamer 124, Sodium Cocoamphoacetate, Opuntia Ficus-Indica ...; name: Acqua micellare Pelle mista Fico d'India -> Mizellen Reinigungswasser"
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:4066447941678,"Waschgel Kopf bis Fuß sensitive, Reisegröße",added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:4066447897579,Baby Badezusatz Schlaf Schön Bad,added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:4066447890822,Baby Gesichtscreme Aloe Vera sensitive,added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:4066447890808,Wundschutzcreme ultra sensitive,added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:4066447890785,(unnamed),added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:4066447890761,(unnamed),added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:4066447890747,Wind & Wetter Creme sensitive,added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:4066447888928,Waschgel Kopf bis Fuß sensitive Nachfüllpack,added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:4066447888904,Baby Pflege & Massageöl ultra sensitive,added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:4066447888867,Handwaschschaum Konzentrat Nachfüllpack,added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:4066447888829,Ultra Sensitive Waschbalsam,changed,size,size:  -> 500 ml
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:4066447888805,Babyshampoo mild,added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:4066447888782,Waschgel sensitive,changed,size,size:  -> 500 ml
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:4066447888768,Baby Bad & Shampoo ultra sensitive,added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:4066447888744,Badezusatz Pflegebad Familie sensitive,added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:4066447888720,Baby Körperlotion ultra sensitive,added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:4066447888706,Baby Pflegemilch leicht sensitive,added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:4066447876338,Kinder Badezusatz Erkältungszeit Bad (2x10 ml),added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:4066447876314,Erkältungszeit Balsam sensitive,added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:4066447876277,Baby Öl-Balsam Schlaf schön sensitive,added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:4066447876253,Schaumbad sanft Sensitive,added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:4066447870299,Baby Pflegecreme sensitive,added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:4066447709964,"babylove Pflege- und Massageöl sensitive, Reisegröße",added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:4066447709803,"Wundschutzcreme sensitive Calendula, Reisegröße",added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:3616306830738,Healthy Mix BB Cream,added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:3610340675423,Ultra Doux Grape Moisture Hydrating Regenerative Shampoo,added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:3600551195360,Panthenol Comfort Body Balm,added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:3574661332628,Anti-Pickel Tägliche Feuchtigkeitspflege,added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:0846036007923,Antiseptic Mouth Rinse Spring Mint,added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:0810208300143,Brightening & Refining Face Mask Strawberry Matcha Boba,changed,"ingredients, ingredients_text, name","ingredients_text: Water, Glycerin, Butylene Glycol, Glycereth-26, Phenoxyethanol, PEG-60 Hydrog... -> Water, Glycerin, Butylene Glycol, Glyceth-26, Phenoxyethanol, PEG-60 Hydrogen...; name: Brightening & refining face mask Strawberry Matcha Boba -> Brightening & Refining Face Mask Strawberry Matcha Boba"
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:0646670547546,Moisturizing Body Wash Lavender Rosewood,added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:0381371180707,Baby Lotion,added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:0381371177332,Skin Nourish Vanilla Oat Lotion,added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:0305210042872,Healing Jelly Baby,added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:0080878180868,Pro-V Daily Moisture Renewal Shampoo,changed,"ingredient_count, ingredients, ingredients_text, name, tags","ingredient_count: 22 -> 21; ingredients_text: water/eau, sodium lauryl sulfate, sodium laureth sulfate, cocamidopropyl beta... -> WATER/EAU, SODIUM LAURYL SULFATE, SODIUM LAURETH SULFATE, COCAMIDOPROPYL BETA...; name: pantene shampoo -> Pro-V Daily Moisture Renewal Shampoo"
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:0072140024246,Body Lotion Cocoa Butter,added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:0060815063423,Fluoride Toothpaste,added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:0060815042930,Strong Hold Denture Adhesive,added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:0060815040219,Paste,added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:0056100774334,Original Denture Adhesive,added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:0049696882132,Green Apple Scented Hand Wipes,added,,
-2026-11-30,20261130T223758Z,open_beauty_facts,products,open_beauty_facts:0041167064146,Medicated Body Lotion,added,,
-2026-11-30,20261130T223758Z,aromantic,raw_materials,aromantic:ginger-essential-oil,Ginger Essential Oil,changed,in_stock,in_stock: false -> true
-2026-11-30,20261130T223758Z,aromantic,raw_materials,aromantic:organic-rosemary-antioxidant,Organic Rosemary Antioxidant,changed,in_stock,in_stock: false -> true
-2026-11-30,20261130T223758Z,aromantic,raw_materials,aromantic:mf-emulsifier-cosmos,MF Emulsifier COSMOS,changed,in_stock,in_stock: false -> true
-2026-11-30,20261130T223758Z,aromantic,raw_materials,aromantic:ve-emulsifier,VE Emulsifier COSMOS,changed,in_stock,in_stock: false -> true
-2026-11-30,20261130T223758Z,aromantic,raw_materials,aromantic:glycerine-glycerol,"Glycerine, Glycerol",changed,in_stock,in_stock: true -> false
-2026-11-30,20261130T223758Z,formulator_sample_shop,raw_materials,formulator_sample_shop:fss-yogurt-dermal-respiratory-factor-pf-lower-price,FSS YOGURT DERMAL RESPIRATORY,removed,,
-2026-11-30,20261130T223758Z,formulator_sample_shop,raw_materials,formulator_sample_shop:fss-glyceryl-stearate-citrate,FSS GLYCERYL STEARATE CITRATE,changed,"sizes, tags",sizes: 2oz; 8oz; 1kg (2.2 lbs); 10kgs (22 lbs) -> 2OZ; 8OZ; 1KG; 5KG; 10KG; tags: All Products; Emulsifiers -> All Products; Emulsifiers; Updated from Sage; x3id:FSSB00702
-2026-11-30,20261130T223758Z,formulator_sample_shop,raw_materials,formulator_sample_shop:fss-purslane-bioferment-pf-drk,FSS PURSLANE BIOFERMENT PF DRK,changed,in_stock,in_stock: true -> false
-2026-11-30,20261130T223758Z,lotioncrafter,raw_materials,lotioncrafter:dl-panthenol,dl-Panthenol,changed,"description, in_stock","description: CAS No. 16485-10-2 D,L-Panthenol, aka Pro-Vitamin B5, is a stable racemic mix... -> 11/30/2026 - We have switched vendors and have received an alternative supply...; in_stock: true -> false"
-2026-11-30,20261130T223758Z,lotioncrafter,raw_materials,lotioncrafter:biolatum,BioLatum™,changed,in_stock,in_stock: false -> true
-2026-11-29,20261129T175312Z,cosrx,products,cosrx:hydrium-triple-hyaluronic-moisture-ampoule,Hydrium Triple Hyaluronic Moisture Ampoule,changed,in_stock,in_stock: true -> false
-2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:9310059050231,Freshburst Mouthwash,added,,
-2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:8961014270006,Hairfall Solution Shampoo,added,,
-2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:8961014266740,Keratin Smooth Conditioner,added,,
-2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:8961014263343,Body Wash Magical Orchid,added,,
-2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:8906165620027,Nilini Hair Colour Dark Brown,added,,
-2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:8906120587815,Anti-Hairfall Conditioner,added,,
-2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:8906092498553,Hair Conditioner Amla & Reetha,added,,
-2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:8904506600073,Gentle Cleanser,added,,
-2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:8904214810641,Lip Bomb Strawberry Surprise,added,,
-2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:80466468,DOVE Déodorant Femme Anti-Transpirant Stick Original 50ml,changed,"category, tags",category: Déodorants anti-transpirants -> fr:Open Beauty Facts; tags: incorrect product type; non food products; open beauty facts; Déodorants anti... -> Déodorants anti transpirants; Dove original; Non alimentaire; Open Beauty Facts
-2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:5902012655610,Foresta,added,,
-2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:5901887000143,Ziajka krem do pielęgnacji niemowląt,changed,name,name: (unnamed) -> Ziajka krem do pielęgnacji niemowląt
-2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:5901887000099,Ziajka maść pośladkowa przeciw oparzeniom,changed,name,name: (unnamed) -> Ziajka maść pośladkowa przeciw oparzeniom
-2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:59004776,Cotton Dry,added,,
-2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:4005900490612,Body Lotion Aloe & Hydration,added,,
-2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:3760201230756,Gel Matifiant,added,,
-2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:3574661661995,Carefree Plus Large,added,,
-2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:1200198049327,Bright Christmas Morning Foaming Hand Soap,added,,
-2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:0860015045829,Soft Serve Repair Conditioner,added,,
-2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:0853152008161,Extra Strength N° 09 Lavender Tea Tree,added,,
-2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:0850064164008,Fiber Pomade,added,,
-2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:0840191602672,Conditioner Revitalisant,added,,
-2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:0810137686066,Super Greens Glow Face Cream,added,,
-2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:0745314976848,Body Spray Berry Berry Fruity,added,,
-2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:0080878171354,Pro-V Daily Moisture Renewal Conditioner,added,,
-2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:0079400515889,Daily Moisture Hydration Conditioner,added,,
-2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:0078347555507,Spring Fresh Deodorant Stick,added,,
-2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:0022400011219,Grapefruit & Apricot,added,,
-2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:0018787784051,All-One Lavender Pure-Castile Bar Soap,changed,"category, tags",category: open-beauty-facts -> Bar soaps; tags: incorrect product type; non food products; open beauty facts -> hygiene; soaps; bar soaps
-2026-11-29,20261129T175312Z,open_beauty_facts,products,open_beauty_facts:0012044046029,Deep Clean Shampoo,added,,
-2026-11-29,20261129T175312Z,windy_point,raw_materials,windy_point:sodium-coco-sulfate-powder,Sodium Coco Sulfate Powder,changed,in_stock,in_stock: true -> false
-2026-11-28,20261128T173358Z,cosrx,products,cosrx:cosrx-skin-barrier-moisturizing-body-cream,COSRX Skin Barrier Moisturizing Body Cream,changed,in_stock,in_stock: true -> false
-2026-11-28,20261128T173358Z,round_lab,products,round_lab:birch-moisturizing-cream,Birch Moisturizing Cream,changed,in_stock,in_stock: false -> true
-2026-11-28,20261128T173358Z,round_lab,products,round_lab:birch-moisturizing-pad,Birch Moisturizing Toner Pad,changed,in_stock,in_stock: false -> true
-2026-11-28,20261128T173358Z,round_lab,products,round_lab:birch-juice-cleansing-pad,Birch Juice Cleansing Pad,changed,in_stock,in_stock: false -> true
-2026-11-28,20261128T173358Z,round_lab,products,round_lab:birch-moisturizing-hand-cream,Birch Moisturizing Hand Cream,changed,in_stock,in_stock: false -> true
-2026-11-28,20261128T173358Z,round_lab,products,round_lab:pine-cica-deep-pore-clay-mask-cleanser,Pine Cica Deep Pore Clay Mask Cleanser,changed,in_stock,in_stock: false -> true
-2026-11-28,20261128T173358Z,round_lab,products,round_lab:pine-calming-cica-shampoo,Pine Calming Cica Shampoo,changed,in_stock,in_stock: false -> true
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:9421906853766,Manuka Honey & Retinol Night Cream,added,,
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:8935006544314,Anti-Dandruff Shampoo,added,,
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:8906170030040,Flexi Styling Serum Gel,added,,
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:8904035422856,Bright Radiance Daily Brightening Even-Tone Lotion,added,,
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:8902064283585,Hair Professional Conditioner Nutritive Therapy,added,,
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:8901088705622,Naturals Almond Hair Oil,added,,
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:8809854130503,Vita C Serum,added,,
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:8806194067117,Wonder Ceramide Mochi Toner,added,,
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:8720181808104,Marshmallow Scent,added,,
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:8720181565854,Antiperspirant Protection Dragon Fruit,added,,
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:8032274181088,Whipped Cream Leave-In Foam,added,,
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:7290013093561,Seaberry Hair Serum,added,,
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:7290013093554,Professional Seaberry Hair Serum,added,,
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:6976789131485,Hyalucera Gel Sunscreen,added,,
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:6976375061417,Multifunctional Cream,added,,
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:6975646324688,Blackhead Peel-Off Nose Mask,added,,
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:5903900966344,white ON deep clean & white,added,,
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:59004806,Active Protection,added,,
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:5015833318227,Coconut Moisturising Hand Cream,added,,
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:4895248010593,Daisy Vanilla & Caramel Fragrance Body Mist,added,,
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:4806539940819,Dew It All Liquid Blush,added,,
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:4070765088489,"Nagellackentferner Strawberry Matcha Acetonfrei, Reisegröße",added,,
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:4064666594040,Professionals Ultimate Repair Mask,changed,"ingredient_count, ingredients, ingredients_text, name","ingredient_count: 23 -> 22; ingredients_text: WATER, STEARYL ALCOHOL, BEHENTRIMONIUM CHLORIDE, CETYL ALCOHOL, PROPYLENE GLY... -> Aqua/Water/Eau, Stearyl Alcohol, Behentrimonium Chloride, Cetyl Alcohol, Prop...; name: Ultimate Repair Mask -> Professionals Ultimate Repair Mask"
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:4005808427048,Natural Glow Body Lotion,added,,
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:3606000620865,Intensive Moisturizing Lotion,changed,"ingredient_count, ingredients, ingredients_text","ingredient_count: 44 -> 30; ingredients_text: aqua/water/eau, glycerin, butyrospermum parkii butter/shea butter, hydroxyeth... -> Aqua/Water/Eau, Glycerin, Butyrospermum Parkii (Shea) Butter, Hydrogenated Po..."
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:26072862403630,bar soap,added,,
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:0856145007158,Foot Powder,added,,
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:0849607086822,Curl Sculpting Cream,added,,
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:0827854032588,Cavity Protection Bubble Fruit,added,,
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:0827854026549,Wild Berry Deodorant,changed,tags,tags: hygiene; deodorants -> incorrect product type; non food products; open beauty facts; deodorants
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:0827854026518,Golden Hour Deodorant,changed,tags,tags: hygiene; deodorants -> incorrect product type; non food products; open beauty facts; deodorants
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:0827854005810,North Woods Deodorant,added,,
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:0819156022442,Sweet Coconut 24 hr. Deodorant,changed,"category, tags",category: cosmetic-products -> Cosmetic products; tags: cosmetic products -> incorrect product type; non food products; open beauty facts; Cosmetic products
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:0819156021285,Fresh Citrus,changed,tags,tags: deodorant -> incorrect product type; non food products; open beauty facts; Deodorant
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:0819156021278,Clean + Fresh 24 Hr. Deodorant,changed,tags,tags: deodorant -> incorrect product type; non food products; open beauty facts; Deodorant
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:0810129417043,Rosé Jelly Eye Masks,added,,
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:0760286101500,Uncle Harry s All Natural Toothpaste USA Made Breath Freshening Alkalizing Toothpaste 3 Oz Jar Peppermint,added,,
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:0749174097200,ECOS Hypoallergenic Liquid Dish Soap Pear 25 Fluid Ounce,added,,
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:0738280473619,Rice & Ceramide Peel Off Mask,added,,
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:0667558513149,Pure Wonder Daily Nourishing Body Lotion,added,,
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:0616909702206,Exotic Coconut Spray Oil Unscented,added,,
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:0198926007569,Feminine Wipes Strawberry,added,,
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:0086800124313,Oil-Free Eye Makeup Remover,changed,"ingredient_count, ingredients, ingredients_text, name","ingredient_count: 15 -> 17; ingredients_text: Cyclopentasiloxane, Water, Cyclohexasiloxane, Aloe Barbadensis Leaf Juice, Be... -> water, cyclopentasiloxane, cyclohexasiloxane, isohexadecane, aloe barbadensis...; name: Neutrogena Oil Free Eye Make Up Remover 112mL -> Oil-Free Eye Makeup Remover"
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:0049696718660,Rosemary & Mint Scalp and Hair Oil,added,,
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:0045893028496,Professionals Vibrant Blonde Conditioner,added,,
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:0041608001983,Island Splash pH-Balanced Cleansing Cloths,added,,
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:0036336765474,Hair Mask,added,,
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:0022796916204,Renewing argon oil of Morocco,added,,
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:0010181048821,Cocoa Butter Formula Daily Body Lotion,added,,
-2026-11-28,20261128T173358Z,open_beauty_facts,products,open_beauty_facts:0007550000085,Deodorant Unscented,added,,
-2026-11-28,20261128T173358Z,windy_point,raw_materials,windy_point:detergent-free-goat-milk-mp-soap-2lb-tray,Detergent Free Goat Milk MP Soap,changed,in_stock,in_stock: true -> false
-2026-11-28,20261128T173358Z,lotioncrafter,raw_materials,lotioncrafter:lcpeptide-3000,LCPeptide™ 3000,changed,in_stock,in_stock: true -> false
-2026-11-27,20261127T185949Z,cosrx,products,cosrx:low-ph-goodnight-soft-peeling-gel,Low pH Goodnight Soft Peeling Gel,changed,in_stock,in_stock: true -> false
-2026-11-27,20261127T185949Z,cosrx,products,cosrx:comfort-ceramide-soft-cream-sheet-mask,Balancium Comfort Ceramide Soft Cream Sheet Mask,changed,in_stock,in_stock: true -> false
-2026-11-27,20261127T185949Z,round_lab,products,round_lab:birch-moisturizing-cream,Birch Moisturizing Cream,changed,in_stock,in_stock: true -> false
-2026-11-27,20261127T185949Z,open_beauty_facts,products,open_beauty_facts:8906090577939,Anti Dandruff Conditioner,added,,
-2026-11-27,20261127T185949Z,open_beauty_facts,products,open_beauty_facts:8906090576659,Exfoliating Face Scrub,added,,
-2026-11-27,20261127T185949Z,open_beauty_facts,products,open_beauty_facts:8906090575959,Anti-Dandruff Shampoo,added,,
-2026-11-27,20261127T185949Z,open_beauty_facts,products,open_beauty_facts:8851932418140,Hijab Shampoo,added,,
-2026-11-27,20261127T185949Z,open_beauty_facts,products,open_beauty_facts:8720181750403,Dark Temptation 3 in 1,added,,
-2026-11-27,20261127T185949Z,open_beauty_facts,products,open_beauty_facts:8683829431556,Natural Oil-Based Cleaner,added,,
-2026-11-27,20261127T185949Z,open_beauty_facts,products,open_beauty_facts:8006530116558,Pampers 99% Water Babydoekjes,added,,
-2026-11-27,20261127T185949Z,open_beauty_facts,products,open_beauty_facts:6224008073390,Soothing Gel,added,,
-2026-11-27,20261127T185949Z,open_beauty_facts,products,open_beauty_facts:4070765001525,Erfrischungstücher Citrusduft,added,,
-2026-11-27,20261127T185949Z,open_beauty_facts,products,open_beauty_facts:4066447952971,med Ultra Sensitive Waschgel,changed,"ingredient_count, ingredients, ingredients_text, name","ingredient_count: 10 -> 11; ingredients_text: AQUA · GLYCERIN · PENTYLENE GLYCOL · COCAMIDOPROPYL BETAINE · DECYL GLUCOSIDE... -> AQUA, GLYCERIN, PENTYLENE GLYCOL, COCO-GLUCOSIDE, BETAINE, COCO-GLUCOSIDE, XA...; name: Ultra Sensitive Waschgel -> med Ultra Sensitive Waschgel"
-2026-11-27,20261127T185949Z,open_beauty_facts,products,open_beauty_facts:4066447942767,Cake it Easy Cream Shower,changed,name,name: Cremedusche Cake it easy -> Cake it Easy Cream Shower
-2026-11-27,20261127T185949Z,open_beauty_facts,products,open_beauty_facts:3606000534872,Hydrating Facial Cleanser,added,,
-2026-11-27,20261127T185949Z,open_beauty_facts,products,open_beauty_facts:3600524230449,Elseve Glycolic Gloss,added,,
-2026-11-27,20261127T185949Z,open_beauty_facts,products,open_beauty_facts:3600524000028,Elseve Canlandirici Serum,added,,
-2026-11-27,20261127T185949Z,open_beauty_facts,products,open_beauty_facts:3600523036332,Elseve Mucizevi Yağ Saç Güzelleştirici Krem,added,,
-2026-11-27,20261127T185949Z,open_beauty_facts,products,open_beauty_facts:0850062484504,Clean Makeup Wipes,added,,
-2026-11-27,20261127T185949Z,open_beauty_facts,products,open_beauty_facts:0810129110043,Sun barrier mineral sunscreen,added,,
-2026-11-27,20261127T185949Z,open_beauty_facts,products,open_beauty_facts:0722510927584,Working Hands Hand & Body Lotion,added,,
-2026-11-27,20261127T185949Z,open_beauty_facts,products,open_beauty_facts:0390205025008,UV Clear Broad Spectrum SPF 46 Face Sunscreen,changed,"ingredients, ingredients_text, tags","ingredients_text: Octinoxate (7.5%) and Zinc Oxide (9.0%), alongside the inactive ingredients W... -> Octinoxate (7.5%), Zinc Oxide (9.0%), Water, Cyclopentasiloxane, Niacinamide,...; tags: Face sunscreens; Sun protection -> face; suncare; facial creams; in sun protections; sunscreen; facial sunscreen..."
-2026-11-27,20261127T185949Z,open_beauty_facts,products,open_beauty_facts:0380610430603,Topical foam,added,,
-2026-11-27,20261127T185949Z,open_beauty_facts,products,open_beauty_facts:0199874402925,Daily Essentials Pearl Whispers Plant + Mineral Deodorant,added,,
-2026-11-27,20261127T185949Z,open_beauty_facts,products,open_beauty_facts:0022796913067,Coconut Milk Conditioner,added,,
-2026-11-27,20261127T185949Z,aromantic,raw_materials,aromantic:shea-butter-oil,Shea Butter Oil,changed,in_stock,in_stock: false -> true
-2026-11-27,20261127T185949Z,aromantic,raw_materials,aromantic:chamomile-co2-extract-organic,Organic Chamomile CO2 Extract,changed,in_stock,in_stock: true -> false
-2026-11-27,20261127T185949Z,aromantic,raw_materials,aromantic:preservative-12,Preservative 12,changed,in_stock,in_stock: false -> true
-2026-11-27,20261127T185949Z,aromantic,raw_materials,aromantic:eco-marine-algae-extract,Eco Marine Algae Extract,changed,in_stock,in_stock: false -> true
-2026-11-27,20261127T185949Z,aromantic,raw_materials,aromantic:vegetal,Montanov™ 68 MB (Vegetal),changed,in_stock,in_stock: false -> true
-2026-11-26,20261126T190138Z,cosrx,products,cosrx:pure-fit-cica-calming-true-sheet-mask,Pure Fit Cica Calming True Sheet Mask,changed,"price_max, price_min",price_max: 6.99 -> 6; price_min: 6.99 -> 6
-2026-11-26,20261126T190138Z,cosrx,products,cosrx:lip-plump-refresh-aha-bha-viamin-c-lip-plumper,Lip Plump - Refresh AHA BHA Vitamin C Lip Plumper,changed,in_stock,in_stock: true -> false
-2026-11-26,20261126T190138Z,cosrx,products,cosrx:cosrx-the-blue-peptide-bakuchiol-hydra-plump-boosting-mist,COSRX The Blue Peptide Bakuchiol Hydra Plump Boosting Mist,changed,"ingredient_count, ingredients, ingredients_text","ingredient_count: 43 -> 3; ingredients_text: AQUA/WATER, CAPRYLIC/CAPRIC TRIGLYCERIDE, DICAPRYLYL CARBONATE, NIACINAMIDE, ... -> in this! The blend of Copper Peptides and Bakuchiol gives great firming benef..."
-2026-11-26,20261126T190138Z,cosrx,products,cosrx:full-fit-propolis-light-ampoule-copy,Full fit Propolis Light Ampoule,added,,
-2026-11-26,20261126T190138Z,open_beauty_facts,products,open_beauty_facts:9421035739887,Naturals Hand & Body Lotion Firming Cocoa Butter & Vitamin E,added,,
-2026-11-26,20261126T190138Z,open_beauty_facts,products,open_beauty_facts:9348918004880,Manuka Honey + Vanilla Bean,added,,
-2026-11-26,20261126T190138Z,open_beauty_facts,products,open_beauty_facts:9309003885005,NOURISH HAIR OIL PROTECT • NOURISH HAIR MST,added,,
-2026-11-26,20261126T190138Z,open_beauty_facts,products,open_beauty_facts:9000101656695,Silky Shine Shampoo,added,,
