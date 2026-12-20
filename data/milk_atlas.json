@@ -1,7 +1,7 @@
 {
  "title": "Beauty Intelligence — Milk Ingredient Atlas",
  "imported_from": "beauty_intelligence_stage_8_52B_global_milk_inventory_v1_1.html (Nitah, research review 2026-10-20)",
- "generated": "2026-12-19",
+ "generated": "2026-12-20",
  "records": [
   {
    "atlas_id": "MILK-001",
@@ -26,18 +26,18 @@
    "research_review_date": "2026-10-20",
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
-    "products_exact": 104,
+    "products_exact": 107,
     "products_related": 0,
     "raw_materials_exact": 0,
     "raw_materials_related": 0,
-    "new_matches_today": 0,
+    "new_matches_today": 3,
     "by_source": {
-     "open_beauty_facts": 104
+     "open_beauty_facts": 107
     },
     "by_category_group": {
      "body": 57,
-     "other": 30,
-     "hair": 14,
+     "other": 31,
+     "hair": 16,
      "deodorant": 2,
      "fragrance": 1
     },
@@ -48,7 +48,7 @@
      "morocco": 6,
      "united states": 5,
      "australia": 5,
-     "united kingdom": 4,
+     "united kingdom": 5,
      "belgium": 3
     },
     "example_products": [
@@ -117,6 +117,15 @@
      },
      {
       "brand": "",
+      "name": "Matcha Latte",
+      "source_id": "open_beauty_facts",
+      "matched_ingredient": "skimmed milk powder (18%)",
+      "ingredient_position": 3,
+      "ingredient_count": 6,
+      "url": "https://world.openbeautyfacts.org/product/5900649083080"
+     },
+     {
+      "brand": "",
       "name": "Nulacta",
       "source_id": "open_beauty_facts",
       "matched_ingredient": "poudre de lait écrémé",
@@ -150,15 +159,6 @@
       "ingredient_position": 5,
       "ingredient_count": 11,
       "url": "https://world.openbeautyfacts.org/product/8683130036068"
-     },
-     {
-      "brand": "",
-      "name": "liquid hand soap",
-      "source_id": "open_beauty_facts",
-      "matched_ingredient": "sine adipe lac",
-      "ingredient_position": 6,
-      "ingredient_count": 17,
-      "url": "https://world.openbeautyfacts.org/product/2004060008264"
      }
     ],
     "example_raw_materials": [],
@@ -199,7 +199,7 @@
     "products_related": 0,
     "raw_materials_exact": 4,
     "raw_materials_related": 0,
-    "new_matches_today": 1,
+    "new_matches_today": 0,
     "by_source": {
      "open_beauty_facts": 40
     },
@@ -560,7 +560,7 @@
     "products_related": 0,
     "raw_materials_exact": 1,
     "raw_materials_related": 0,
-    "new_matches_today": 1,
+    "new_matches_today": 0,
     "by_source": {
      "open_beauty_facts": 28
     },
@@ -853,12 +853,12 @@
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
     "products_exact": 11,
-    "products_related": 103,
+    "products_related": 104,
     "raw_materials_exact": 1,
     "raw_materials_related": 4,
-    "new_matches_today": 2,
+    "new_matches_today": 1,
     "by_source": {
-     "open_beauty_facts": 114
+     "open_beauty_facts": 115
     },
     "by_category_group": {
      "hair": 6,
@@ -1046,12 +1046,12 @@
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
     "products_exact": 5,
-    "products_related": 379,
+    "products_related": 384,
     "raw_materials_exact": 0,
     "raw_materials_related": 10,
-    "new_matches_today": 3,
+    "new_matches_today": 5,
     "by_source": {
-     "open_beauty_facts": 379,
+     "open_beauty_facts": 384,
      "round_lab": 3,
      "cosrx": 2
     },
@@ -1207,12 +1207,12 @@
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
     "products_exact": 3,
-    "products_related": 163,
+    "products_related": 166,
     "raw_materials_exact": 0,
     "raw_materials_related": 11,
-    "new_matches_today": 0,
+    "new_matches_today": 3,
     "by_source": {
-     "open_beauty_facts": 160,
+     "open_beauty_facts": 163,
      "cosrx": 6
     },
     "by_category_group": {
@@ -1348,12 +1348,12 @@
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
     "products_exact": 0,
-    "products_related": 324,
+    "products_related": 326,
     "raw_materials_exact": 0,
     "raw_materials_related": 18,
-    "new_matches_today": 1,
+    "new_matches_today": 2,
     "by_source": {
-     "open_beauty_facts": 323,
+     "open_beauty_facts": 325,
      "round_lab": 1
     },
     "by_category_group": {},
@@ -1542,7 +1542,7 @@
     "products_related": 11,
     "raw_materials_exact": 0,
     "raw_materials_related": 1,
-    "new_matches_today": 1,
+    "new_matches_today": 0,
     "by_source": {
      "open_beauty_facts": 11
     },
@@ -1590,12 +1590,12 @@
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
     "products_exact": 0,
-    "products_related": 62,
+    "products_related": 63,
     "raw_materials_exact": 0,
     "raw_materials_related": 7,
-    "new_matches_today": 0,
+    "new_matches_today": 1,
     "by_source": {
-     "open_beauty_facts": 62
+     "open_beauty_facts": 63
     },
     "by_category_group": {},
     "top_countries_sold": {},
@@ -1683,12 +1683,12 @@
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
     "products_exact": 0,
-    "products_related": 80,
+    "products_related": 84,
     "raw_materials_exact": 0,
     "raw_materials_related": 10,
-    "new_matches_today": 1,
+    "new_matches_today": 4,
     "by_source": {
-     "open_beauty_facts": 80
+     "open_beauty_facts": 84
     },
     "by_category_group": {},
     "top_countries_sold": {},
@@ -2490,34 +2490,34 @@
    "research_review_date": "2026-10-20",
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
-    "products_exact": 1559,
+    "products_exact": 1573,
     "products_related": 0,
     "raw_materials_exact": 7,
     "raw_materials_related": 0,
-    "new_matches_today": 7,
+    "new_matches_today": 13,
     "by_source": {
-     "open_beauty_facts": 1554,
+     "open_beauty_facts": 1568,
      "cosrx": 5
     },
     "by_category_group": {
-     "other": 541,
-     "hair": 397,
-     "body": 313,
-     "face": 158,
+     "other": 543,
+     "hair": 404,
+     "body": 315,
+     "face": 159,
      "deodorant": 42,
      "oral_care": 27,
-     "fragrance": 25,
+     "fragrance": 26,
      "sun_care": 24,
-     "makeup": 19,
+     "makeup": 20,
      "baby": 13
     },
     "top_countries_sold": {
-     "france": 384,
-     "germany": 349,
-     "united states": 126,
+     "france": 386,
+     "germany": 353,
+     "united states": 128,
      "spain": 87,
+     "switzerland": 70,
      "india": 68,
-     "switzerland": 67,
      "australia": 62,
      "united kingdom": 58
     },
@@ -3072,23 +3072,23 @@
    "research_review_date": "2026-10-20",
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
-    "products_exact": 20,
+    "products_exact": 21,
     "products_related": 0,
     "raw_materials_exact": 0,
     "raw_materials_related": 0,
-    "new_matches_today": 0,
+    "new_matches_today": 1,
     "by_source": {
-     "open_beauty_facts": 20
+     "open_beauty_facts": 21
     },
     "by_category_group": {
-     "other": 9,
+     "other": 10,
      "body": 7,
      "face": 3,
      "deodorant": 1
     },
     "top_countries_sold": {
+     "united kingdom": 5,
      "norway": 4,
-     "united kingdom": 4,
      "united states": 3,
      "germany": 2,
      "france": 2,
@@ -3105,6 +3105,15 @@
       "ingredient_position": 1,
       "ingredient_count": 5,
       "url": "https://world.openbeautyfacts.org/product/8904221697259"
+     },
+     {
+      "brand": "",
+      "name": "Matcha Latte",
+      "source_id": "open_beauty_facts",
+      "matched_ingredient": "Whey permeate (from milk)",
+      "ingredient_position": 1,
+      "ingredient_count": 6,
+      "url": "https://world.openbeautyfacts.org/product/5900649083080"
      },
      {
       "brand": "",
@@ -3195,15 +3204,6 @@
       "ingredient_position": 19,
       "ingredient_count": 21,
       "url": "https://world.openbeautyfacts.org/product/8850006533000"
-     },
-     {
-      "brand": "",
-      "name": "Milk & Almond",
-      "source_id": "open_beauty_facts",
-      "matched_ingredient": "Whey Protein",
-      "ingredient_position": 20,
-      "ingredient_count": 25,
-      "url": "https://world.openbeautyfacts.org/product/8003520013064"
      }
     ],
     "example_raw_materials": [],
