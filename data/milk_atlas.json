@@ -1,7 +1,7 @@
 {
  "title": "Beauty Intelligence — Milk Ingredient Atlas",
  "imported_from": "beauty_intelligence_stage_8_52B_global_milk_inventory_v1_1.html (Nitah, research review 2026-10-20)",
- "generated": "2026-12-21",
+ "generated": "2026-12-22",
  "records": [
   {
    "atlas_id": "MILK-001",
@@ -195,16 +195,16 @@
    "research_review_date": "2026-10-20",
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
-    "products_exact": 40,
+    "products_exact": 41,
     "products_related": 0,
     "raw_materials_exact": 4,
     "raw_materials_related": 0,
-    "new_matches_today": 0,
+    "new_matches_today": 1,
     "by_source": {
-     "open_beauty_facts": 40
+     "open_beauty_facts": 41
     },
     "by_category_group": {
-     "body": 26,
+     "body": 27,
      "other": 4,
      "fragrance": 4,
      "face": 3,
@@ -216,9 +216,9 @@
      "canada": 5,
      "germany": 2,
      "spain": 2,
+     "singapore": 2,
      "italy": 1,
-     "switzerland": 1,
-     "united kingdom": 1
+     "switzerland": 1
     },
     "example_products": [
      {
@@ -856,7 +856,7 @@
     "products_related": 105,
     "raw_materials_exact": 1,
     "raw_materials_related": 4,
-    "new_matches_today": 2,
+    "new_matches_today": 0,
     "by_source": {
      "open_beauty_facts": 117
     },
@@ -945,21 +945,21 @@
      },
      {
       "brand": "",
-      "name": "Rosemary Tea Tree Shampoo",
-      "source_id": "open_beauty_facts",
-      "matched_ingredient": "Coconut Milk 1%",
-      "ingredient_position": 14,
-      "ingredient_count": 17,
-      "url": "https://world.openbeautyfacts.org/product/8904134038057"
-     },
-     {
-      "brand": "",
       "name": "Floral Bouquet Soft & Safe Handwash Coconut & Vitamin E",
       "source_id": "open_beauty_facts",
       "matched_ingredient": "Coconut Milk",
       "ingredient_position": 14,
       "ingredient_count": 16,
       "url": "https://world.openbeautyfacts.org/product/8901103165295"
+     },
+     {
+      "brand": "",
+      "name": "Rosemary Tea Tree Shampoo",
+      "source_id": "open_beauty_facts",
+      "matched_ingredient": "Coconut Milk 1%",
+      "ingredient_position": 14,
+      "ingredient_count": 17,
+      "url": "https://world.openbeautyfacts.org/product/8904134038057"
      },
      {
       "brand": "",
@@ -1055,12 +1055,12 @@
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
     "products_exact": 5,
-    "products_related": 390,
+    "products_related": 393,
     "raw_materials_exact": 0,
     "raw_materials_related": 10,
-    "new_matches_today": 6,
+    "new_matches_today": 3,
     "by_source": {
-     "open_beauty_facts": 390,
+     "open_beauty_facts": 393,
      "round_lab": 3,
      "cosrx": 2
     },
@@ -1216,12 +1216,12 @@
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
     "products_exact": 3,
-    "products_related": 169,
+    "products_related": 170,
     "raw_materials_exact": 0,
     "raw_materials_related": 11,
-    "new_matches_today": 3,
+    "new_matches_today": 1,
     "by_source": {
-     "open_beauty_facts": 166,
+     "open_beauty_facts": 167,
      "cosrx": 6
     },
     "by_category_group": {
@@ -1357,12 +1357,12 @@
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
     "products_exact": 2,
-    "products_related": 331,
+    "products_related": 336,
     "raw_materials_exact": 0,
     "raw_materials_related": 18,
-    "new_matches_today": 7,
+    "new_matches_today": 4,
     "by_source": {
-     "open_beauty_facts": 332,
+     "open_beauty_facts": 337,
      "round_lab": 1
     },
     "by_category_group": {
@@ -1625,7 +1625,7 @@
     "products_related": 64,
     "raw_materials_exact": 0,
     "raw_materials_related": 7,
-    "new_matches_today": 1,
+    "new_matches_today": 0,
     "by_source": {
      "open_beauty_facts": 64
     },
@@ -1718,7 +1718,7 @@
     "products_related": 86,
     "raw_materials_exact": 0,
     "raw_materials_related": 10,
-    "new_matches_today": 2,
+    "new_matches_today": 0,
     "by_source": {
      "open_beauty_facts": 86
     },
@@ -1907,12 +1907,12 @@
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
     "products_exact": 0,
-    "products_related": 23,
+    "products_related": 24,
     "raw_materials_exact": 0,
     "raw_materials_related": 3,
-    "new_matches_today": 0,
+    "new_matches_today": 1,
     "by_source": {
-     "open_beauty_facts": 23
+     "open_beauty_facts": 24
     },
     "by_category_group": {},
     "top_countries_sold": {},
@@ -2022,17 +2022,17 @@
    "research_review_date": "2026-10-20",
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
-    "products_exact": 25,
+    "products_exact": 26,
     "products_related": 0,
     "raw_materials_exact": 2,
     "raw_materials_related": 0,
-    "new_matches_today": 0,
+    "new_matches_today": 1,
     "by_source": {
-     "open_beauty_facts": 25
+     "open_beauty_facts": 26
     },
     "by_category_group": {
      "body": 8,
-     "hair": 7,
+     "hair": 8,
      "face": 6,
      "other": 3,
      "sun_care": 1
@@ -2122,6 +2122,15 @@
      },
      {
       "brand": "",
+      "name": "Almond & Honey Moisture Treatment Shampoo",
+      "source_id": "open_beauty_facts",
+      "matched_ingredient": "Yogurt filtrate",
+      "ingredient_position": 9,
+      "ingredient_count": 42,
+      "url": "https://world.openbeautyfacts.org/product/6135085002565"
+     },
+     {
+      "brand": "",
       "name": "Shampooing extra-doux Mandarine",
       "source_id": "open_beauty_facts",
       "matched_ingredient": "YOGURT POWDER",
@@ -2146,15 +2155,6 @@
       "ingredient_position": 10,
       "ingredient_count": 25,
       "url": "https://world.openbeautyfacts.org/product/8999908450906"
-     },
-     {
-      "brand": "",
-      "name": "Crema Hidratante",
-      "source_id": "open_beauty_facts",
-      "matched_ingredient": "Hydrolyzed Yogurt Protein",
-      "ingredient_position": 12,
-      "ingredient_count": 21,
-      "url": "https://world.openbeautyfacts.org/product/00012114"
      }
     ],
     "example_raw_materials": [
@@ -2332,19 +2332,19 @@
    "research_review_date": "2026-10-20",
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
-    "products_exact": 31,
+    "products_exact": 32,
     "products_related": 0,
     "raw_materials_exact": 2,
     "raw_materials_related": 0,
     "new_matches_today": 1,
     "by_source": {
-     "open_beauty_facts": 29,
+     "open_beauty_facts": 30,
      "cosrx": 2
     },
     "by_category_group": {
      "face": 15,
      "other": 10,
-     "hair": 2,
+     "hair": 3,
      "body": 2,
      "sun_care": 2
     },
@@ -2352,7 +2352,7 @@
      "united states": 8,
      "germany": 6,
      "india": 5,
-     "france": 3,
+     "france": 4,
      "morocco": 3,
      "KR": 2,
      "hong kong": 1,
@@ -2460,12 +2460,12 @@
      },
      {
       "brand": "",
-      "name": "Salicylique lotion exfoliante",
+      "name": "Wahre Schätze Glättendes Shampoo Reiswasser Ritual & Stärke",
       "source_id": "open_beauty_facts",
-      "matched_ingredient": "SACCHAROMYCES/RICE FERMENT FILTRATE SODIUM HYDROXIDE",
-      "ingredient_position": 7,
-      "ingredient_count": 14,
-      "url": "https://world.openbeautyfacts.org/product/3600542628563"
+      "matched_ingredient": "SACCHAROMYCES/ RICE FERMENT FILTRATE",
+      "ingredient_position": 6,
+      "ingredient_count": 15,
+      "url": "https://world.openbeautyfacts.org/product/3600542572026"
      }
     ],
     "example_raw_materials": [
@@ -2522,19 +2522,19 @@
    "research_review_date": "2026-10-20",
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
-    "products_exact": 1590,
+    "products_exact": 1598,
     "products_related": 0,
     "raw_materials_exact": 7,
     "raw_materials_related": 0,
-    "new_matches_today": 17,
+    "new_matches_today": 8,
     "by_source": {
-     "open_beauty_facts": 1585,
+     "open_beauty_facts": 1593,
      "cosrx": 5
     },
     "by_category_group": {
-     "other": 545,
-     "hair": 411,
-     "body": 318,
+     "other": 548,
+     "hair": 414,
+     "body": 320,
      "face": 163,
      "deodorant": 42,
      "oral_care": 27,
@@ -2545,13 +2545,13 @@
     },
     "top_countries_sold": {
      "france": 386,
-     "germany": 353,
-     "united states": 130,
+     "germany": 354,
+     "united states": 131,
      "spain": 88,
-     "switzerland": 71,
-     "india": 69,
+     "switzerland": 74,
+     "india": 70,
      "australia": 63,
-     "united kingdom": 61
+     "united kingdom": 62
     },
     "example_products": [
      {
@@ -2749,7 +2749,7 @@
     "products_related": 0,
     "raw_materials_exact": 0,
     "raw_materials_related": 0,
-    "new_matches_today": 1,
+    "new_matches_today": 0,
     "by_source": {
      "open_beauty_facts": 32
     },
@@ -2765,9 +2765,9 @@
      "germany": 2,
      "south korea": 1,
      "canada": 1,
+     "switzerland": 1,
      "turkey": 1,
-     "Türkiye": 1,
-     "australia": 1
+     "Türkiye": 1
     },
     "example_products": [
      {
@@ -2817,6 +2817,15 @@
      },
      {
       "brand": "",
+      "name": "Bagno Schiuma Bath Foam Milk Proteins",
+      "source_id": "open_beauty_facts",
+      "matched_ingredient": "LACTIS PROTEINUM",
+      "ingredient_position": 9,
+      "ingredient_count": 20,
+      "url": "https://world.openbeautyfacts.org/product/8004120020308"
+     },
+     {
+      "brand": "",
       "name": "Msv pdt bio abricot 100g",
       "source_id": "open_beauty_facts",
       "matched_ingredient": "MILK PROTEIN",
@@ -2832,15 +2841,6 @@
       "ingredient_position": 9,
       "ingredient_count": 17,
       "url": "https://world.openbeautyfacts.org/product/8719497834952"
-     },
-     {
-      "brand": "",
-      "name": "Bagno Schiuma Bath Foam Milk Proteins",
-      "source_id": "open_beauty_facts",
-      "matched_ingredient": "LACTIS PROTEINUM",
-      "ingredient_position": 9,
-      "ingredient_count": 20,
-      "url": "https://world.openbeautyfacts.org/product/8004120020308"
      },
      {
       "brand": "",
@@ -2921,7 +2921,7 @@
     "products_related": 0,
     "raw_materials_exact": 2,
     "raw_materials_related": 0,
-    "new_matches_today": 2,
+    "new_matches_today": 0,
     "by_source": {
      "open_beauty_facts": 80
     },
@@ -3754,7 +3754,7 @@
     "products_related": 0,
     "raw_materials_exact": 1,
     "raw_materials_related": 0,
-    "new_matches_today": 1,
+    "new_matches_today": 0,
     "by_source": {
      "open_beauty_facts": 8
     },
@@ -3888,7 +3888,7 @@
     "products_related": 0,
     "raw_materials_exact": 0,
     "raw_materials_related": 0,
-    "new_matches_today": 4,
+    "new_matches_today": 0,
     "by_source": {
      "open_beauty_facts": 71
     },
@@ -4013,12 +4013,12 @@
      },
      {
       "brand": "",
-      "name": "Déodorant Sanex",
+      "name": "Bagno Schiuma Bath Foam Milk Proteins",
       "source_id": "open_beauty_facts",
-      "matched_ingredient": "lactose",
+      "matched_ingredient": "LACTOSE",
       "ingredient_position": 8,
-      "ingredient_count": 9,
-      "url": "https://world.openbeautyfacts.org/product/8718951196858"
+      "ingredient_count": 20,
+      "url": "https://world.openbeautyfacts.org/product/8004120020308"
      }
     ],
     "example_raw_materials": [],

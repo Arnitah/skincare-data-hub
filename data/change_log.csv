@@ -25523,3 +25523,219 @@ date,run_id,source_id,table,record_id,name,change,fields,details
 2026-12-21,20261221T185858Z,open_beauty_facts,products,open_beauty_facts:9329751012386,Super Shine Conditioner,added,,
 2026-12-21,20261221T185858Z,cosrx,products,cosrx:cosrx-5-pdrn-retinal-intensive-repair-eye-cream-bundle,COSRX 5 PDRN Retinal Intensive Repair Eye Cream,added,,
 2026-12-21,20261221T185858Z,cosrx,products,cosrx:the-retinol-0-1-cream_new-bundle,The Retinol 0.1 Cream,changed,price_min,price_min: 19 -> 27
+2026-12-22,20261222T164744Z,lotioncrafter,raw_materials,lotioncrafter:redensyl,Redensyl™,changed,"price_max, sizes",price_max: 485.95 -> 498.95; sizes: 8g (.25 oz)  - $20.95; 15g (0.52 oz) - $36.95; 30g (1.05 oz) - $65.95; 60g (2... -> 8g (.25 oz)  - $20.95; 15g (0.52 oz) - $37.95; 30g (1.05 oz) - $68.95; 60g (2...
+2026-12-22,20261222T164744Z,formulator_sample_shop,raw_materials,formulator_sample_shop:ecosil,ECOSIL,added,,
+2026-12-22,20261222T164744Z,aromantic,raw_materials,aromantic:silica-microfine,Silica Microfine,changed,in_stock,in_stock: true -> false
+2026-12-22,20261222T164744Z,aromantic,raw_materials,aromantic:organic-rose-hydrolat,Organic Rose Hydrolat,changed,in_stock,in_stock: false -> true
+2026-12-22,20261222T164744Z,aromantic,raw_materials,aromantic:organic-rice-bran-oil-co2-extract,Organic Rice Bran Oil CO2 Extract,changed,in_stock,in_stock: true -> false
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:0004200008897,Kids Cavity Protection Toothpaste,changed,"category, tags",category:  -> Children's toothpastes; tags:  -> hygiene; toothpastes; children s toothpastes
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:0012044038888,Original High Endurance Deodorant,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:0021959610041,Pro-Growth Biotin Scalp Stimulator,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:0030772286111,Peanuts Frosted Wreath Deodorant,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:0035000525031,Kids cavity protection bubble fruit,changed,"category, tags",category: Toothpastes -> Children's toothpastes; tags: hygiene; toothpastes -> hygiene; toothpastes; children s toothpastes
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:0035000971227,Kid's Natural Fluoride-Free Toothpaste,changed,"category, tags",category: Toothpastes -> Children's toothpastes; tags: toothpaste -> hygiene; toothpastes; children s toothpastes
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:0035000971234,Kid's Natural Silly Strawberry Fluoride Anticavity Toothpaste,changed,"category, tags",category: non-open-products-facts -> Children's toothpastes; tags: non open products facts -> hygiene; toothpastes; children s toothpastes
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:0037000003823,kids crest protection toothpaste,changed,"category, tags",category: non-open-products-facts -> Children's toothpastes; tags: non open products facts -> hygiene; toothpastes; children s toothpastes
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:0041220819522,Enamel Protection Fluoride Toothpaste Fresh Mint,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:0041388722856,Fruit Smoothies Lip Moisturizer,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:0056599603030,Cheek Loving Cheek and Lip Multi-Stick and Lux Gloss Set,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:0061972003598,Eye Enhancer,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:0070018105868,ColorCharm Permanent Liquid Hair Color 9NG Sand Blonde,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:0075371004872,Vanilla Shea Sugar Scrub,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:0075610441109,Clarifying Shampoo,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:0080196668307,Soothe & Cool Moisturize Body Lotion,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:0136500000872,Kids Cavity Protection Fluoride Toothpaste Bubble Fruit,changed,"category, tags",category:  -> Children's toothpastes; tags:  -> hygiene; toothpastes; children s toothpastes
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:0191907975888,Kids' Toothpaste,changed,"category, tags",category: Toothpastes -> Children's toothpastes; tags: toothpaste -> hygiene; toothpastes; children s toothpastes
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:0192539000054,Burt's Bees for kids fluoride-free toothpaste,changed,"category, tags",category: open-beauty-facts -> Children's toothpastes; tags: non food products; open beauty facts -> hygiene; toothpastes; children s toothpastes
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:0199294407272,Bombshell Desire Eau de Parfum,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:0309970277666,Ultimate Active Ocean Antiperspirant & Deodorant,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:0309975122053,Women Unscented Antiperspirant & Deodorant,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:0381371196074,Aloe Vera Acne-Prone Gentle Cleanser,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:0383711008245,Powder Blossom Antiperspirant Deodorant,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:0603084491261,Fructis Sleek & Shine Smoothing Conditioner,changed,"category, ingredient_count, ingredients, ingredients_text, name, tags","category: open-beauty-facts -> ; ingredient_count: 25 -> 29; ingredients_text: 1067659fs21 aqua/water/eau, cetearyl alcohol, behentri - monium chloride, amo... -> AQUA / WATER / EAU, CETEARYL ALCOHOL, BEHENTRIMONIUM CHLORIDE, AMODIMETHICONE..."
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:0605592009501,Therappe Moisture Shampoo Polysoft Hydrator with Tri-Lipids,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:0613564110216,Natural Jamaican Cocoa Butter Cream,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:0631430439223,Manteiga Capilar Profissional Efeito Desmaia Fios,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:0667558407394,Men's Collection Ultimate Hydration Body Cream with Shea Butter and Hyaluronic Acid,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:0667659425839,Covered in Roses Fine Fragrance Mist,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:0671635726865,Ultra Gentle Body Lotion,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:0764302280026,(unnamed),added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:07814426,Layering Lab Blossom Eau de Toilette,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:0792850897755,Strawberry Lip Balm,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:0808829129892,Body Lotion Vanilla Cashmere Scented,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:0810005414654,Volume + Collagen Shampoo for Thin and Fine Hair,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:0810041461308,Ceramide Lip Blur Balm,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:0810060703168,Studex Advanced Aftercare & Cleanser 2-in-1 High Purity Hypochlorous Spray,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:0810137685946,Micellar Water Hydrating Facial Mist,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:0810217214776,Cheirosa 62 Vanilla Maxxing Perfume Mist,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:0841320109017,Good Soap Coconut Glow Moisturizing Body Wash,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:0850051560400,Copper Peptide Serum,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:0860013956530,Piercing Care Solution,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:1200198035702,Everyday Luxuries Viva Vanilla Fine Fragrance Mist,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:30189577,For Men Cool Freshness Boost Anti-Perspirant,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:3250392228354,Kid's bubblegum,changed,"category, tags",category: Toothpastes -> Children's toothpastes; tags: non food products; open beauty facts; toothpaste -> hygiene; toothpastes; children s toothpastes
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:3250393109430,Shampoing solide à l'huile de coco et d'argan bio,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:3283950917872,Dentifrice,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:3286010111869,Dentifrice 1er dents fraise,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:3337875944618,Mela B3 Double Dose Day & Night Intensive Treatment,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:3401560047646,Dentifrice goût fruits rouges,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:3450601045851,Dentifrice fraise,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:3474637061586,Blondage High Bright Shampoo,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:3537090017412,dentifrice goût fruits rouges,changed,"category, tags",category: Toothpastes -> Children's toothpastes; tags: hygiene; toothpastes -> hygiene; toothpastes; children s toothpastes
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:3560071172015,Dentifrice fraîcheur,changed,"category, tags",category: Dents -> Toothpastes; tags: incorrect product type; non food products; open beauty facts; Dents -> hygiene; toothpastes
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:3560071176174,Dentalyss herbal,changed,tags,tags: incorrect product type; non food products; open beauty facts; toothpastes -> hygiene; toothpastes
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:3560071226435,Dentifrice 3-6 bubble gum bio,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:3560071447434,Dentifrice enfant 3-6 strawberry,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:3560071523268,(unnamed),added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:3560071551179,Dentifrice 3-6 strawberry,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:3564706582132,Organic Expert Toothpaste,changed,"category, tags",category: open-beauty-facts -> Toothpastes; tags: non food products; open beauty facts -> hygiene; toothpastes
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:3574661801766,Scalp Soothing Clarify & Shine Apple Cider Vinegar Blend Shampoo,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:3596202607170,Pâte dentifrice au Calendula goût Anis,changed,tags,tags: incorrect product type; non food products; open beauty facts; toothpastes -> hygiene; toothpastes
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:3600523586868,Elvital Dream Length Anti-Split Ends Conditioner,changed,"ingredients, ingredients_text, name","ingredients_text: 1199551 E - AQUA / WATER, CETEARYLALCOHOL, DICETYLDIMONIUM CHLORIDE, CETRIMON... -> AQUA / WATER, CETEARYL ALCOHOL, BEHENTRIMONIUM CHLORIDE, DIMETHYLAMINE, ISOPR...; name: Elvital Balsam Dream Lenght 400ml -> Elvital Dream Length Anti-Split Ends Conditioner"
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:3600523587872,Elvive Dream Long No Haircut Leave-In Cream,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:3600524034962,Elvive Hyaluron Plump Moisture Lock Mask,changed,"ingredient_count, ingredients, ingredients_text, name","ingredient_count: 18 -> 24; ingredients_text: 1239842 L - INGREDIENTS: AQUA/WATER, GLYCERIN, CETEARYL ALCOHOL, DISTARCH PHO... -> AQUA / WATER, GLYCERIN, CETEARYL ALCOHOL, STEARAMIDOPROPYL DIMETHYLAMINE, PAR...; name: L'oreal Paris Elvive Hyaluron Plump Mask 300mL -> Elvive Hyaluron Plump Moisture Lock Mask"
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:3600524137380,Elvital Hydra Hyaluronic Shampoo,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:3600541382619,Micellar Cleansing Water All-in-1 Sensitive Skin,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:3600542365833,Micellar Water Rose,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:3600542572026,Wahre Schätze Glättendes Shampoo Reiswasser Ritual & Stärke,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:3606000559998,Hydrating Cream-to-Foam Cleanser,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:3610340667268,Elvive Hyaluron Moisture 72H Moisture Sealing Conditioner,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:3616304825187,Lasting Finish Foundation 400 Natural Beige,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:3616305705136,Multi Tasker All Day Grip & Breathable Primer,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:3661434005916,Xémose Gentle Cleansing Syndet,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:3760138845023,Dentifrice fraîcheur menthe eucalyptus,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:3760324845783,Dentifrice a croquer x120,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:3760349311799,Dentifrice enfant a l'argile blanche - pomme,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:4002897495408,Original Black Forest Schwarzwälder Dusch-Essenz Fichte,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:4005808130078,Lamellar Shine Ultra Gloss Salon Finish Shampoo,changed,"ingredient_count, ingredients, ingredients_text, name","ingredient_count: 20 -> 36; ingredients_text: Aqua, Sodium Laureth Sulfate, Cocamidopropyl Betaine, Glycol Distearate, PEG-... -> Aqua, Sodium Laureth Sulfate, Sodium Chloride, Cocamidopropyl Betaine, Glycer...; name: NIVEA Cashmere & cottonseed oil douchegel -> Lamellar Shine Ultra Gloss Salon Finish Shampoo"
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:4006000169651,Dry Comfort 72h Anti-Perspirant Deodorant 0% Alcohol Dual Protect,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:4008268045579,Special Collection Gold Rush Shower Gel,changed,"ingredients, ingredients_text, name","ingredients_text: is specially developed for daily use. It cleanses gently, has a pleasantly in... -> AQUA, SODIUM LAURETH SULFATE, COCAMIDOPROPYL BETAINE, SODIUM CHLORIDE, CITRIC...; name: (unnamed) -> Special Collection Gold Rush Shower Gel"
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:4008890027011,Totes Meer Men 3in1 Duschgel Sensitiv,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:4047196056301,Intensywny krem do rąk mocznik,changed,"name, size",name: (unnamed) -> Intensywny krem do rąk mocznik; size:  -> 100 ml
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:4059729542151,Silky Blur Hydrating Longwear Concealer,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:4059729587244,Soft Blur Powder Blush,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:4059729616654,Popcorn Bomb Shiny Lipgloss,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:4066447952384,Hydrogel Eye Pads,changed,"ingredients, ingredients_text, name","ingredients_text: AQUA, GLYCERIN, PROPYLENE GLYCOL, XANTHAN GUM, HYLOCEREUS UNDATUS FRUIT EXTRA... -> AQUA, GLYCERIN, PROPYLENE GLYCOL, XANTHAN GUM, HYLOCEREUS UNDATUS FRUIT EXTRA...; name: Augenpads Hydrogel Holo (1 Paar) -> Hydrogel Eye Pads"
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:4068134055224,Glattspray OH MY GOSH,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:4070765023237,Hyaluron Hand Serum,changed,"ingredients, ingredients_text, name","ingredients_text: AQUA, GLYCERIN, XANTHAN GUM, UREA, PRUNUS AMYGDALUS DULCIS OIL, PANTHENOL, BE... -> AQUA, GLYCERIN, XANTHAN GUM, UREA, PRUNUS AMYGDALUS DULCIS OIL, PANTHENOL, BE...; name: Handserum Hyaluron -> Hyaluron Hand Serum"
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:4088600303390,Moisturising Hand Cream,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:4088600494586,Professional Luscious Lengths Shampoo,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:4103040157089,Baby Cleansing Wipes for Delicate Skin,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:4260380014608,Blue Amber & Cedar Fine Fragrance Body Wash,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:4262391992807,Hank Ge Shake & Shine Oil-Infused 2-Phase Spray,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:4335619316317,Hydrating Shower Gel,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:4770001002490,kids toothpaste,changed,"category, tags",category: Hygiene -> Toothpastes; tags: non food products; open beauty facts; higiene -> hygiene; toothpastes
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:4800211900122,No Sweat Anti-Perspirant Deodorant,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:4806540325117,Mini Loose Setting & Finishing Powder Ultra Blur,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:4895248005872,Big Volume Thickening Shampoo,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:4895248008576,Rose & Amber Whip Foaming Body Wash,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:4902430637299,Pro-V Daily Moisture Renewal Shampoo,changed,"ingredient_count, ingredients, ingredients_text, name","ingredient_count: 21 -> 20; ingredients_text: Water, Sodium Laureth Sulfate, Sodium Chloride, Sodium Xylenesulfonate, Cocam... -> WATER, SODIUM LAURETH SULFATE, SODIUM CITRATE, COCAMIDOPROPYL BETAINE, SODIUM...; name: Pantene Pro V Daily Moisture Renewal Nourishing Shampoo Dry Hair 900mL -> Pro-V Daily Moisture Renewal Shampoo"
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:4987176038609,Clean & Balanced Anti Dandruff Shampoo,changed,"ingredient_count, ingredients, ingredients_text, name","ingredient_count: 28 -> 20; ingredients_text: WATER, SODIUM LAURETH SULFATE, SODIUM LAURYL SULFATE, SODIUM CHLORIDE, COCAMI... -> WATER, SODIUM LAURETH SULFATE, SODIUM LAURYL SULFATE, SODIUM CHLORIDE, SODIUM...; name: Head & Shoulders Shampoo Clean Balanced 400mL -> Clean & Balanced Anti Dandruff Shampoo"
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:4987176138811,3D White Professional Whiter Teeth Diamond Clean Toothpaste,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:5011522173238,Pink Brush On Nail Glue,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:5018389029104,Coral Daisy Peach Daisy & Vanilla Flower Body Mist,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:5021320168923,Kind + Caring Eye Make-Up Remover,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:5021769261100,Gloss Nail Varnish,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:5054563948960,(unnamed),added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:5056369126382,Way of Life Be Energised Hair and Body Mist,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:5057172334995,Anti-Dandruff 2 in 1 Shampoo & Conditioner Fresh Fragrance,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:5060503777835,Mango Tango Body Mist,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:5060669895565,Vivid Eyeshadow Palette,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:5060839080005,Sweet Sleep Magnesium Butter with Essential Lavender,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:5063089464588,Aloe Vera Hand Wash,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:5280270020389,Fragrance Body Mist Amber Romance,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:5397362025037,Candy Cane Fragranced Soothing Rudolph Printed Sheet Mask,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:5397372179737,Santorini Sunsets Almond & Caramel Scented Hair & Body Mist,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:5601312611189,Toalhitas Íntimas Sensitive,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:5719807393585,Shampoo Uden Parfume,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:59095385,Fresh Care 48h Antiperspirant Roll-On,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:5997001719879,For Him Intensity Natural Deo Stick,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:6001087356794,Soft Touch French Rose & Almond Oil Moisturizing Body Wash,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:6135085002565,Almond & Honey Moisture Treatment Shampoo,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:6161100044753,Sensitive Care Anti-Perspirant & Deodorant with Aloe Vera Gel,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:6161100882119,Teen Body Lotion For Glow & Moisture With Avocado & Argan Oil,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:6161102025125,Diaper Rash Body Cream,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:6161110965475,48H Nourishing Body Lotion Lemon Extract and Sunflower Seed Oil,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:6161115173455,African Strength Traditional Black Soap,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:6161115174162,Blue Seal Aloe Vera Perfumed Petroleum Jelly,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:6223000659069,No More Tangles Kids Shampoo,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:6223004795107,Deep Absorb Ultra Mince Lounge Sanitary Pads,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:6223015200904,Fragrance free sweat control deodorant,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:6281006065079,Body Love Beauty Cream Deep Moisturisation,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:6281006408821,Cocoa Butter Moisturizing Jelly,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:6281006612174,Intensive Care Cocoa Radiant Body Lotion,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:6294015121988,Temptation Tropical Papaya Shower Gel,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:6294015169386,Hair Care Anti-Hair Fall Shampoo Argan & Wheat Protein,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:6299200034036,Micellar Rose Water Wipes,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:6902395853534,Instant Age Rewind Eraser Multi-Use Concealer,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:6908137011194,Face & Body Sun Block SPF 50+ PA+++,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:6920354822193,Colgate,changed,"category, tags",category: open-beauty-facts -> Toothpastes; tags: hygiene; toothpastes; non food products; open beauty facts -> hygiene; toothpastes
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:6923700977516,SkinActive Hydra Bomb Sheet Mask Hyaluronic Acid + Green Tea,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:6931798851625,Hyaluronic Acid Refreshing & Moisturizing Makeup Removal Wipes,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:6944348550275,Coconut Brazilian Pralinè Body Cream,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:6954574930109,Toothpaste Pearls Whitening,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:6972038403181,Honey sheet mask,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:6973098892427,Aloe Vera Collagen Soothing Eye Mask,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:7046110071519,Jordan Tandpasta Milde Frambozensmaak 0-5 Jaar 50 ml,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:7046110075562,Jordan Tandpasta Milde Fruitsmaak 6-12 Jaar 50 ml,changed,"category, tags",category: nl:Verzorging -> Children's toothpastes; tags: hygiene; toothpastes; children s toothpastes; Mondverzorging; Tandpasta; Verz... -> hygiene; toothpastes; children s toothpastes
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:7290011517564,Rouge Roll-On 48 Hours,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:7290104964213,Clear Skin Double Scrub,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:7506306257917,DermaCare Caspa Control Acondicionador,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:7509546000985,Pasta Colgate,changed,"category, tags",category: open-beauty-facts -> Toothpastes; tags: hygiene; toothpastes; non food products; open beauty facts -> hygiene; toothpastes
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:7610108056446,Kinder-Zahnpasta,changed,"category, tags",category: open-beauty-facts -> Children's toothpastes; tags: hygiene; toothpastes; open beauty facts -> hygiene; toothpastes; children s toothpastes
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:7611330103090,Zahnpasta dentifrice kids,changed,"category, tags",category: open-beauty-facts -> Children's toothpastes; tags: hygiene; toothpastes; non food products; open beauty facts -> hygiene; toothpastes; children s toothpastes
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:7896044999959,Sabonete Giovanna Baby Blueberry,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:7897744505419,Sabonete Líquido Ameixa Dourada,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:8001090823861,Advanced Hairfall Solution Milky Extra Nourishment Shampoo,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:8002849914175,Baby dentifricio,changed,"ingredient_count, ingredients, ingredients_text","ingredient_count: 9 -> 10; ingredients_text: INGREDIENTS: Sorbitol, Aqua (Water), Hydrated Silica, Glycerin, Xylitol, Calc... -> Sorbitol, Aqua (Water), Hydrated Silica, Glycerin, Xylitol, Calcium Lactate, ..."
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:8006530132749,Complete Extra White Antibacterial Technology Toothpaste Cool Mint,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:8006540947722,Milde Frische Clean,changed,"category, tags",category: open-beauty-facts -> Toothpastes; tags: hygiene; toothpastes; non food products; open beauty facts -> hygiene; toothpastes
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:8008277089836,Repair Shampoo,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:8012052614434,The Gift of Christmas Lip Balm Set,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:8029041112451,Siero contorno occhi defence xage,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:8058664152582,No Tears Shampoo,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:8590273634122,Dětská zubní pasta s příchutí jahod,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:8594069332070,Tutti Frutti Ice Cream Flavour Toothpaste,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:8594199040890,Green Tea Shampoo,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:8690536845231,Pure & Soft Extra Long Sanitary Pads,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:8692857015645,Shower Gel Fruit Therapy,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:8710522346488,Signal Dentifrice Kids 3-6 Ans Fraise Gaga 3x50ml,changed,"category, tags",category: Toothpastes -> Children's toothpastes; tags: non food products; open beauty facts; toothpaste; dentifrices -> hygiene; toothpastes; children s toothpastes
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:8710604763301,Dentifrice 6-12 bubble gum,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:8711568058717,Dentifrice turmeric,changed,"category, tags",category: fr:soins dentaires -> Toothpastes; tags: incorrect product type; non food products; open beauty facts; soins dentaires -> hygiene; toothpastes
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:8712561122924,Signal Dentifrice Anti-Tartre 75ml,changed,"category, tags",category: open-beauty-facts -> Tartar control toothpastes; tags: hygiene; toothpastes; tartar control toothpastes; non food products; open bea... -> hygiene; toothpastes; tartar control toothpastes
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:8720181368080,Precious Oils Strengthening Shampoo Argan Oil & Jasmine Extract,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:8720181501791,Dentifrice 6-13 Menthe,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:8720964890630,Nourishing Foot Mask,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:8800362323630,Green Tangerine Vita-C Spot Care Serum Alpha,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:8806194022802,I'm Lemon Mask Sheet,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:8806334368128,Pure Essence Mask Sheet Avocado,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:8809311914257,Cucumber Facial Sheet Mask,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:8809925194946,Lip Sleeping Mask Sweet Candy,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:8850006948361,Kids Foaming Hand Wash Bluey Cheeky Berry,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:8851932478816,Coconut Hydration Shampoo,changed,"ingredients_text, name","ingredients_text: Water, Sodium Laureth Sulfate, Cocamidopropyl Betaine, Dimethiconol, Cocos Nu... -> Water, Sodium Laureth Sulfate, Cocamidopropyl Betaine, Dimethiconol, Cocos Nu...; name: Sunsilk Shampoo Coconut Hydration 700mL -> Coconut Hydration Shampoo"
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:8888202065605,Perfumed Soap Alluring,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:8901030875397,Nourishing Body Wash with Triple Hydration Serum,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:8901526589500,Daily Anti Dandruff Shampoo,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:8904035430080,Honey & Almonds Deep Nourishing Body Lotion,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:8904430204699,Encapsulated Salicylic Acid 2% Face Serum,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:8904512102394,Beast Mode Collection for Men Parfum,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:8906080304101,Nanoplastia Hair Serum,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:8908013522514,Herbal Complete Cavity Protection Toothpaste Clove,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:8909106026483,Hairfall Defense Keratin Fillers Professional Shampoo,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:8909106037878,Skin Perfect Collection Peach Milk Creme Moisturiser 2% Pro Ceramide & Peptide,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:8938508806454,Moisturizing Soap Lavender Rosemary,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:8961014270020,Hairfall Solution Shampoo,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:8964003993368,Baby Powder Hand & Body Lotion,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:9005800397399,Waterlily & Oil Fresh Shower Gel,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:9005800398013,Intimo Mild Comfort Wash Lotion,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:9300607563368,Deep Clean Blackhead Eliminating Scrub,changed,name,name: Neutrogena Deep Clean Blackhead Eliminating Scrub 150mL -> Deep Clean Blackhead Eliminating Scrub
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:9310714230695,Extra Care 4-in-1 Repair Bond-Building Hair Mask,changed,name,name: Schwarzkopf Extra Care 4-in-1 Repair Hair Mask 400mL -> Extra Care 4-in-1 Repair Bond-Building Hair Mask
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:9318637044573,Moisturising Lotion,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:9326243289875,Citrus Blitz Perfume Mist Hand Sanitiser,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:9326243323579,Hand Sanitiser Violet Orchid & Sandalwood Perfume Mist,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:9331880029562,No.3 Dragonfruit & Jasmine Fragrance Mist Hair & Body,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:9331880036058,No.7 Sweet Guava & Fresh Coconut Fragrance Mist Hair & Body,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:9347470002242,Professional Smooth & Groom Wearable Treatment,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:9556171100670,Goat's Milk Whitening & Moisturising Body Wash,added,,
+2026-12-22,20261222T164744Z,open_beauty_facts,products,open_beauty_facts:3560071226428,dentifrice liquide,removed,,
+2026-12-22,20261222T164744Z,round_lab,products,round_lab:1025-dokdo-cream,1025 Dokdo Cream,changed,in_stock,in_stock: true -> false
