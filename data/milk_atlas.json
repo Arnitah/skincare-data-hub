@@ -1,7 +1,7 @@
 {
  "title": "Beauty Intelligence — Milk Ingredient Atlas",
  "imported_from": "beauty_intelligence_stage_8_52B_global_milk_inventory_v1_1.html (Nitah, research review 2026-10-20)",
- "generated": "2026-12-26",
+ "generated": "2026-12-27",
  "records": [
   {
    "atlas_id": "MILK-001",
@@ -195,23 +195,23 @@
    "research_review_date": "2026-10-20",
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
-    "products_exact": 44,
+    "products_exact": 45,
     "products_related": 0,
     "raw_materials_exact": 4,
     "raw_materials_related": 0,
-    "new_matches_today": 2,
+    "new_matches_today": 1,
     "by_source": {
-     "open_beauty_facts": 44
+     "open_beauty_facts": 45
     },
     "by_category_group": {
      "body": 29,
      "other": 5,
      "fragrance": 4,
-     "face": 3,
-     "hair": 3
+     "hair": 4,
+     "face": 3
     },
     "top_countries_sold": {
-     "united states": 16,
+     "united states": 17,
      "france": 12,
      "canada": 5,
      "germany": 2,
@@ -852,23 +852,23 @@
    "research_review_date": "2026-10-20",
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
-    "products_exact": 14,
+    "products_exact": 15,
     "products_related": 109,
     "raw_materials_exact": 1,
     "raw_materials_related": 4,
     "new_matches_today": 1,
     "by_source": {
-     "open_beauty_facts": 123
+     "open_beauty_facts": 124
     },
     "by_category_group": {
      "hair": 6,
+     "other": 4,
      "body": 4,
-     "other": 3,
      "face": 1
     },
     "top_countries_sold": {
      "india": 9,
-     "united states": 4,
+     "united states": 5,
      "germany": 1
     },
     "example_products": [
@@ -937,6 +937,15 @@
      },
      {
       "brand": "",
+      "name": "Coconut Shea Control Edge Glaze",
+      "source_id": "open_beauty_facts",
+      "matched_ingredient": "Cocos Nucifera (Coconut) Milk",
+      "ingredient_position": 8,
+      "ingredient_count": 12,
+      "url": "https://world.openbeautyfacts.org/product/0765591005406"
+     },
+     {
+      "brand": "",
       "name": "Bergamot Lavender",
       "source_id": "open_beauty_facts",
       "matched_ingredient": "Coconut Milk",
@@ -970,15 +979,6 @@
       "ingredient_position": 14,
       "ingredient_count": 16,
       "url": "https://world.openbeautyfacts.org/product/8901103165295"
-     },
-     {
-      "brand": "",
-      "name": "Rosemary Tea Tree Shampoo",
-      "source_id": "open_beauty_facts",
-      "matched_ingredient": "Coconut Milk 1%",
-      "ingredient_position": 14,
-      "ingredient_count": 17,
-      "url": "https://world.openbeautyfacts.org/product/8904134038057"
      }
     ],
     "example_raw_materials": [
@@ -1056,12 +1056,12 @@
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
     "products_exact": 5,
-    "products_related": 404,
+    "products_related": 407,
     "raw_materials_exact": 0,
     "raw_materials_related": 10,
-    "new_matches_today": 2,
+    "new_matches_today": 3,
     "by_source": {
-     "open_beauty_facts": 404,
+     "open_beauty_facts": 407,
      "round_lab": 3,
      "cosrx": 2
     },
@@ -1217,12 +1217,12 @@
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
     "products_exact": 3,
-    "products_related": 180,
+    "products_related": 181,
     "raw_materials_exact": 0,
     "raw_materials_related": 11,
-    "new_matches_today": 2,
+    "new_matches_today": 1,
     "by_source": {
-     "open_beauty_facts": 177,
+     "open_beauty_facts": 178,
      "cosrx": 6
     },
     "by_category_group": {
@@ -1358,12 +1358,12 @@
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
     "products_exact": 2,
-    "products_related": 347,
+    "products_related": 353,
     "raw_materials_exact": 0,
     "raw_materials_related": 18,
-    "new_matches_today": 1,
+    "new_matches_today": 6,
     "by_source": {
-     "open_beauty_facts": 348,
+     "open_beauty_facts": 354,
      "round_lab": 1
     },
     "by_category_group": {
@@ -1637,12 +1637,12 @@
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
     "products_exact": 0,
-    "products_related": 66,
+    "products_related": 67,
     "raw_materials_exact": 0,
     "raw_materials_related": 7,
-    "new_matches_today": 0,
+    "new_matches_today": 1,
     "by_source": {
-     "open_beauty_facts": 66
+     "open_beauty_facts": 67
     },
     "by_category_group": {},
     "top_countries_sold": {},
@@ -1730,12 +1730,12 @@
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
     "products_exact": 0,
-    "products_related": 90,
+    "products_related": 91,
     "raw_materials_exact": 0,
     "raw_materials_related": 10,
     "new_matches_today": 1,
     "by_source": {
-     "open_beauty_facts": 90
+     "open_beauty_facts": 91
     },
     "by_category_group": {},
     "top_countries_sold": {},
@@ -2041,7 +2041,7 @@
     "products_related": 0,
     "raw_materials_exact": 2,
     "raw_materials_related": 0,
-    "new_matches_today": 1,
+    "new_matches_today": 0,
     "by_source": {
      "open_beauty_facts": 27
     },
@@ -2537,36 +2537,36 @@
    "research_review_date": "2026-10-20",
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
-    "products_exact": 1644,
+    "products_exact": 1657,
     "products_related": 0,
     "raw_materials_exact": 7,
     "raw_materials_related": 0,
-    "new_matches_today": 16,
+    "new_matches_today": 13,
     "by_source": {
-     "open_beauty_facts": 1639,
+     "open_beauty_facts": 1652,
      "cosrx": 5
     },
     "by_category_group": {
-     "other": 562,
-     "hair": 432,
-     "body": 328,
+     "other": 566,
+     "hair": 438,
+     "body": 329,
      "face": 166,
      "deodorant": 42,
      "oral_care": 28,
      "fragrance": 26,
      "sun_care": 25,
-     "makeup": 21,
-     "baby": 14
+     "makeup": 22,
+     "baby": 15
     },
     "top_countries_sold": {
-     "france": 389,
-     "germany": 362,
-     "united states": 133,
+     "france": 390,
+     "germany": 364,
+     "united states": 135,
      "spain": 89,
-     "switzerland": 80,
+     "switzerland": 84,
      "india": 75,
      "united kingdom": 66,
-     "australia": 63
+     "australia": 65
     },
     "example_products": [
      {
