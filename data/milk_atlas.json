@@ -1,7 +1,7 @@
 {
  "title": "Beauty Intelligence — Milk Ingredient Atlas",
  "imported_from": "beauty_intelligence_stage_8_52B_global_milk_inventory_v1_1.html (Nitah, research review 2026-10-20)",
- "generated": "2026-12-28",
+ "generated": "2026-12-29",
  "records": [
   {
    "atlas_id": "MILK-001",
@@ -26,17 +26,17 @@
    "research_review_date": "2026-10-20",
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
-    "products_exact": 107,
+    "products_exact": 106,
     "products_related": 0,
     "raw_materials_exact": 0,
     "raw_materials_related": 0,
     "new_matches_today": 0,
     "by_source": {
-     "open_beauty_facts": 107
+     "open_beauty_facts": 106
     },
     "by_category_group": {
      "body": 58,
-     "other": 30,
+     "other": 29,
      "hair": 16,
      "deodorant": 2,
      "fragrance": 1
@@ -44,7 +44,7 @@
     "top_countries_sold": {
      "france": 48,
      "germany": 14,
-     "norway": 8,
+     "norway": 7,
      "morocco": 6,
      "united states": 5,
      "australia": 5,
@@ -1059,7 +1059,7 @@
     "products_related": 413,
     "raw_materials_exact": 0,
     "raw_materials_related": 10,
-    "new_matches_today": 6,
+    "new_matches_today": 0,
     "by_source": {
      "open_beauty_facts": 413,
      "round_lab": 3,
@@ -1217,12 +1217,12 @@
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
     "products_exact": 3,
-    "products_related": 184,
+    "products_related": 187,
     "raw_materials_exact": 0,
     "raw_materials_related": 11,
     "new_matches_today": 3,
     "by_source": {
-     "open_beauty_facts": 181,
+     "open_beauty_facts": 184,
      "cosrx": 6
     },
     "by_category_group": {
@@ -1357,20 +1357,20 @@
    "research_review_date": "2026-10-20",
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
-    "products_exact": 2,
-    "products_related": 357,
+    "products_exact": 3,
+    "products_related": 358,
     "raw_materials_exact": 0,
     "raw_materials_related": 18,
-    "new_matches_today": 4,
+    "new_matches_today": 2,
     "by_source": {
-     "open_beauty_facts": 358,
+     "open_beauty_facts": 360,
      "round_lab": 1
     },
     "by_category_group": {
-     "hair": 2
+     "hair": 3
     },
     "top_countries_sold": {
-     "united states": 2
+     "united states": 3
     },
     "example_products": [
      {
@@ -1390,6 +1390,15 @@
       "ingredient_position": 13,
       "ingredient_count": 27,
       "url": "https://world.openbeautyfacts.org/product/0809219004782"
+     },
+     {
+      "brand": "",
+      "name": "Strawberries & Cream Nourishing Shampoo",
+      "source_id": "open_beauty_facts",
+      "matched_ingredient": "SOYMILK",
+      "ingredient_position": 13,
+      "ingredient_count": 28,
+      "url": "https://world.openbeautyfacts.org/product/0809219001736"
      }
     ],
     "example_raw_materials": [
@@ -1637,12 +1646,12 @@
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
     "products_exact": 0,
-    "products_related": 67,
+    "products_related": 68,
     "raw_materials_exact": 0,
     "raw_materials_related": 7,
-    "new_matches_today": 0,
+    "new_matches_today": 1,
     "by_source": {
-     "open_beauty_facts": 67
+     "open_beauty_facts": 68
     },
     "by_category_group": {},
     "top_countries_sold": {},
@@ -1730,12 +1739,12 @@
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
     "products_exact": 0,
-    "products_related": 92,
+    "products_related": 94,
     "raw_materials_exact": 0,
     "raw_materials_related": 10,
-    "new_matches_today": 1,
+    "new_matches_today": 2,
     "by_source": {
-     "open_beauty_facts": 92
+     "open_beauty_facts": 94
     },
     "by_category_group": {},
     "top_countries_sold": {},
@@ -1833,7 +1842,7 @@
     "products_related": 10,
     "raw_materials_exact": 0,
     "raw_materials_related": 1,
-    "new_matches_today": 1,
+    "new_matches_today": 0,
     "by_source": {
      "open_beauty_facts": 10
     },
@@ -1925,7 +1934,7 @@
     "products_related": 26,
     "raw_materials_exact": 0,
     "raw_materials_related": 3,
-    "new_matches_today": 1,
+    "new_matches_today": 0,
     "by_source": {
      "open_beauty_facts": 26
     },
@@ -2537,20 +2546,20 @@
    "research_review_date": "2026-10-20",
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
-    "products_exact": 1671,
+    "products_exact": 1681,
     "products_related": 0,
     "raw_materials_exact": 7,
     "raw_materials_related": 0,
-    "new_matches_today": 14,
+    "new_matches_today": 10,
     "by_source": {
-     "open_beauty_facts": 1666,
+     "open_beauty_facts": 1676,
      "cosrx": 5
     },
     "by_category_group": {
-     "other": 572,
-     "hair": 439,
+     "other": 577,
+     "hair": 442,
      "body": 333,
-     "face": 169,
+     "face": 171,
      "deodorant": 42,
      "oral_care": 28,
      "fragrance": 26,
@@ -2559,13 +2568,13 @@
      "baby": 15
     },
     "top_countries_sold": {
-     "france": 390,
-     "germany": 373,
-     "united states": 137,
+     "france": 391,
+     "germany": 380,
+     "united states": 138,
      "spain": 89,
      "switzerland": 84,
      "india": 75,
-     "united kingdom": 68,
+     "united kingdom": 69,
      "australia": 65
     },
     "example_products": [
@@ -3119,24 +3128,24 @@
    "research_review_date": "2026-10-20",
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
-    "products_exact": 22,
+    "products_exact": 21,
     "products_related": 0,
     "raw_materials_exact": 0,
     "raw_materials_related": 0,
     "new_matches_today": 0,
     "by_source": {
-     "open_beauty_facts": 22
+     "open_beauty_facts": 21
     },
     "by_category_group": {
-     "other": 10,
+     "other": 9,
      "body": 8,
      "face": 3,
      "deodorant": 1
     },
     "top_countries_sold": {
      "united kingdom": 5,
-     "norway": 4,
      "united states": 3,
+     "norway": 3,
      "germany": 2,
      "france": 2,
      "india": 1,
@@ -3899,16 +3908,16 @@
    "research_review_date": "2026-10-20",
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
-    "products_exact": 71,
+    "products_exact": 70,
     "products_related": 0,
     "raw_materials_exact": 0,
     "raw_materials_related": 0,
     "new_matches_today": 0,
     "by_source": {
-     "open_beauty_facts": 71
+     "open_beauty_facts": 70
     },
     "by_category_group": {
-     "other": 26,
+     "other": 25,
      "body": 21,
      "face": 15,
      "deodorant": 3,
@@ -3923,8 +3932,8 @@
      "spain": 8,
      "australia": 5,
      "netherlands": 5,
-     "norway": 5,
-     "united kingdom": 4
+     "united kingdom": 4,
+     "norway": 4
     },
     "example_products": [
      {
