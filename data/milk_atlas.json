@@ -1,7 +1,7 @@
 {
  "title": "Beauty Intelligence — Milk Ingredient Atlas",
  "imported_from": "beauty_intelligence_stage_8_52B_global_milk_inventory_v1_1.html (Nitah, research review 2026-10-20)",
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "records": [
   {
    "atlas_id": "MILK-001",
@@ -852,24 +852,25 @@
    "research_review_date": "2026-10-20",
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
-    "products_exact": 15,
-    "products_related": 109,
+    "products_exact": 16,
+    "products_related": 114,
     "raw_materials_exact": 1,
     "raw_materials_related": 4,
-    "new_matches_today": 0,
+    "new_matches_today": 6,
     "by_source": {
-     "open_beauty_facts": 124
+     "open_beauty_facts": 130
     },
     "by_category_group": {
      "hair": 6,
+     "body": 5,
      "other": 4,
-     "body": 4,
      "face": 1
     },
     "top_countries_sold": {
      "india": 9,
      "united states": 5,
-     "germany": 1
+     "germany": 1,
+     "australia": 1
     },
     "example_products": [
      {
@@ -946,6 +947,15 @@
      },
      {
       "brand": "",
+      "name": "Dr Squatch Men's Natural Soap Coconut Castaway 141g",
+      "source_id": "open_beauty_facts",
+      "matched_ingredient": "Cocos Nucifera (Coconut) Milk Powder",
+      "ingredient_position": 9,
+      "ingredient_count": 16,
+      "url": "https://world.openbeautyfacts.org/product/0810095590696"
+     },
+     {
+      "brand": "",
       "name": "Bergamot Lavender",
       "source_id": "open_beauty_facts",
       "matched_ingredient": "Coconut Milk",
@@ -970,15 +980,6 @@
       "ingredient_position": 11,
       "ingredient_count": 22,
       "url": "https://world.openbeautyfacts.org/product/8902979054027"
-     },
-     {
-      "brand": "",
-      "name": "Floral Bouquet Soft & Safe Handwash Coconut & Vitamin E",
-      "source_id": "open_beauty_facts",
-      "matched_ingredient": "Coconut Milk",
-      "ingredient_position": 14,
-      "ingredient_count": 16,
-      "url": "https://world.openbeautyfacts.org/product/8901103165295"
      }
     ],
     "example_raw_materials": [
@@ -1056,12 +1057,12 @@
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
     "products_exact": 5,
-    "products_related": 413,
+    "products_related": 415,
     "raw_materials_exact": 0,
     "raw_materials_related": 10,
-    "new_matches_today": 0,
+    "new_matches_today": 2,
     "by_source": {
-     "open_beauty_facts": 413,
+     "open_beauty_facts": 415,
      "round_lab": 3,
      "cosrx": 2
     },
@@ -1220,7 +1221,7 @@
     "products_related": 187,
     "raw_materials_exact": 0,
     "raw_materials_related": 11,
-    "new_matches_today": 3,
+    "new_matches_today": 0,
     "by_source": {
      "open_beauty_facts": 184,
      "cosrx": 6
@@ -1358,12 +1359,12 @@
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
     "products_exact": 3,
-    "products_related": 358,
+    "products_related": 363,
     "raw_materials_exact": 0,
     "raw_materials_related": 18,
-    "new_matches_today": 2,
+    "new_matches_today": 5,
     "by_source": {
-     "open_beauty_facts": 360,
+     "open_beauty_facts": 365,
      "round_lab": 1
     },
     "by_category_group": {
@@ -1384,21 +1385,21 @@
      },
      {
       "brand": "",
-      "name": "Nourishing Strawberry Crème Shampoo",
-      "source_id": "open_beauty_facts",
-      "matched_ingredient": "SOYMILK",
-      "ingredient_position": 13,
-      "ingredient_count": 27,
-      "url": "https://world.openbeautyfacts.org/product/0809219004782"
-     },
-     {
-      "brand": "",
       "name": "Strawberries & Cream Nourishing Shampoo",
       "source_id": "open_beauty_facts",
       "matched_ingredient": "SOYMILK",
       "ingredient_position": 13,
       "ingredient_count": 28,
       "url": "https://world.openbeautyfacts.org/product/0809219001736"
+     },
+     {
+      "brand": "",
+      "name": "Nourishing Strawberry Crème Shampoo",
+      "source_id": "open_beauty_facts",
+      "matched_ingredient": "SOYMILK",
+      "ingredient_position": 13,
+      "ingredient_count": 27,
+      "url": "https://world.openbeautyfacts.org/product/0809219004782"
      }
     ],
     "example_raw_materials": [
@@ -1646,12 +1647,12 @@
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
     "products_exact": 0,
-    "products_related": 68,
+    "products_related": 70,
     "raw_materials_exact": 0,
     "raw_materials_related": 7,
-    "new_matches_today": 1,
+    "new_matches_today": 2,
     "by_source": {
-     "open_beauty_facts": 68
+     "open_beauty_facts": 70
     },
     "by_category_group": {},
     "top_countries_sold": {},
@@ -1742,7 +1743,7 @@
     "products_related": 94,
     "raw_materials_exact": 0,
     "raw_materials_related": 10,
-    "new_matches_today": 2,
+    "new_matches_today": 0,
     "by_source": {
      "open_beauty_facts": 94
     },
@@ -1931,12 +1932,12 @@
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
     "products_exact": 0,
-    "products_related": 26,
+    "products_related": 27,
     "raw_materials_exact": 0,
     "raw_materials_related": 3,
-    "new_matches_today": 0,
+    "new_matches_today": 1,
     "by_source": {
-     "open_beauty_facts": 26
+     "open_beauty_facts": 27
     },
     "by_category_group": {},
     "top_countries_sold": {},
@@ -2546,20 +2547,20 @@
    "research_review_date": "2026-10-20",
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
-    "products_exact": 1681,
+    "products_exact": 1692,
     "products_related": 0,
     "raw_materials_exact": 7,
     "raw_materials_related": 0,
-    "new_matches_today": 10,
+    "new_matches_today": 9,
     "by_source": {
-     "open_beauty_facts": 1676,
+     "open_beauty_facts": 1687,
      "cosrx": 5
     },
     "by_category_group": {
-     "other": 577,
-     "hair": 442,
-     "body": 333,
-     "face": 171,
+     "other": 579,
+     "hair": 447,
+     "body": 335,
+     "face": 173,
      "deodorant": 42,
      "oral_care": 28,
      "fragrance": 26,
@@ -2568,14 +2569,14 @@
      "baby": 15
     },
     "top_countries_sold": {
-     "france": 391,
-     "germany": 380,
+     "france": 392,
+     "germany": 384,
      "united states": 138,
-     "spain": 89,
-     "switzerland": 84,
+     "spain": 90,
+     "switzerland": 86,
      "india": 75,
      "united kingdom": 69,
-     "australia": 65
+     "australia": 67
     },
     "example_products": [
      {
