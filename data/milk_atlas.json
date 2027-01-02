@@ -1,7 +1,7 @@
 {
  "title": "Beauty Intelligence — Milk Ingredient Atlas",
  "imported_from": "beauty_intelligence_stage_8_52B_global_milk_inventory_v1_1.html (Nitah, research review 2026-10-20)",
- "generated": "2027-01-01",
+ "generated": "2027-01-02",
  "records": [
   {
    "atlas_id": "MILK-001",
@@ -36,8 +36,8 @@
     },
     "by_category_group": {
      "body": 58,
-     "other": 29,
-     "hair": 16,
+     "other": 28,
+     "hair": 17,
      "deodorant": 2,
      "fragrance": 1
     },
@@ -856,7 +856,7 @@
     "products_related": 115,
     "raw_materials_exact": 1,
     "raw_materials_related": 4,
-    "new_matches_today": 1,
+    "new_matches_today": 0,
     "by_source": {
      "open_beauty_facts": 131
     },
@@ -1057,12 +1057,12 @@
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
     "products_exact": 5,
-    "products_related": 418,
+    "products_related": 421,
     "raw_materials_exact": 0,
     "raw_materials_related": 10,
-    "new_matches_today": 1,
+    "new_matches_today": 3,
     "by_source": {
-     "open_beauty_facts": 418,
+     "open_beauty_facts": 421,
      "round_lab": 3,
      "cosrx": 2
     },
@@ -1221,7 +1221,7 @@
     "products_related": 194,
     "raw_materials_exact": 0,
     "raw_materials_related": 11,
-    "new_matches_today": 5,
+    "new_matches_today": 0,
     "by_source": {
      "open_beauty_facts": 191,
      "cosrx": 6
@@ -1359,12 +1359,12 @@
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
     "products_exact": 3,
-    "products_related": 365,
+    "products_related": 369,
     "raw_materials_exact": 0,
     "raw_materials_related": 18,
-    "new_matches_today": 1,
+    "new_matches_today": 4,
     "by_source": {
-     "open_beauty_facts": 367,
+     "open_beauty_facts": 371,
      "round_lab": 1
     },
     "by_category_group": {
@@ -1647,12 +1647,12 @@
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
     "products_exact": 0,
-    "products_related": 72,
+    "products_related": 73,
     "raw_materials_exact": 0,
     "raw_materials_related": 7,
     "new_matches_today": 1,
     "by_source": {
-     "open_beauty_facts": 72
+     "open_beauty_facts": 73
     },
     "by_category_group": {},
     "top_countries_sold": {},
@@ -1743,7 +1743,7 @@
     "products_related": 97,
     "raw_materials_exact": 0,
     "raw_materials_related": 10,
-    "new_matches_today": 3,
+    "new_matches_today": 0,
     "by_source": {
      "open_beauty_facts": 97
     },
@@ -2548,21 +2548,21 @@
    "research_review_date": "2026-10-20",
    "source_status": "Mixed: core composition/ingredient identity varies by record; regional tradition and commercial availability require the per-record notes above.",
    "hub_matches": {
-    "products_exact": 1702,
+    "products_exact": 1710,
     "products_related": 0,
     "raw_materials_exact": 7,
     "raw_materials_related": 0,
-    "new_matches_today": 5,
+    "new_matches_today": 9,
     "by_source": {
-     "open_beauty_facts": 1697,
+     "open_beauty_facts": 1705,
      "cosrx": 5
     },
     "by_category_group": {
-     "other": 581,
-     "hair": 450,
-     "body": 338,
-     "face": 174,
-     "deodorant": 42,
+     "other": 580,
+     "hair": 453,
+     "body": 341,
+     "face": 176,
+     "deodorant": 43,
      "oral_care": 28,
      "sun_care": 26,
      "fragrance": 26,
@@ -2572,12 +2572,12 @@
     "top_countries_sold": {
      "france": 393,
      "germany": 388,
-     "united states": 140,
+     "united states": 143,
      "spain": 90,
      "switzerland": 88,
      "india": 75,
-     "united kingdom": 69,
-     "australia": 67
+     "united kingdom": 71,
+     "australia": 68
     },
     "example_products": [
      {
@@ -2947,7 +2947,7 @@
     "products_related": 0,
     "raw_materials_exact": 2,
     "raw_materials_related": 0,
-    "new_matches_today": 1,
+    "new_matches_today": 0,
     "by_source": {
      "open_beauty_facts": 82
     },
